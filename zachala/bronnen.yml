@@ -262,3 +262,58 @@ bukharev-author:
   url:
     value: https://azbyka.ru/otechnik/Ivan_Buharev/
     date: 2026-10-04
+
+tipikon:
+  type: web
+  title: Типикон (hfdst. 1–60 en aanhangsels)
+  author: Азбука веры
+  url:
+    value: https://azbyka.ru/otechnik/Pravoslavnoe_Bogosluzhenie/tipikon/
+    date: 2026-10-04
+
+azbyka-otstupka:
+  type: web
+  title: Отступка и преступка
+  author: Азбука веры
+  url:
+    value: https://azbyka.ru/otstupka-i-prestupka
+    date: 2026-10-04
+
+andreev-2018:
+  type: article
+  title: О порядке чтения Евангелия за Божественной литургией в свете рекомендаций Поместного Собора 1917–1918 гг.
+  author: Андреев, А. А.
+  date: 2018
+  page-range: 41–129
+  serial-number:
+    doi: 10.24411/2224-5391-2018-10403
+  parent:
+    type: periodical
+    title: Вестник Екатеринбургской духовной семинарии
+    issue: 4(24)
+  url:
+    value: https://epds.ru/wp-content/uploads/2023/05/42824292018-Andreev.pdf
+    date: 2026-10-04
+
+tikhon-2019:
+  type: article
+  title: Последовательное чтение Евангелия на Страстной седмице и во дни Великого поста
+  author: Тихон (Воробьев)
+  date: 2019
+  page-range: 64–76
+  parent:
+    type: periodical
+    title: Праксис
+    volume: 2
+    issue: 2
+  url:
+    value: https://publishing.mpda.ru/index.php/praxis/article/download/680/567
+    date: 2026-10-04
+
+ponomar-cycli:
+  type: repository
+  title: "Ponomar: dagbestanden van de Triodion en de Pinkstertijd, Ponomar/languages/xml/{triodion,pentecostarion}/*.xml (commit 0af645f, 17-08-2025)"
+  author: Ponomar Project
+  url:
+    value: https://github.com/typiconman/ponomar/tree/master/Ponomar/languages/xml
+    date: 2026-10-04

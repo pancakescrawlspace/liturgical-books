@@ -1,0 +1,11 @@
+Niet herkende gebruiksaanduidingen in de CSV-bestanden (genegeerd):
+  Окончание чтения в Великую субботу на утрени
+CSV-gebruik zonder lezing in de Сказание: Rom 86 (4:4–12) op dag 65 [liturgie] — «Вторник 3-й седмицы по Пятидесятнице»
+CSV-gebruik zonder lezing in de Сказание: Rom 87 (4:13–25) op dag 66 [liturgie] — «Среда 3-й седмицы по Пятидесятнице»
+Lezing zonder overeenkomend gebruik in de CSV: dag 245 liturgie Lc 76 (alleen Menaion-kolom)
+Lezing zonder overeenkomend gebruik in de CSV: dag 251 liturgie Lc 72 (alleen Menaion-kolom)
+Lezing zonder overeenkomend gebruik in de CSV: dag 58 liturgie Rom 86 (enig fragment)
+Lezing zonder overeenkomend gebruik in de CSV: dag 59 liturgie Rom 87 (enig fragment)
+Ponomar-controle: {'ja': 405, 'geen gegevens': 323}
+Correctie dag 335: ('Mc', 11) -> ('Mc', 35): De Сказание geeft «Евангелие Марка, зачало 11»; de tekst van het liturgische Evangelie zet bij Mc 8:27–31 (zatsjalo 35) «Суббота 5-я поста», het Typikon (hfdst. 49) geeft «Марка, зачало 35», en zo ook de lijst van Azboeka very en Ponomar.
+Paasparen in 1941–2472: 120

@@ -1,0 +1,77 @@
+b,ru,bron,nl
+0,Во святую и великую неделю Пасхи,E,Pasen: de heilige en grote zondag van de Opstanding
+1,В понедельник светлыя недели,A,Maandag van de Lichte Week
+2,Во вторник светлыя недели,A,Dinsdag van de Lichte Week
+3,В среду светлыя недели,A,Woensdag van de Lichte Week
+4,В четверток светлыя недели,A,Donderdag van de Lichte Week
+5,В пяток светлыя недели,A,Vrijdag van de Lichte Week
+6,В субботу светлыя недели,A,Zaterdag van de Lichte Week
+7,"Неделя 2, о Фоме",E,"Tweede zondag (na Pasen), van Thomas"
+14,"Неделя 3, о мироносицах",E,"Derde zondag, van de myrondraagsters"
+21,"Неделя 4, о разслабленнем",E,"Vierde zondag, van de verlamde"
+24,В среду Преполовения,E,Woensdag van Midpinksteren
+28,"Неделя 5, о самаряныни",E,"Vijfde zondag, van de Samaritaanse vrouw"
+35,"Неделя 6, о слепом",E,"Zesde zondag, van de blindgeborene"
+38,В среду отдание Пасхи,A,Woensdag: afsluiting (apodosis) van Pasen
+39,"В четверток 6 Недели, Вознесение Господне",E,Donderdag van de zesde week: Hemelvaart van de Heer
+42,"Неделя 7, святых отец",E,"Zevende zondag, van de heilige vaders"
+48,В субботу,A,Zaterdag (van de zevende week)
+49,Неделя 8,E,Achtste zondag: Pinksteren
+50,В понедельник Святаго Духа,E,Maandag van de Heilige Geest
+56,Неделя 1 всех святых,E,"Eerste zondag (na Pinksteren), van Alle Heiligen"
+63,Неделя 2-я всех святых в земли Российстей просиявших,A,"Tweede zondag, van alle heiligen die in het Russische land hebben gestraald"
+70,Неделя 3,E,Zondag 3 na Pinksteren
+77,Неделя 4,E,Zondag 4 na Pinksteren
+84,Неделя 5,E,Zondag 5 na Pinksteren
+91,Неделя 6,E,Zondag 6 na Pinksteren
+98,Неделя 7,E,Zondag 7 na Pinksteren
+105,Неделя 8,E,Zondag 8 na Pinksteren
+112,Неделя 9,E,Zondag 9 na Pinksteren
+119,Неделя 10,E,Zondag 10 na Pinksteren
+126,Неделя 11,E,Zondag 11 na Pinksteren
+133,Неделя 12,E,Zondag 12 na Pinksteren
+140,Неделя 13,E,Zondag 13 na Pinksteren
+147,Неделя 14,E,Zondag 14 na Pinksteren
+154,Неделя 15,E,Zondag 15 na Pinksteren
+161,Неделя 16,E,Zondag 16 na Pinksteren
+168,Неделя 17,E,Zondag 17 na Pinksteren
+175,Неделя 18,E,Zondag 18 na Pinksteren
+182,Неделя 19,E,Zondag 19 na Pinksteren
+189,Неделя 20,E,Zondag 20 na Pinksteren
+196,Неделя 21,E,Zondag 21 na Pinksteren
+203,Неделя 22,E,Zondag 22 na Pinksteren
+210,Неделя 23,E,Zondag 23 na Pinksteren
+217,Неделя 24,E,Zondag 24 na Pinksteren
+224,Неделя 25,E,Zondag 25 na Pinksteren
+231,Неделя 26,E,Zondag 26 na Pinksteren
+238,Неделя 27,E,Zondag 27 na Pinksteren
+245,Неделя 28,E,Zondag 28 na Pinksteren
+252,Неделя 29,E,Zondag 29 na Pinksteren
+259,Неделя 30,E,Zondag 30 na Pinksteren
+266,Неделя 31,E,Zondag 31 na Pinksteren
+273,Неделя 32,E,Zondag 32 na Pinksteren
+280,"Неделя 33, о мытари, и фарисеи",E,"Zondag 33, van de tollenaar en de farizeeër"
+287,"Неделя 34, о блуднем сыне",E,"Zondag 34, van de verloren zoon"
+293,"В субботу 35, мясопустную",A,"Zaterdag 35, van de vleesverlating"
+294,"Неделя 35, мясопустная",A,Zondag van de vleesverlating
+295,В понедельник сырной недели,E,Maandag van de kaasweek
+300,"В субботу 36, сырную",A,"Zaterdag 36, van de kaasweek"
+301,Неделя сыропустная,E,Zondag van de kaasverlating
+307,Суббота 1-я Поста,E,Zaterdag van de eerste week van de Vasten
+308,Неделя 1-я Поста,E,Eerste zondag van de Vasten
+314,Суббота 2-я Поста,E,Zaterdag van de tweede week van de Vasten
+315,Неделя 2-я Поста,E,Tweede zondag van de Vasten
+321,Суббота 3-я Поста,E,Zaterdag van de derde week van de Vasten
+322,Неделя 3-я Поста,E,Derde zondag van de Vasten
+328,Суббота 4-я Поста,E,Zaterdag van de vierde week van de Vasten
+329,Неделя 4-я Поста,E,Vierde zondag van de Vasten
+335,Суббота 5-я Поста,E,Zaterdag van de vijfde week van de Vasten
+336,Неделя 5-я Поста,E,Vijfde zondag van de Vasten
+342,Суббота 6-я Лазарева,E,"Zesde zaterdag, van Lazarus"
+343,В Неделю цветоносную,E,Palmzondag
+344,Во Святый и Великий понедельник,E,Heilige en Grote Maandag
+345,Во Святый и Великий вторник,E,Heilige en Grote Dinsdag
+346,Во Святую и Великую среду,E,Heilige en Grote Woensdag
+347,Во Святый и Великий четверток,E,Heilige en Grote Donderdag
+348,Во святый великий пяток,A,Heilige en Grote Vrijdag
+349,Во Святую и Великую Субботу,E,Heilige en Grote Zaterdag

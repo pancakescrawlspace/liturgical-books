@@ -1,0 +1,66 @@
+letter,pasen,volgende,weken,M,N,herhaling_evangelie,herhaling_apostel
+А,22 maart,Т 10 april; Ꙋ 11 april,55,38,19,3,5
+Б,23 maart,Ꙋ 11 april; Ф 12 april,55,38,19,3,5
+В,24 maart,Ф 12 april; Х 13 april,55,38,18,4,5
+Г,25 maart,Х 13 april; Ѿ 14 april,55,38,18,4,5
+Д,26 maart,Ѿ 14 april; Ц 15 april,55,38,18,4,5
+Є,27 maart,Ц 15 april; Ч 16 april,55,38,18,4,5
+Ж,28 maart,Т 10 april,54,37,18,3,4
+Ж,28 maart,Ч 16 april; Ш 17 april,55,38,18,4,5
+Ѕ,29 maart,Ꙋ 11 april,54,37,18,3,4
+Ѕ,29 maart,Ш 17 april; Щ 18 april,55,38,18,4,5
+З,30 maart,Щ 18 april; Ъ 19 april,55,38,18,4,5
+И,31 maart,Х 13 april,54,37,17,4,4
+И,31 maart,Ъ 19 april; Ы 20 april,55,38,17,5,5
+І,1 april,Ѿ 14 april,54,37,17,4,4
+І,1 april,Ы 20 april; Ь 21 april,55,38,17,5,5
+К,2 april,В 24 maart; Г 25 maart,51,34,17,1,1
+К,2 april,Ь 21 april; Ѣ 22 april,55,38,17,5,5
+Л,3 april,Г 25 maart; Д 26 maart,51,34,17,1,1
+Л,3 april,Ч 16 april,54,37,17,4,4
+Л,3 april,Ѣ 22 april; Ю 23 april,55,38,17,5,5
+М,4 april,Д 26 maart; Є 27 maart,51,34,17,1,1
+М,4 april,Ю 23 april; Ѫ 24 april,55,38,17,5,5
+Н,5 april,Є 27 maart; Ж 28 maart,51,34,17,1,1
+Н,5 april,Щ 18 april,54,37,17,4,4
+Н,5 april,Ѫ 24 april; Ѧ 25 april,55,38,17,5,5
+О,6 april,А 22 maart,50,33,17,0,0
+О,6 april,Ж 28 maart; Ѕ 29 maart,51,34,17,1,1
+О,6 april,Ъ 19 april,54,37,17,4,4
+О,6 april,Ѧ 25 april,55,38,17,5,5
+П,7 april,А 22 maart; Б 23 maart,50,33,16,1,0
+П,7 april,Ѕ 29 maart; З 30 maart,51,34,16,2,1
+Р,8 april,Б 23 maart; В 24 maart,50,33,16,1,0
+Р,8 april,З 30 maart; И 31 maart,51,34,16,2,1
+С,9 april,В 24 maart; Г 25 maart,50,33,16,1,0
+С,9 april,И 31 maart; І 1 april,51,34,16,2,1
+Т,10 april,Г 25 maart; Д 26 maart,50,33,16,1,0
+Т,10 april,І 1 april; К 2 april,51,34,16,2,1
+Ꙋ,11 april,Д 26 maart; Є 27 maart,50,33,16,1,0
+Ꙋ,11 april,К 2 april; Л 3 april,51,34,16,2,1
+Ф,12 april,Є 27 maart; Ж 28 maart,50,33,16,1,0
+Ф,12 april,Л 3 april; М 4 april,51,34,16,2,1
+Х,13 april,Ж 28 maart; Ѕ 29 maart,50,33,16,1,0
+Х,13 april,М 4 april; Н 5 april,51,34,16,2,1
+Ѿ,14 april,Ѕ 29 maart; З 30 maart,50,33,15,2,0
+Ѿ,14 april,Н 5 april; О 6 april,51,34,15,3,1
+Ц,15 april,З 30 maart; И 31 maart,50,33,15,2,0
+Ц,15 april,О 6 april; П 7 april,51,34,15,3,1
+Ч,16 april,И 31 maart; І 1 april,50,33,15,2,0
+Ч,16 april,П 7 april; Р 8 april,51,34,15,3,1
+Ш,17 april,І 1 april; К 2 april,50,33,15,2,0
+Ш,17 april,Р 8 april; С 9 april,51,34,15,3,1
+Щ,18 april,К 2 april; Л 3 april,50,33,15,2,0
+Щ,18 april,С 9 april; Т 10 april,51,34,15,3,1
+Ъ,19 april,Л 3 april; М 4 april,50,33,15,2,0
+Ъ,19 april,Т 10 april; Ꙋ 11 april,51,34,15,3,1
+Ы,20 april,М 4 april; Н 5 april,50,33,15,2,0
+Ы,20 april,Ꙋ 11 april; Ф 12 april,51,34,15,3,1
+Ь,21 april,Н 5 april; О 6 april,50,33,14,3,0
+Ь,21 april,Ф 12 april; Х 13 april,51,34,14,4,1
+Ѣ,22 april,О 6 april; П 7 april,50,33,14,3,0
+Ѣ,22 april,Х 13 april; Ѿ 14 april,51,34,14,4,1
+Ю,23 april,П 7 april; Р 8 april,50,33,14,3,0
+Ю,23 april,Ѿ 14 april,51,34,14,4,1
+Ѫ,24 april,Р 8 april; С 9 april,50,33,14,3,0
+Ѧ,25 april,С 9 april; Т 10 april,50,33,14,3,0

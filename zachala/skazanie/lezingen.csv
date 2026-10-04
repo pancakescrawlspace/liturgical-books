@@ -1,0 +1,738 @@
+b,dienst,soort,rol,boek,nr,fragment,verzen,polu,opm,incipit,csv,ponomar
+0,liturgie,A,,Hand,1,А,1:1–8,,,,dag,ja
+0,liturgie,E,,Joh,1,,1:1–17,,,,dag,ja
+0,vespers,E,,Joh,65,Б,20:19–25,,,,dag,ja
+1,liturgie,A,,Hand,2,,"1:12–17,21–26",,,,dag,ja
+1,liturgie,E,,Joh,2,,1:18–28,,,,dag,ja
+2,liturgie,A,,Hand,4,,2:14–21,,,,dag,ja
+2,liturgie,E,,Lc,113,,24:12–35,,,,dag,ja
+3,liturgie,A,,Hand,5,,2:22–36,,,,dag,ja
+3,liturgie,E,,Joh,4,,1:35–51,,,,dag,ja
+4,liturgie,A,,Hand,6,,2:38–43,,,,dag,ja
+4,liturgie,E,,Joh,8,,3:1–15,,,,dag,ja
+5,liturgie,A,,Hand,7,,3:1–8,,,,dag,ja
+5,liturgie,A,Богородицы,Fil,240,,2:5–11,,,,aanvullend,ja
+5,liturgie,E,,Joh,7,,2:12–22,,,,dag,ja
+5,liturgie,E,Богородице,Lc,54,,10:38–42; 11:27–28,,,,aanvullend,ja
+6,liturgie,A,,Hand,8,,3:11–16,,,,dag,ja
+6,liturgie,E,,Joh,11,,3:22–33,,,,dag,ja
+7,liturgie,A,,Hand,14,,5:12–20,,,,dag,ja
+7,metten,E,,Mt,116,,28:16–20,,,,eothinon,ja
+7,liturgie,E,,Joh,65,В,20:19–31,,,,dag,ja
+8,liturgie,A,,Hand,9,,3:19–26,,,,dag,ja
+8,liturgie,E,,Joh,6,,2:1–11,,,,dag,ja
+9,liturgie,A,,Hand,10,,4:1–10,,,,dag,ja
+9,liturgie,E,,Joh,10,,3:16–21,,,,dag,ja
+10,liturgie,A,,Hand,11,,4:13–22,,,,dag,ja
+10,liturgie,E,,Joh,15,,5:17–24,,,,dag,ja
+11,liturgie,A,,Hand,12,,4:23–31,,,,dag,ja
+11,liturgie,E,,Joh,16,,5:24–30,,,,dag,ja
+12,liturgie,A,,Hand,13,,5:1–11,,,,dag,ja
+12,liturgie,E,,Joh,17,,5:30–6:2,,,,dag,ja
+13,liturgie,A,,Hand,15,,5:21–33,,,,dag,ja
+13,liturgie,E,,Joh,19,,6:14–27,,,,dag,ja
+14,liturgie,A,,Hand,16,,6:1–7,,,,dag,ja
+14,metten,E,,Mc,71,,16:9–20,,,,eothinon,ja
+14,liturgie,E,,Mc,69,Б,15:43–16:8,,,,dag,ja
+15,liturgie,A,,Hand,17,,"6:8–7:5,47–60",,,,dag,ja
+15,liturgie,E,,Joh,13,,4:46–54,,,,dag,ja
+16,liturgie,A,,Hand,18,,8:5–17,,,,dag,ja
+16,liturgie,E,,Joh,20,,6:27–33,,,,dag,ja
+17,liturgie,A,,Hand,19,,8:18–25,,,,dag,ja
+17,liturgie,E,,Joh,21,,6:35–39,,,,dag,ja
+18,liturgie,A,,Hand,20,,8:26–39,,,,dag,ja
+18,liturgie,E,,Joh,22,,6:40–44,,,,dag,ja
+19,liturgie,A,,Hand,21,А,8:40–9:19,,,,dag,ja
+19,liturgie,E,,Joh,23,,6:48–54,,,,dag,ja
+20,liturgie,A,,Hand,22,,9:19–31,,,,dag,ja
+20,liturgie,E,,Joh,52,,15:17–16:2,,,,dag,ja
+21,liturgie,A,,Hand,23,,9:32–42,,,,dag,ja
+21,metten,E,,Lc,112,,24:1–12,,,,eothinon,ja
+21,liturgie,E,,Joh,14,Б,5:1–15,,,,dag,ja
+22,liturgie,A,,Hand,24,,10:1–16,,,,dag,ja
+22,liturgie,E,,Joh,24,,6:56–69,,,,dag,ja
+23,liturgie,A,,Hand,25,,10:21–33,,,,dag,ja
+23,liturgie,E,,Joh,25,,7:1–13,,,,dag,ja
+24,liturgie,A,,Hand,34,,14:6–18,,,,dag,ja
+24,liturgie,E,,Joh,26,,7:14–30,,,,dag,ja
+25,liturgie,A,,Hand,26,,10:34–43,,,,dag,ja
+25,liturgie,E,,Joh,29,,8:12–20,,,,dag,ja
+26,liturgie,A,,Hand,27,,10:44–11:10,,,,dag,ja
+26,liturgie,E,,Joh,30,,8:21–30,,,,dag,ja
+27,liturgie,A,,Hand,29,,12:1–11,,,,dag,ja
+27,liturgie,E,,Joh,31,,8:31–42,,,,dag,ja
+28,liturgie,A,,Hand,28,,"11:19–26,29–30",,,,dag,ja
+28,metten,E,,Joh,63,,20:1–10,,,,eothinon,ja
+28,liturgie,E,,Joh,12,,4:5–42,,,,dag,ja
+29,liturgie,A,,Hand,30,,12:12–17,,,,dag,ja
+29,liturgie,E,,Joh,32,,8:42–51,,,,dag,ja
+30,liturgie,A,,Hand,31,,12:25–13:12,,,,dag,ja
+30,liturgie,E,,Joh,33,,8:51–59,,,,dag,ja
+31,liturgie,A,,Hand,32,,13:13–24,,,,dag,ja
+31,liturgie,E,,Joh,18,,6:5–14,,,,dag,ja
+32,liturgie,A,,Hand,35,,14:20–27,,,,dag,ja
+32,liturgie,E,,Joh,35,А,9:39–10:9,,,,dag,ja
+33,liturgie,A,,Hand,36,,15:5–34,,,,dag,ja
+33,liturgie,E,,Joh,37,А,10:17–28,,,,dag,ja
+34,liturgie,A,,Hand,37,,15:35–41,,,,dag,ja
+34,liturgie,E,,Joh,38,,10:27–38,,,,dag,ja
+35,liturgie,A,,Hand,38,,16:16–34,,,,dag,ja
+35,metten,E,,Joh,64,,20:11–18,,,,eothinon,ja
+35,liturgie,E,,Joh,34,,9:1–38,,,,dag,ja
+36,liturgie,A,,Hand,39,,17:1–15,,,,dag,ja
+36,liturgie,E,,Joh,40,,11:47–57,,,,dag,ja
+37,liturgie,A,,Hand,40,Б,17:19–28,ja,,,dag,ja
+37,liturgie,E,,Joh,42,А,12:19–36,,,,dag,ja
+38,liturgie,A,,Hand,41,,18:22–28,,,,dag,ja
+38,liturgie,E,,Joh,43,,12:36–47,,,,dag,ja
+39,liturgie,A,,Hand,1,Б,1:1–12,,,,dag,ja
+39,metten,E,,Mc,71,,16:9–20,,,,dag,ja
+39,liturgie,E,,Lc,114,,24:36–53,,,,dag,ja
+40,liturgie,A,,Hand,42,,19:1–8,,,,dag,ja
+40,liturgie,E,,Joh,47,,14:1–11,,,,dag,ja
+41,liturgie,A,,Hand,43,,20:7–12,,,,dag,ja
+41,liturgie,E,,Joh,48,А,14:10–21,,,,dag,ja
+42,liturgie,A,,Hand,44,,"20:16–18,28–36",,,,dag,ja
+42,metten,E,,Joh,66,,21:1–14,,,,eothinon,ja
+42,liturgie,E,,Joh,56,,17:1–13,,,,dag,ja
+43,liturgie,A,,Hand,45,,21:8–14,,,,dag,ja
+43,liturgie,E,,Joh,49,,14:27–15:7,,,,dag,ja
+44,liturgie,A,,Hand,46,,21:26–32,,,,dag,ja
+44,liturgie,E,,Joh,53,,16:2–13,,,,dag,ja
+45,liturgie,A,,Hand,47,,23:1–11,,,,dag,ja
+45,liturgie,E,,Joh,54,,16:15–23,,,,dag,ja
+46,liturgie,A,,Hand,48,,25:13–19,,,,dag,ja
+46,liturgie,E,,Joh,55,,16:23–33,,,,dag,ja
+47,liturgie,A,,Hand,50,,27:1–44,,,,dag,ja
+47,liturgie,E,,Joh,57,,17:18–26,,,,dag,ja
+48,liturgie,A,,Hand,51,,28:1–31,,,,dag,ja
+48,liturgie,A,за упокой,1 Tess,270,,4:13–17,,,,aanvullend,–
+48,liturgie,E,,Joh,67,,21:15–25,,,,dag,ja
+48,liturgie,E,за упокой,Joh,16,,5:24–30,,,,aanvullend,–
+49,liturgie,A,,Hand,3,,2:1–11,,,,dag,ja
+49,metten,E,,Joh,65,В,20:19–31,,,,eothinon,ja
+49,liturgie,E,,Joh,27,,7:37–52; 8:12,,,,dag,ja
+50,liturgie,A,,Ef,229,,5:8–19,,,,dag,ja
+50,liturgie,E,,Mt,75,,18:10–20,,,,dag,ja
+51,liturgie,A,,Rom,79,А,"1:1–7,13–17",,,,dag,ja
+51,liturgie,E,,Mt,10,Б,4:25–5:13,,,,dag,ja
+52,liturgie,A,,Rom,80,,1:18–27,,,,dag,ja
+52,liturgie,E,,Mt,12,,5:20–26,,,,dag,ja
+53,liturgie,A,,Rom,81,А,1:28–2:9,,,,dag,ja
+53,liturgie,E,,Mt,13,,5:27–32,,,,dag,ja
+54,liturgie,A,,Rom,82,,2:14–29,,,,dag,ja
+54,liturgie,E,,Mt,14,,5:33–41,,,,dag,ja
+55,liturgie,A,,Rom,79,Б,1:7–12,ja,,,dag,ja
+55,liturgie,E,,Mt,15,,5:42–48,,,,dag,ja
+56,liturgie,A,,Hebr,330,,11:33–12:2,,,,dag,ja
+56,metten,E,,Mt,116,,28:16–20,,,,eothinon,ja
+56,liturgie,E,,Mt,38,А,"10:32–33,37–38; 19:27–30",,,,dag,ja
+57,liturgie,A,,Rom,83,,2:28–3:18,,,,dag,ja
+57,liturgie,E,,Mt,19,,6:31–34; 7:9–11,,,,dag,ja
+58,liturgie,A,,Rom,86,,4:4–12,,,,enig fragment,ja
+58,liturgie,E,,Mt,22,,7:15–21,,,,dag,ja
+59,liturgie,A,,Rom,87,,4:13–25,,,,enig fragment,ja
+59,liturgie,E,,Mt,23,,7:21–23,,,,dag,ja
+60,liturgie,A,,Rom,89,,5:10–16,,,,dag,ja
+60,liturgie,E,,Mt,27,,8:23–27,,,,dag,ja
+61,liturgie,A,,Rom,90,,5:17–6:2,,,,dag,ja
+61,liturgie,E,,Mt,31,,9:14–17,,,,dag,ja
+62,liturgie,A,,Rom,84,,3:19–26,,,,dag,ja
+62,liturgie,E,,Mt,20,А,7:1–8,,,,dag,ja
+63,liturgie,A,,Rom,81,Б,2:10–16,ja,,,dag,ja
+63,liturgie,A,святых,Hebr,330,,11:33–12:2,,,,aanvullend,ja
+63,metten,E,,Mc,70,,16:1–8,,,,eothinon,ja
+63,liturgie,E,,Mt,9,,4:18–23,,,,dag,ja
+64,liturgie,A,,Rom,94,,7:1–13,,,,dag,ja
+64,liturgie,E,,Mt,34,А,9:36–10:8,,,,dag,ja
+65,liturgie,A,,Rom,95,,7:14–8:2,,,,dag,ja
+65,liturgie,E,,Mt,35,,10:9–15,,,,dag,ja
+66,liturgie,A,,Rom,96,А,8:2–13,,,,dag,ja
+66,liturgie,E,,Mt,36,,10:16–22,,,,dag,ja
+67,liturgie,A,,Rom,98,,8:22–27,,,,dag,ja
+67,liturgie,E,,Mt,37,,10:23–31,,,,dag,ja
+68,liturgie,A,,Rom,101,,9:6–19,,,,dag,ja
+68,liturgie,E,,Mt,38,Б,10:32–36; 11:1,,,,dag,ja
+69,liturgie,A,,Rom,85,,3:28–4:3,,,,dag,ja
+69,liturgie,E,,Mt,24,,7:24–8:4,,,,dag,ja
+70,liturgie,A,,Rom,88,А,5:1–10,,,,dag,ja
+70,metten,E,,Mc,71,,16:9–20,,,,eothinon,ja
+70,liturgie,E,,Mt,18,,6:22–33,,,,dag,–
+71,liturgie,A,,Rom,102,,9:18–33,,,,dag,ja
+71,liturgie,E,,Mt,40,,11:2–15,,,,dag,ja
+72,liturgie,A,,Rom,104,,10:11–11:2,,,,dag,ja
+72,liturgie,E,,Mt,41,,11:16–20,,,,dag,ja
+73,liturgie,A,,Rom,105,,11:2–12,,,,dag,ja
+73,liturgie,E,,Mt,42,,11:20–26,,,,dag,ja
+74,liturgie,A,,Rom,106,,11:13–24,,,,dag,ja
+74,liturgie,E,,Mt,43,,11:27–30,,,,dag,ja
+75,liturgie,A,,Rom,107,,11:25–36,,,,dag,ja
+75,liturgie,E,,Mt,44,,12:1–8,,,,dag,ja
+76,liturgie,A,,Rom,92,,6:11–17,,,,dag,ja
+76,liturgie,E,,Mt,26,,8:14–23,,,,dag,ja
+77,liturgie,A,,Rom,93,,6:18–23,,,,dag,ja
+77,metten,E,,Lc,112,,24:1–12,,,,eothinon,ja
+77,liturgie,E,,Mt,25,,8:5–13,,,,dag,ja
+78,liturgie,A,,Rom,109,,"12:4–5,15–21",,,,dag,ja
+78,liturgie,E,,Mt,45,,12:9–13,,,,dag,ja
+79,liturgie,A,,Rom,114,,14:9–18,,,,dag,ja
+79,liturgie,E,,Mt,46,А,"12:14–16,22–30",,,,dag,ja
+80,liturgie,A,,Rom,117,,15:7–16,,,,dag,ja
+80,liturgie,E,,Mt,48,,12:38–45,,,,dag,ja
+81,liturgie,A,,Rom,118,,15:17–29,,,,dag,ja
+81,liturgie,E,,Mt,49,,12:46–13:3,,,,dag,ja
+82,liturgie,A,,Rom,120,,16:1–16,,,,dag,ja
+82,liturgie,E,,Mt,50,,13:3–9,,,,dag,ja
+83,liturgie,A,,Rom,97,,8:14–21,,,,dag,ja
+83,liturgie,E,,Mt,30,,9:9–13,,,,dag,ja
+84,liturgie,A,,Rom,103,,10:1–10,,,,dag,ja
+84,metten,E,,Lc,113,,24:12–35,,,,eothinon,ja
+84,liturgie,E,,Mt,28,,8:28–9:1,,,,dag,ja
+85,liturgie,A,,Rom,121,,16:17–24,,,,dag,ja
+85,liturgie,E,,Mt,51,,13:10–23,,,,dag,ja
+86,liturgie,A,,1 Kor,122,,1:1–9,,,,dag,ja
+86,liturgie,E,,Mt,52,А,13:24–30,,,,dag,ja
+87,liturgie,A,,1 Kor,127,,2:9–3:8,,,,dag,ja
+87,liturgie,E,,Mt,53,,13:31–36,,,,dag,ja
+88,liturgie,A,,1 Kor,129,,3:18–23,,,,dag,ja
+88,liturgie,E,,Mt,54,,13:36–43,,,,dag,ja
+89,liturgie,A,,1 Kor,130,Б,4:5–8,ja,,,dag,ja
+89,liturgie,E,,Mt,55,,13:44–54,,,,dag,ja
+90,liturgie,A,,Rom,100,,9:1–5,,,,dag,ja
+90,liturgie,E,,Mt,32,,9:18–26,,,,dag,ja
+91,liturgie,A,,Rom,110,,12:6–14,,,,dag,ja
+91,metten,E,,Lc,114,,24:36–53,,,,eothinon,ja
+91,liturgie,E,,Mt,29,,9:1–8,,,,dag,ja
+92,liturgie,A,,1 Kor,134,,5:9–6:11,,,,dag,ja
+92,liturgie,E,,Mt,56,,13:53–58,,,,dag,ja
+93,liturgie,A,,1 Kor,136,,6:20–7:12,,,,dag,ja
+93,liturgie,E,,Mt,57,,14:1–13,,,,dag,ja
+94,liturgie,A,,1 Kor,137,,7:12–24,,,,dag,ja
+94,liturgie,E,,Mt,60,,14:35–15:11,,,,dag,ja
+95,liturgie,A,,1 Kor,138,,7:24–35,,,,dag,ja
+95,liturgie,E,,Mt,61,,15:12–21,,,,dag,ja
+96,liturgie,A,,1 Kor,139,,7:35–8:7,,,,dag,ja
+96,liturgie,E,,Mt,63,,15:29–31,,,,dag,ja
+97,liturgie,A,,Rom,108,,12:1–3,,,,dag,ja
+97,liturgie,E,,Mt,39,,10:37–11:1,,,,dag,ja
+98,liturgie,A,,Rom,116,,15:1–7,,,,dag,ja
+98,metten,E,,Joh,63,,20:1–10,,,,eothinon,ja
+98,liturgie,E,,Mt,33,,9:27–35,,,,dag,ja
+99,liturgie,A,,1 Kor,142,,9:13–18,,,,dag,ja
+99,liturgie,E,,Mt,65,,16:1–6,,,,dag,ja
+100,liturgie,A,,1 Kor,144,,10:5–12,,,,dag,ja
+100,liturgie,E,,Mt,66,,16:6–12,,,,dag,ja
+101,liturgie,A,,1 Kor,145,,10:12–22,,,,dag,ja
+101,liturgie,E,,Mt,68,,16:20–24,,,,dag,ja
+102,liturgie,A,,1 Kor,147,,10:28–11:7,,,,dag,ja
+102,liturgie,E,,Mt,69,,16:24–28,,,,dag,ja
+103,liturgie,A,,1 Kor,148,,11:8–22,,,,dag,ja
+103,liturgie,E,,Mt,71,,17:10–18,,,,dag,ja
+104,liturgie,A,,Rom,111,,13:1–10,,,,dag,ja
+104,liturgie,E,,Mt,47,,12:30–37,,,,dag,ja
+105,liturgie,A,,1 Kor,124,,1:10–18,,,,dag,ja
+105,metten,E,,Joh,64,,20:11–18,,,,eothinon,ja
+105,liturgie,E,,Mt,58,,14:14–22,,,,dag,ja
+106,liturgie,A,,1 Kor,150,,11:31–12:6,,,,dag,ja
+106,liturgie,E,,Mt,74,,18:1–11,,,,dag,ja
+107,liturgie,A,,1 Kor,152,,12:12–26,,,,dag,ja
+107,liturgie,E,,Mt,76,,18:18–22; 19:1–2; 19:13–15,,,,dag,ja
+108,liturgie,A,,1 Kor,154,А,13:4–14:5,,,,dag,ja
+108,liturgie,E,,Mt,80,,20:1–16,,,,dag,ja
+109,liturgie,A,,1 Kor,155,,14:6–19,,,,dag,ja
+109,liturgie,E,,Mt,81,,20:17–28,,,,dag,ja
+110,liturgie,A,,1 Kor,157,,14:26–40,,,,dag,ja
+110,liturgie,E,,Mt,83,Б,"21:12–14,17–20",,,,dag,ja
+111,liturgie,A,,Rom,113,,14:6–9,,,,dag,ja
+111,liturgie,E,,Mt,64,,15:32–39,,,,dag,ja
+112,liturgie,A,,1 Kor,128,,3:9–17,,,,dag,ja
+112,metten,E,,Joh,65,В,20:19–31,,,,eothinon,ja
+112,liturgie,E,,Mt,59,,14:22–34,,,,dag,ja
+113,liturgie,A,,1 Kor,159,,15:12–19,,,,dag,ja
+113,liturgie,E,,Mt,84,А,21:18–22,,,,dag,ja
+114,liturgie,A,,1 Kor,161,,15:29–38,,,,dag,ja
+114,liturgie,E,,Mt,85,,21:23–27,,,,dag,ja
+115,liturgie,A,,1 Kor,165,,16:4–12,,,,dag,ja
+115,liturgie,E,,Mt,86,,21:28–32,,,,dag,ja
+116,liturgie,A,,2 Kor,167,А,1:1–7,,,,dag,ja
+116,liturgie,E,,Mt,88,,21:43–46,,,,dag,ja
+117,liturgie,A,,2 Kor,169,,1:12–20,,,,dag,ja
+117,liturgie,E,,Mt,91,,22:23–33,,,,dag,ja
+118,liturgie,A,,Rom,119,,15:30–33,,,,dag,ja
+118,liturgie,E,,Mt,73,,17:24–18:4,,,,dag,ja
+119,liturgie,A,,1 Kor,131,,4:9–16,,,,dag,ja
+119,metten,E,,Joh,66,,21:1–14,,,,eothinon,ja
+119,liturgie,E,,Mt,72,,17:14–23,,,,dag,ja
+120,liturgie,A,,2 Kor,171,,2:3–15,,,,dag,ja
+120,liturgie,E,,Mt,94,,23:13–22,,,,dag,ja
+121,liturgie,A,,2 Kor,172,,2:14–3:3,,,,dag,ja
+121,liturgie,E,,Mt,95,,23:23–28,,,,dag,ja
+122,liturgie,A,,2 Kor,173,,3:4–11,,,,dag,ja
+122,liturgie,E,,Mt,96,,23:29–39,,,,dag,ja
+123,liturgie,A,,2 Kor,175,,4:1–6,,,,dag,ja
+123,liturgie,E,,Mt,99,,24:13–28,,,,dag,ja
+124,liturgie,A,,2 Kor,177,,4:13–18,,,,dag,ja
+124,liturgie,E,,Mt,100,,"24:27–33,42–51",,,,dag,ja
+125,liturgie,A,,1 Kor,123,,1:3–9,,,,dag,ja
+125,liturgie,E,,Mt,78,,19:3–12,,,,dag,ja
+126,liturgie,A,,1 Kor,141,,9:2–12,,,,dag,ja
+126,metten,E,,Joh,67,,21:15–25,,,,eothinon,–
+126,liturgie,E,,Mt,77,,18:23–35,,,,dag,ja
+127,liturgie,A,,2 Kor,179,,5:10–15,,,,dag,ja
+127,liturgie,E,,Mc,2,Б,1:9–15,,,,dag,ja
+128,liturgie,A,,2 Kor,180,,5:15–21,,,,dag,ja
+128,liturgie,E,,Mc,3,,1:16–22,,,,dag,ja
+129,liturgie,A,,2 Kor,182,А,6:11–16,,,,dag,ja
+129,liturgie,E,,Mc,4,,1:23–28,,,,dag,ja
+130,liturgie,A,,2 Kor,183,,7:1–10,,,,dag,ja
+130,liturgie,E,,Mc,5,,1:29–35,,,,dag,ja
+131,liturgie,A,,2 Kor,184,,7:10–16,,,,dag,ja
+131,liturgie,E,,Mc,9,,2:18–22,,,,dag,ja
+132,liturgie,A,,1 Kor,125,Б,1:26–29,ja,,,dag,ja
+132,liturgie,E,,Mt,82,,20:29–34,,,,dag,ja
+133,liturgie,A,,1 Kor,158,,15:1–11,,,,dag,ja
+133,metten,E,,Mt,116,,28:16–20,,,,eothinon,ja
+133,liturgie,E,,Mt,79,,19:16–26,,,,dag,ja
+134,liturgie,A,,2 Kor,186,,8:7–15,,,,dag,–
+134,liturgie,E,,Mc,11,,3:6–12,,,,dag,–
+135,liturgie,A,,2 Kor,187,,8:16–9:5,,,,dag,–
+135,liturgie,E,,Mc,12,,3:13–19,,,,dag,–
+136,liturgie,A,,2 Kor,189,,9:12–10:7,,,,dag,–
+136,liturgie,E,,Mc,13,,3:20–27,,,,dag,–
+137,liturgie,A,,2 Kor,190,,10:7–18,,,,dag,–
+137,liturgie,E,,Mc,14,,3:28–35,,,,dag,–
+138,liturgie,A,,2 Kor,192,,11:5–21,,,,dag,–
+138,liturgie,E,,Mc,15,,4:1–9,,,,dag,–
+139,liturgie,A,,1 Kor,126,,2:6–9,,,,dag,–
+139,liturgie,E,,Mt,90,А,22:15–22,,,,dag,–
+140,liturgie,A,,1 Kor,166,,16:13–24,,,,dag,–
+140,metten,E,,Mc,70,,16:1–8,,,,eothinon,ja
+140,liturgie,E,,Mt,87,,21:33–42,,,,dag,–
+141,liturgie,A,,2 Kor,195,,12:10–19,,,,dag,–
+141,liturgie,E,,Mc,16,,4:10–23,,,,dag,–
+142,liturgie,A,,2 Kor,196,,12:20–13:2,,,,dag,–
+142,liturgie,E,,Mc,17,,4:24–34,,,,dag,–
+143,liturgie,A,,2 Kor,197,,13:3–13,,,,dag,–
+143,liturgie,E,,Mc,18,,4:35–41,,,,dag,–
+144,liturgie,A,,Gal,198,,"1:1–10,20–2:5",,,,dag,–
+144,liturgie,E,,Mc,19,,5:1–20,,,,dag,–
+145,liturgie,A,,Gal,201,,2:6–10,,,,dag,–
+145,liturgie,E,,Mc,20,,"5:21–24,35–6:1",,,,dag,–
+146,liturgie,A,,1 Kor,130,А,4:1–5,,,,dag,–
+146,liturgie,E,,Mt,93,,23:1–12,,,,dag,–
+147,liturgie,A,,2 Kor,170,,1:21–2:4,,,,dag,–
+147,metten,E,,Mc,71,,16:9–20,,,,eothinon,ja
+147,liturgie,E,,Mt,89,,22:1–14,,,,dag,–
+148,liturgie,A,,Gal,202,,2:11–16,,,,dag,–
+148,liturgie,E,,Mc,21,,5:24–34,,,,dag,–
+149,liturgie,A,,Gal,204,,2:21–3:7,,,,dag,–
+149,liturgie,E,,Mc,22,,6:1–7,,,,dag,–
+150,liturgie,A,,Gal,207,,3:15–22,,,,dag,–
+150,liturgie,E,,Mc,23,,6:7–13,,,,dag,–
+151,liturgie,A,,Gal,208,Б,3:23–4:5,,,,dag,–
+151,liturgie,E,,Mc,25,,6:30–45,,,,dag,–
+152,liturgie,A,,Gal,210,Б,4:8–21,,,,dag,–
+152,liturgie,E,,Mc,26,,6:45–53,,,,dag,–
+153,liturgie,A,,1 Kor,132,,4:17–5:5,,,,dag,–
+153,liturgie,E,,Mt,97,,24:1–13,,,,dag,–
+154,liturgie,A,,2 Kor,176,,4:6–15,,,,dag,–
+154,metten,E,,Lc,112,,24:1–12,,,,eothinon,ja
+154,liturgie,E,,Mt,92,,22:34–46,,,,dag,–
+155,liturgie,A,,Gal,211,,4:28–5:10,,,,dag,–
+155,liturgie,E,,Mc,27,,6:54–7:8,,,,dag,–
+156,liturgie,A,,Gal,212,,5:11–21,,,,dag,–
+156,liturgie,E,,Mc,28,,7:5–16,,,,dag,–
+157,liturgie,A,,Gal,214,,6:2–10,,,,dag,–
+157,liturgie,E,,Mc,29,,7:14–24,,,,dag,–
+158,liturgie,A,,Ef,216,,1:1–9,,,,dag,–
+158,liturgie,E,,Mc,30,,7:24–30,,,,dag,–
+159,liturgie,A,,Ef,217,,1:7–17,,,,dag,–
+159,liturgie,E,,Mc,32,,8:1–10,,,,dag,–
+160,liturgie,A,,1 Kor,146,,10:23–28,,,,dag,–
+160,liturgie,E,,Mt,101,,24:34–44,,,,dag,–
+161,liturgie,A,,2 Kor,181,,6:1–10,,,,dag,–
+161,metten,E,,Lc,113,,24:12–35,,,,eothinon,–
+161,liturgie,E,,Mt,105,,25:14–30,,,,dag,–
+162,liturgie,A,,Ef,219,,1:22–2:3,,,,dag,–
+162,liturgie,E,,Mc,48,,10:46–52,,,,dag,–
+163,liturgie,A,,Ef,222,,2:19–3:7,,,,dag,–
+163,liturgie,E,,Mc,50,,11:11–23,,,,dag,–
+164,liturgie,A,,Ef,223,,3:8–21,,,,dag,–
+164,liturgie,E,,Mc,51,,11:23–26,,,,dag,–
+165,liturgie,A,,Ef,225,,4:14–19,,,,dag,–
+165,liturgie,E,,Mc,52,,11:27–33,,,,dag,–
+166,liturgie,A,,Ef,226,,4:17–25,,,,dag,–
+166,liturgie,E,,Mc,53,,12:1–12,,,,dag,–
+167,liturgie,A,,1 Kor,156,,14:20–25,,,,dag,–
+167,liturgie,E,,Mt,104,,25:1–13,,,,dag,–
+168,liturgie,A,,2 Kor,182,Б,6:16–7:1,ja,,,dag,–
+168,metten,E,,Lc,114,,24:36–53,,,,eothinon,–
+168,liturgie,E,,Mt,62,,15:21–28,,,,dag,–
+169,liturgie,A,,Ef,227,,4:25–32,,,,dag,–
+169,liturgie,E,,Lc,10,,3:19–22,,,,dag,–
+170,liturgie,A,,Ef,230,,5:20–26,,,,dag,–
+170,liturgie,E,,Lc,11,,3:23–4:1,,,,dag,–
+171,liturgie,A,,Ef,231,,5:25–33,,,,dag,–
+171,liturgie,E,,Lc,12,,4:1–15,,,,dag,–
+172,liturgie,A,,Ef,232,,5:33–6:9,,,,dag,–
+172,liturgie,E,,Lc,13,,4:16–22,,,,dag,–
+173,liturgie,A,,Ef,234,,6:18–24,,,,dag,–
+173,liturgie,E,,Lc,14,,4:22–30,,,,dag,–
+174,liturgie,A,,1 Kor,162,,15:39–45,,,,dag,–
+174,liturgie,E,,Lc,15,,4:31–36,,,,dag,–
+175,liturgie,A,,2 Kor,188,,9:6–11,,,,dag,–
+175,metten,E,,Joh,63,,20:1–10,,,,eothinon,–
+175,liturgie,E,,Lc,17,,5:1–11,,,,dag,–
+176,liturgie,A,,Fil,235,,1:1–7,,,,dag,–
+176,liturgie,E,,Lc,16,,4:37–44,,,,dag,–
+177,liturgie,A,,Fil,236,,1:8–14,,,,dag,–
+177,liturgie,E,,Lc,18,,5:12–16,,,,dag,–
+178,liturgie,A,,Fil,237,,1:12–20,,,,dag,–
+178,liturgie,E,,Lc,21,,5:33–39,,,,dag,–
+179,liturgie,A,,Fil,238,,1:20–27,,,,dag,–
+179,liturgie,E,,Lc,23,,6:12–19,,,,dag,–
+180,liturgie,A,,Fil,239,,1:27–2:4,,,,dag,–
+180,liturgie,E,,Lc,24,,6:17–23,,,,dag,–
+181,liturgie,A,,1 Kor,164,,15:58–16:3,,,,dag,–
+181,liturgie,E,,Lc,19,,5:17–26,,,,dag,–
+182,liturgie,A,,2 Kor,194,,11:31–12:9,,,,dag,–
+182,metten,E,,Joh,64,,20:11–18,,,,eothinon,–
+182,liturgie,E,,Lc,26,,6:31–36,,,,dag,–
+183,liturgie,A,,Fil,241,,2:12–16,,,,dag,–
+183,liturgie,E,,Lc,25,,6:24–30,,,,dag,–
+184,liturgie,A,,Fil,242,,2:16–23,,,,dag,–
+184,liturgie,E,,Lc,27,,6:37–45,,,,dag,–
+185,liturgie,A,,Fil,243,,2:24–30,,,,dag,–
+185,liturgie,E,,Lc,28,,6:46–7:1,,,,dag,–
+186,liturgie,A,,Fil,244,,3:1–8,,,,dag,–
+186,liturgie,E,,Lc,31,,7:17–30,,,,dag,–
+187,liturgie,A,,Fil,245,,3:8–19,,,,dag,–
+187,liturgie,E,,Lc,32,,7:31–35,,,,dag,–
+188,liturgie,A,,2 Kor,168,,1:8–11,,,,dag,–
+188,liturgie,E,,Lc,20,,5:27–32,,,,dag,–
+189,liturgie,A,,Gal,200,,1:11–19,,,,dag,–
+189,metten,E,,Joh,65,В,20:19–31,,,,eothinon,–
+189,liturgie,E,,Lc,30,,7:11–16,,,,dag,–
+190,liturgie,A,,Fil,248,,4:10–23,,,,dag,–
+190,liturgie,E,,Lc,33,,7:36–50,,,,dag,–
+191,liturgie,A,,Kol,249,А,"1:1–2,7–11",,,,dag,–
+191,liturgie,E,,Lc,34,,8:1–3,,,,dag,–
+192,liturgie,A,,Kol,251,,1:18–23,,,,dag,–
+192,liturgie,E,,Lc,37,,8:22–25,,,,dag,–
+193,liturgie,A,,Kol,252,,1:24–29,,,,dag,–
+193,liturgie,E,,Lc,41,,9:7–11,,,,dag,–
+194,liturgie,A,,Kol,253,,2:1–7,,,,dag,–
+194,liturgie,E,,Lc,42,,9:12–18,,,,dag,–
+195,liturgie,A,,2 Kor,174,,3:12–18,,,,dag,–
+195,liturgie,E,,Lc,22,,6:1–10,,,,dag,–
+196,liturgie,A,,Gal,203,,2:16–20,,,,dag,–
+196,metten,E,,Joh,66,,21:1–14,,,,eothinon,–
+196,liturgie,E,,Lc,35,,8:5–15,,,,dag,–
+197,liturgie,A,,Kol,255,,2:13–20,,,,dag,–
+197,liturgie,E,,Lc,43,,9:18–22,,,,dag,–
+198,liturgie,A,,Kol,256,,2:20–3:3,,,,dag,–
+198,liturgie,E,,Lc,44,,9:23–27,,,,dag,–
+199,liturgie,A,,Kol,259,,3:17–4:1,,,,dag,–
+199,liturgie,E,,Lc,47,,9:43–50,,,,dag,–
+200,liturgie,A,,Kol,260,А,4:2–9,,,,dag,–
+200,liturgie,E,,Lc,48,А,9:49–56,,,,dag (meerdere),–
+201,liturgie,A,,Kol,261,,4:10–18,,,,dag,–
+201,liturgie,E,,Lc,50,А,10:1–15,,,,dag,–
+202,liturgie,A,,2 Kor,178,,5:1–10,,,,dag,–
+202,liturgie,E,,Lc,29,,7:1–10,,,,dag,–
+203,liturgie,A,,Gal,215,А,6:11–18,,,,dag,–
+203,metten,E,,Joh,67,,21:15–25,,,,eothinon,–
+203,liturgie,E,,Lc,83,,16:19–31,,,,dag,–
+204,liturgie,A,,1 Tess,262,,1:1–5,,,,dag,–
+204,liturgie,E,,Lc,52,,10:22–24,,,,dag,–
+205,liturgie,A,,1 Tess,263,,1:6–10,,,,dag,–
+205,liturgie,E,,Lc,55,,11:1–10,,,,dag,–
+206,liturgie,A,,1 Tess,264,,2:1–8,,,,dag,–
+206,liturgie,E,,Lc,56,,11:9–13,,,,dag,–
+207,liturgie,A,,1 Tess,265,,2:9–14,,,,dag,–
+207,liturgie,E,,Lc,57,,11:14–23,,,,dag,–
+208,liturgie,A,,1 Tess,266,,2:14–19,,,,dag,–
+208,liturgie,E,,Lc,58,,11:23–26,,,,dag,–
+209,liturgie,A,,2 Kor,185,,8:1–5,,,,dag,–
+209,liturgie,E,,Lc,36,,8:16–21,,,,dag,–
+210,liturgie,A,,Ef,220,А,2:4–10,,,,dag,–
+210,metten,E,,Mt,116,,28:16–20,,,,eothinon,–
+210,liturgie,E,,Lc,38,,8:26–39,,,,dag,–
+211,liturgie,A,,1 Tess,267,,2:20–3:8,,,,dag,–
+211,liturgie,E,,Lc,59,,11:29–33,,,,dag,–
+212,liturgie,A,,1 Tess,268,,3:9–13,,,,dag,–
+212,liturgie,E,,Lc,60,,11:34–41,,,,dag,–
+213,liturgie,A,,1 Tess,269,,4:1–12,,,,dag,–
+213,liturgie,E,,Lc,61,,11:42–46,,,,dag,–
+214,liturgie,A,,1 Tess,271,,5:1–8,,,,dag,–
+214,liturgie,E,,Lc,62,,11:47–12:1,,,,dag,–
+215,liturgie,A,,1 Tess,272,,"5:9–13,24–28",,,,dag,–
+215,liturgie,E,,Lc,63,,12:2–12,,,,dag,–
+216,liturgie,A,,2 Kor,191,,11:1–6,,,,dag,–
+216,liturgie,E,,Lc,40,,9:1–6,,,,dag,–
+217,liturgie,A,,Ef,221,,2:14–22,,,,dag,–
+217,metten,E,,Mc,70,,16:1–8,,,,eothinon,–
+217,liturgie,E,,Lc,39,,8:40–56,,,,dag,–
+218,liturgie,A,,2 Tess,274,А,1:1–10,,,,dag,–
+218,liturgie,E,,Lc,65,,"12:13–15,22–31",,,,dag,–
+219,liturgie,A,,2 Tess,274,Б,1:10–2:2,ja,,,dag,–
+219,liturgie,E,,Lc,68,,12:42–48,,,,dag,–
+220,liturgie,A,,2 Tess,275,,2:1–12,,,,dag,–
+220,liturgie,E,,Lc,69,,12:48–59,,,,dag,–
+221,liturgie,A,,2 Tess,276,,2:13–3:5,,,,dag,–
+221,liturgie,E,,Lc,70,,13:1–9,,,,dag,–
+222,liturgie,A,,2 Tess,277,,3:6–18,,,,dag,–
+222,liturgie,E,,Lc,73,,13:31–35,,,,dag,–
+223,liturgie,A,,Gal,199,,1:3–10,,,,dag,–
+223,liturgie,E,,Lc,46,,9:37–43,,,,dag,–
+224,liturgie,A,,Ef,224,А,4:1–6,,,,dag,–
+224,metten,E,,Mc,71,,16:9–20,,,,eothinon,–
+224,liturgie,E,,Lc,53,,10:25–37,,,,dag,–
+225,liturgie,A,,1 Tim,278,,1:1–7,,,,dag,–
+225,liturgie,E,,Lc,75,,14:12–15,,,,dag,–
+226,liturgie,A,,1 Tim,279,,1:8–14,,,,dag,–
+226,liturgie,E,,Lc,77,,14:25–35,,,,dag,–
+227,liturgie,A,,1 Tim,281,,1:18–20; 2:8–15,,,,dag,–
+227,liturgie,E,,Lc,78,,15:1–10,,,,dag,–
+228,liturgie,A,,1 Tim,283,,3:1–13,,,,dag,–
+228,liturgie,E,,Lc,80,,16:1–9,,,,dag,–
+229,liturgie,A,,1 Tim,285,А,"4:4–8,16",,,,dag,–
+229,liturgie,E,,Lc,82,,16:15–18; 17:1–4,,,,dag,–
+230,liturgie,A,,Gal,205,,3:8–12,,,,dag,–
+230,liturgie,E,,Lc,49,,9:57–62,,,,dag,–
+231,liturgie,A,,Ef,229,,5:8–19,,,,dag,–
+231,metten,E,,Lc,112,,24:1–12,,,,eothinon,–
+231,liturgie,E,,Lc,66,,12:16–21,,,,dag,–
+232,liturgie,A,,1 Tim,285,В,5:1–10,ja,,,dag,–
+232,liturgie,E,,Lc,86,,17:20–25,,,,dag,–
+233,liturgie,A,,1 Tim,286,,5:11–21,,,,dag,–
+233,liturgie,E,,Lc,87,,17:26–37,,,,dag,–
+234,liturgie,A,,1 Tim,287,,5:22–6:11,,,,dag,–
+234,liturgie,E,,Lc,90,,"18:15–17,26–30",,,,dag,–
+235,liturgie,A,,1 Tim,289,,6:17–21,,,,dag,–
+235,liturgie,E,,Lc,92,,18:31–34,,,,dag,–
+236,liturgie,A,,2 Tim,290,А,"1:1–2,8–18",,,,dag,–
+236,liturgie,E,,Lc,95,,19:12–28,,,,dag,–
+237,liturgie,A,,Gal,213,,5:22–6:2,,,,dag,–
+237,liturgie,E,,Lc,51,Б,10:19–21,,,,dag,–
+238,liturgie,A,,Ef,233,,6:10–17,,,,dag,–
+238,metten,E,,Lc,113,,24:12–35,,,,eothinon,–
+238,liturgie,E,,Lc,71,,13:10–17,,,,dag,–
+239,liturgie,A,,2 Tim,294,,2:20–26,,,,dag,–
+239,liturgie,E,,Lc,97,,19:37–44,,,,dag,–
+240,liturgie,A,,2 Tim,297,,3:16–4:4,,,,dag,–
+240,liturgie,E,,Lc,98,,19:45–48,,,,dag,–
+241,liturgie,A,,2 Tim,299,,4:9–22,,,,dag,–
+241,liturgie,E,,Lc,99,,20:1–8,,,,dag,–
+242,liturgie,A,,Tit,300,Б,1:5–2:1,,,,dag,–
+242,liturgie,E,,Lc,100,,20:9–18,,,,dag,–
+243,liturgie,A,,Tit,301,,1:15–2:10,,,,dag,–
+243,liturgie,E,,Lc,101,,20:19–26,,,,dag,–
+244,liturgie,A,,Ef,218,,1:16–23,,,,dag,–
+244,liturgie,E,,Lc,67,,12:32–40,,,,dag,–
+245,liturgie,A,,Kol,250,,1:12–18,,,,dag,–
+245,metten,E,,Lc,114,,24:36–53,,,,eothinon,–
+245,liturgie,E,,Lc,76,,14:16–24,,,,alleen Menaion-kolom,–
+246,liturgie,A,,Hebr,308,,"3:5–11,17–19",,,,dag,–
+246,liturgie,E,,Lc,102,,20:27–44,,,,dag,–
+247,liturgie,A,,Hebr,310,,4:1–13,,,,dag,–
+247,liturgie,E,,Lc,106,,21:12–19,,,,dag,–
+248,liturgie,A,,Hebr,312,,5:11–6:8,,,,dag,–
+248,liturgie,E,,Lc,104,,"21:5–7,10–11,20–24",,,,dag,–
+249,liturgie,A,,Hebr,315,,7:1–6,,,,dag,–
+249,liturgie,E,,Lc,107,,21:28–33,,,,dag,–
+250,liturgie,A,,Hebr,317,,7:18–25,,,,dag,–
+250,liturgie,E,,Lc,108,А,21:37–22:8,,,,dag,–
+251,liturgie,A,,Ef,220,Б,2:11–13,ja,,,dag,–
+251,liturgie,E,,Lc,72,,13:18–29,,,,alleen Menaion-kolom,–
+252,liturgie,A,,Kol,257,,3:4–11,,,,dag,–
+252,metten,E,,Joh,63,,20:1–10,,,,eothinon,–
+252,liturgie,E,,Lc,85,,17:12–19,,,,dag,–
+253,liturgie,A,,Hebr,319,,8:7–13,,,,dag,–
+253,liturgie,E,,Mc,33,,8:11–21,,,,dag,–
+254,liturgie,A,,Hebr,321,А,"9:8–10,15–23",,,,dag,–
+254,liturgie,E,,Mc,34,,8:22–26,,,,dag,–
+255,liturgie,A,,Hebr,323,,10:1–18,,,,dag,–
+255,liturgie,E,,Mc,36,,8:30–34,,,,dag,–
+256,liturgie,A,,Hebr,326,,10:35–11:7,,,,dag,–
+256,liturgie,E,,Mc,39,,9:10–16,,,,dag,–
+257,liturgie,A,,Hebr,327,,"11:8,11–16",,,,dag,–
+257,liturgie,E,,Mc,41,,9:33–41,,,,dag,–
+258,liturgie,A,,Ef,228,,5:1–8,,,,dag,–
+258,liturgie,E,,Lc,74,,14:1–11,,,,dag,–
+259,liturgie,A,,Kol,258,,3:12–16,,,,dag,–
+259,metten,E,,Joh,64,,20:11–18,,,,eothinon,–
+259,liturgie,E,,Lc,91,,18:18–27,,,,dag,–
+260,liturgie,A,,Hebr,329,А,"11:17–23,27–31",,,,dag,–
+260,liturgie,E,,Mc,42,,9:42–10:1,,,,dag,–
+261,liturgie,A,,Hebr,333,А,12:25–26; 13:22–25,,,,dag,–
+261,liturgie,E,,Mc,43,,10:2–12,,,,dag,–
+262,liturgie,A,,Jak,50,,1:1–18,,,,dag,–
+262,liturgie,E,,Mc,44,,10:11–16,,,,dag,–
+263,liturgie,A,,Jak,51,,1:19–27,,,,dag,–
+263,liturgie,E,,Mc,45,,10:17–27,,,,dag,–
+264,liturgie,A,,Jak,52,,2:1–13,,,,dag,–
+264,liturgie,E,,Mc,46,,10:23–32,,,,dag,–
+265,liturgie,A,,Kol,249,Б,1:3–6,ja,,,dag,–
+265,liturgie,E,,Lc,81,,16:10–15,,,,dag,–
+266,liturgie,A,,1 Tim,280,Б,1:15–17,ja,,,dag,–
+266,metten,E,,Joh,65,В,20:19–31,,,,eothinon,–
+266,liturgie,E,,Lc,93,,18:35–43,,,,dag,–
+267,liturgie,A,,Jak,53,,2:14–26,,,,dag,–
+267,liturgie,E,,Mc,48,,10:46–52,,,,dag,–
+268,liturgie,A,,Jak,54,,3:1–10,,,,dag,–
+268,liturgie,E,,Mc,50,,11:11–23,,,,dag,–
+269,liturgie,A,,Jak,55,,3:11–4:6,,,,dag,–
+269,liturgie,E,,Mc,51,,11:23–26,,,,dag,–
+270,liturgie,A,,Jak,56,,4:7–5:9,,,,dag,–
+270,liturgie,E,,Mc,52,,11:27–33,,,,dag,–
+271,liturgie,A,,1 Petr,58,А,"1:1–2,10–12; 2:6–10",,,,dag,–
+271,liturgie,E,,Mc,53,,12:1–12,,,,dag,–
+272,liturgie,A,,1 Tess,273,,5:14–23,,,,dag,–
+272,liturgie,E,,Lc,84,,17:3–10,,,,dag,–
+273,liturgie,A,,1 Tim,285,Б,4:9–15,ja,,,dag,–
+273,metten,E,,Joh,66,,21:1–14,,,,eothinon,–
+273,liturgie,E,,Lc,94,,19:1–10,,,,dag,–
+274,liturgie,A,,1 Petr,59,,2:21–3:9,,,,dag,–
+274,liturgie,E,,Mc,54,,12:13–17,,,,dag,–
+275,liturgie,A,,1 Petr,60,,3:10–22,,,,dag,–
+275,liturgie,E,,Mc,55,,12:18–27,,,,dag,–
+276,liturgie,A,,1 Petr,61,,4:1–11,,,,dag,–
+276,liturgie,E,,Mc,56,,12:28–37,,,,dag,–
+277,liturgie,A,,1 Petr,62,,4:12–5:5,,,,dag,–
+277,liturgie,E,,Mc,57,,12:38–44,,,,dag,–
+278,liturgie,A,,2 Petr,64,,1:1–10,,,,dag,–
+278,liturgie,E,,Mc,58,,13:1–8,,,,dag,–
+279,liturgie,A,,2 Tim,293,,2:11–19,,,,dag,–
+279,liturgie,E,,Lc,88,,18:2–8,,,,dag,–
+280,liturgie,A,,2 Tim,296,,3:10–15,,,,dag,ja
+280,metten,E,zondag,,0,,,,,,,
+280,liturgie,E,,Lc,89,,18:10–14,,,,dag,ja
+281,liturgie,A,,2 Petr,66,,1:20–2:9,,,,dag,ja
+281,liturgie,E,,Mc,59,,13:9–13,,,,dag,ja
+282,liturgie,A,,2 Petr,67,,2:9–22,,,,dag,ja
+282,liturgie,E,,Mc,60,,13:14–23,,,,dag,ja
+283,liturgie,A,,2 Petr,68,,3:1–18,,,,dag,ja
+283,liturgie,E,,Mc,61,,13:24–31,,,,dag,ja
+284,liturgie,A,,1 Joh,69,,1:8–2:6,,,,dag,ja
+284,liturgie,E,,Mc,62,,13:31–14:2,,,,dag,ja
+285,liturgie,A,,1 Joh,70,,2:7–17,,,,dag,ja
+285,liturgie,E,,Mc,63,,14:3–9,,,,dag,ja
+286,liturgie,A,,2 Tim,295,,3:1–9,,,,dag,ja
+286,liturgie,E,,Lc,103,,20:45–21:4,,,,dag,ja
+287,liturgie,A,,1 Kor,135,,6:12–20,,,,dag,ja
+287,metten,E,zondag,,0,,,,,,,
+287,liturgie,E,,Lc,79,,15:11–32,,,,dag,ja
+288,liturgie,A,,1 Joh,71,,2:18–3:10,,,,dag,ja
+288,liturgie,E,,Mc,49,,11:1–11,,,,dag,ja
+289,liturgie,A,,1 Joh,72,,3:10–20,,,,dag,ja
+289,liturgie,E,,Mc,64,,14:10–42,,,,dag,ja
+290,liturgie,A,,1 Joh,73,А,3:21–4:6,,,,dag,ja
+290,liturgie,E,,Mc,65,,14:43–15:1,,,,dag,ja
+291,liturgie,A,,1 Joh,74,Б,4:20–5:21,,,,dag,ja
+291,liturgie,E,,Mc,66,,15:1–15,,,,dag,ja
+292,liturgie,A,,2 Joh,75,,1:1–13,,,,dag,ja
+292,liturgie,E,,Mc,68,,"15:22,25,33–41",,,,dag,ja
+293,liturgie,A,,1 Kor,146,,10:23–28,,,,dag,ja
+293,liturgie,A,мертвым,1 Tess,270,,4:13–17,,,,aanvullend,–
+293,liturgie,E,,Lc,105,,"21:8–9,25–27,33–36",,,,dag,ja
+294,liturgie,A,,1 Kor,140,,8:8–9:2,,,,dag,ja
+294,metten,E,zondag,,0,,,,,,,
+294,liturgie,E,,Mt,106,,25:31–46,,,,dag,ja
+295,liturgie,A,,3 Joh,76,,1:1–15,,,,dag,ja
+295,liturgie,E,,Lc,96,,19:29–40; 22:7–39,,,,dag,ja
+296,liturgie,A,,Jud,77,,1:1–10,,,,dag,ja
+296,liturgie,E,,Lc,109,,"22:39–42,45–23:1",,,,dag,ja
+298,liturgie,A,,Jud,78,,1:11–25,,,,dag,ja
+298,liturgie,E,,Lc,110,,"23:1–34,44–56",,,,dag,ja
+300,liturgie,A,,Rom,115,,14:19–26,,,,dag,ja
+300,liturgie,A,преподобным,Gal,213,,5:22–6:2,,,,aanvullend,ja
+300,liturgie,E,,Mt,16,,6:1–13,,,,dag,ja
+300,liturgie,E,отцев,Mt,43,,11:27–30,,,,aanvullend,ja
+301,liturgie,A,,Rom,112,,13:11–14:4,,,,dag,ja
+301,metten,E,zondag,,0,,,,,,,
+301,liturgie,E,,Mt,17,,6:14–21,,,,dag,ja
+307,liturgie,A,,Hebr,303,,1:1–12,,,,dag,ja
+307,liturgie,A,святому,2 Tim,292,,2:1–10,,,,aanvullend,ja
+307,liturgie,E,,Mc,10,,2:23–3:5,,,,dag,ja
+307,liturgie,E,святому,Joh,52,,15:17–16:2,,,,aanvullend,ja
+308,liturgie,A,,Hebr,329,Б,"11:24–26,32–12:2",ja,,,dag,ja
+308,moleben,A,,Rom,121,,16:17–24,,,,aanvullend,–
+308,metten,E,zondag,,0,,,,,,,
+308,liturgie,E,,Joh,5,,1:43–51,,,,dag,ja
+314,liturgie,A,,Hebr,309,,3:12–16,,,,dag,ja
+314,liturgie,A,За упокой,1 Tess,270,,4:13–17,,,,aanvullend,–
+314,liturgie,E,,Mc,6,,1:35–44,,,,dag,ja
+314,liturgie,E,за упокой,Joh,16,,5:24–30,,,,aanvullend,–
+315,liturgie,A,,Hebr,304,,1:10–2:3,,,,dag,ja
+315,liturgie,A,святаго,Hebr,318,А,7:26–8:2,,,,aanvullend,ja
+315,metten,E,zondag,,0,,,,,,,
+315,liturgie,E,,Mc,7,,2:1–12,,,,dag,ja
+315,liturgie,E,святому,Joh,36,,10:9–16,,,,aanvullend,ja
+321,liturgie,A,,Hebr,325,,10:32–38,,,,dag,ja
+321,liturgie,A,за упокой,1 Tess,270,,4:13–17,,,,aanvullend,–
+321,liturgie,E,,Mc,8,,2:13–17,,,,dag,ja
+321,liturgie,E,за упокой,Joh,16,,5:24–30,,,,aanvullend,–
+322,liturgie,A,,Hebr,311,А,4:14–5:6,,,,dag,ja
+322,metten,E,zondag,,0,,,,,,,
+322,liturgie,E,,Mc,37,,8:34–9:1,,,,dag,ja
+328,liturgie,A,,Hebr,313,,6:9–12,,,,dag,ja
+328,liturgie,A,за упокой,1 Kor,163,,15:47–57,,,,aanvullend,–
+328,liturgie,E,,Mc,31,,7:31–37,,,,dag,ja
+328,liturgie,E,за упокой,Joh,16,,5:24–30,,,,aanvullend,–
+329,liturgie,A,,Hebr,314,,6:13–20,,,,dag,ja
+329,liturgie,A,святаго,Ef,229,,5:8–19,,,,aanvullend,ja
+329,metten,E,zondag,,0,,,,,,,
+329,liturgie,E,,Mc,40,,9:17–31,,,,dag,ja
+329,liturgie,E,преподобному,Mt,10,А,4:25–5:12,,,,aanvullend,ja
+335,liturgie,A,,Hebr,322,,9:24–28,,,,dag,ja
+335,liturgie,A,Богородице,Hebr,320,,9:1–7,,,,aanvullend,ja
+335,liturgie,E,,Mc,35,,8:27–31,,gecorrigeerd uit Mc 11,,dag,ja
+335,liturgie,E,Богородице,Lc,54,,10:38–42; 11:27–28,,,,aanvullend,ja
+336,liturgie,A,,Hebr,321,Б,9:11–14,ja,,,dag,ja
+336,liturgie,A,преподобныя,Gal,208,А,3:23–29,,,,aanvullend,ja
+336,metten,E,zondag,,0,,,,,,,
+336,liturgie,E,,Mc,47,,10:32–45,,,,dag,ja
+336,liturgie,E,преподобней,Lc,33,,7:36–50,,,,aanvullend,ja
+342,liturgie,A,,Hebr,333,Б,12:28–13:8,ja,,,dag,ja
+342,liturgie,E,,Joh,39,,11:1–45,,,,dag,ja
+343,liturgie,A,,Fil,247,,4:4–9,,,,dag,ja
+343,metten,E,,Mt,83,А,"21:1–11,15–17",,,,dag,ja
+343,liturgie,E,,Joh,41,А,12:1–18,,,,dag,ja
+344,metten,E,,Mt,84,Б,21:18–43,,,,dag,ja
+344,liturgie,E,,Mt,98,,24:3–35,,,,dag,ja
+345,metten,E,,Mt,90,Б,22:15–23:39,,,,dag,ja
+345,liturgie,E,,Mt,102,,24:36–26:2,,,,dag,ja
+346,metten,E,,Joh,41,Б,12:17–50,ja,,,dag,ja
+346,liturgie,E,,Mt,108,,26:6–16,,,,dag,ja
+347,liturgie,A,,1 Kor,149,,11:23–32,,,,dag,ja
+347,metten,E,,Lc,108,Б,22:1–39,ja,,,dag,ja
+347,liturgie,E,,Mt,107,,26:1–20; Joh. 13:3–17; Mt. 26:21–39; Lc. 22:43–45; Mt. 26:40–27:2,,,,dag,ja
+347,voetwassing,E,,Joh,44,,13:1–11,,,,dag,–
+347,na voetwassing,E,,Joh,45,,13:12–17,,,,dag,–
+348,uur 1,A,,Gal,215,Б,6:14–18,ja,,,dag,ja
+348,uur 3,A,,Rom,88,Б,5:6–11,ja,,,dag,ja
+348,uur 6,A,,Hebr,306,,2:11–18,,,,dag,ja
+348,uur 9,A,,Hebr,324,,10:19–31,,,,dag,ja
+348,vespers,A,,1 Kor,125,А,1:18–24,,,,dag,ja
+348,lijden 1,E,,Joh,46,,13:31–18:1,,,Ныне прославися Сын Человеческий: Конец: И ученицы Его.,dag,ja
+348,lijden 2,E,,Joh,58,,18:1–28,,,Изыде Иисус со ученики Своими: Конец: Но да ядят фаску.,dag,ja
+348,lijden 3,E,,Mt,109,,26:57–75,,,Воини емше Иисуса ведоша: Конец: Плакася горько.,dag,ja
+348,lijden 4,E,,Joh,59,А,18:28–19:16,,,"Ведоша Иисуса от Каиафы: Конец: Предаде Его им, да распнется.",dag,ja
+348,lijden 5,E,,Mt,111,,27:3–32,,,Видев Иуда предавый Иисуса: Конец: Понести крест Его.,dag,ja
+348,lijden 6,E,,Mc,67,А,15:16–32,,,Воини ведоша Иисуса: Конец: Веру имем Ему.,dag,ja
+348,lijden 7,E,,Mt,113,,27:33–54,,,Пришедше воини на место: Конец: Воистинну Божий Сын бе Сей.,dag,ja
+348,lijden 8,E,,Lc,111,,23:32–49,,,Ведяху со Иисусом и ина два: Конец: Зряще сих.,dag,ja
+348,lijden 9,E,,Joh,61,А,19:25–37,,,Стояху при кресте Иисусове: Конец: Егоже прободоша.,dag,ja
+348,lijden 10,E,,Mc,69,А,15:43–47,,,Прииде Иосиф от Аримафеа: Конец: Где Его полагаху.,dag,ja
+348,lijden 11,E,,Joh,62,,19:38–42,,,Моли Пилата Иосиф: Конец: Положиста Иисуса.,dag,ja
+348,lijden 12,E,,Mt,114,,27:62–66,,,"Во утрий день, иже есть по пятце: Конец: Знаменавше камень с кустодиею.",dag,ja
+348,uur 1,E,,Mt,110,А,27:1–56,,,Утру бывшу: Конец: И мати сыну Зеведеову.,dag,ja
+348,uur 3,E,,Mc,67,Б,15:16–41,,,Воини ведоша Иисуса: Конец: С ним во Иерусалим.,dag,ja
+348,uur 6,E,,Lc,111,,23:32–49,,,Ведяху со Иисусом и ина два злодея: Конец: Зряще сих.,dag,ja
+348,uur 9,E,,Joh,59,Б,18:28–19:37,,,Ведоша Иисуса от Каиафы в претор: Конец: Егоже прободоша.,dag,ja
+348,vespers,E,,Mt,110,Б,"27:1–38; Lc. 23:39–43; Mt. 27:39–43,45–54; Joh. 19:31–37; Mt. 27:55–61",,Чти якоже пишет.,,dag,ja
+349,metten,A,,1 Kor,133,,5:6–8,,конец в 206-м зачале,,dag,ja
+349,liturgie,A,,Rom,91,,6:3–11,,,,dag,ja
+349,metten,E,,Mt,114,,27:62–66,,,,dag,ja
+349,liturgie,E,,Mt,115,,28:1–20,,,,dag,ja
