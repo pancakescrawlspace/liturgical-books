@@ -22,8 +22,9 @@
   Joh: "Johannes (Ин.)",
 )
 
-// Tabel met alle zatsjala van één evangelie: nummer, verzen en de titel
-// uit het commentaar van Boecharev (in de oorspronkelijke Russische vorm).
+// Tabel met alle zatsjala van één evangelie: nummer, verzen, de titel
+// uit het commentaar van Boecharev (in de oorspronkelijke Russische vorm)
+// en het liturgische gebruik volgens de lijst van Azboeka very.
 #let zatsjalatabel(boek) = {
   let rijen = data.filter(r => r.boek == boek)
   let titel(r) = {
@@ -33,18 +34,25 @@
     [#r.titel.trim(".", at: end) \
       #text(size: 7.5pt, fill: if kleur == black { luma(35%) } else { luma(60%) }, r.titel_nl.trim(".", at: end))]
   }
+  // Beweeglijke cyclus, heiligenkalender en bijzondere diensten, elk op een
+  // eigen regel.
+  let gebruik(r) = {
+    let delen = (r.beweeglijke_cyclus, r.menaion, r.bijzondere_diensten).filter(d => d != "")
+    text(size: 7.5pt, delen.join(linebreak()))
+  }
   set text(size: 8.5pt)
   set par(justify: false)
   table(
-    columns: (auto, 3.6cm, 1fr),
+    columns: (auto, 3.2cm, 1.4fr, 1fr),
     inset: (x: 4pt, y: 2.4pt),
     stroke: (x, y) => (bottom: if y == 0 { 0.6pt } else { 0.15pt + luma(75%) }),
-    table.header([*Nr.*], [*Verzen*], [*Titel (Boecharev); daaronder een Nederlandse vertaling*]),
+    table.header([*Nr.*], [*Verzen*], [*Titel (Boecharev); daaronder een Nederlandse vertaling*], [*Gebruik*]),
     ..rijen
       .map(r => (
         align(right, [#r.nr#r.fragment]),
         [#r.verzen#if r.gecorrigeerd == "ja" [ †]],
         titel(r),
+        gebruik(r),
       ))
       .flatten(),
   )
@@ -106,7 +114,7 @@ gecontroleerd is, en welke onzekerheden er overblijven.
 
 = Bronnen en werkwijze <werkwijze>
 
-== De lijst
+== De lijst <lijst>
 
 De lijst is overgenomen uit het overzicht «Список всех богослужебных зачал
 Евангелия» (‘Lijst van alle liturgische zatsjala van het Evangelie’) op het
@@ -127,7 +135,7 @@ het laatste nummer.
 Het beginvers van ieder fragment is vergeleken met de zatsjalomarkeringen in
 twee digitale Kerkslavische teksten van de evangeliën (de Elizabeth-bijbel):
 
-- *Azboeka very* @azbyka-biblia, in burgerlijk schrift. Alle 89 hoofdstukken
+- *_Azboeka very_* @azbyka-biblia, in burgerlijk schrift. Alle 89 hoofdstukken
   zijn opgehaald via adressen van de vorm
   #link("https://azbyka.ru/biblia/?Mt.1&c")[`https://azbyka.ru/biblia/?Mt.1&c`],
   met `Mt.1`–`Mt.28`, `Mk.1`–`Mk.16`, `Lk.1`–`Lk.24` en `Jn.1`–`Jn.21`. De
@@ -137,7 +145,7 @@ twee digitale Kerkslavische teksten van de evangeliën (de Elizabeth-bijbel):
   liturgische berekeningen. De markeringen hebben hier de vorm
   “(Зача́ло _N_)” of “(Заⷱ҇ _N_)”.
 
-Beide teksten markeren elk 366 van de 368 nummers. Bij Azboeka very
+Beide teksten markeren elk 366 van de 368 nummers. Bij _Azboeka very_
 ontbreken Mt 70 en Mt 104. Bij Ponomar ontbreken Mt 65 en Mt 107, maar
 Ponomar heeft een markering “64” bij Mt 16:1 en “101” bij Mt 26:1. Dat zijn
 kennelijk drukfouten voor 65 en 107. Samen dekken de twee teksten dus alle
@@ -146,9 +154,9 @@ kennelijk drukfouten voor 65 en 107. Samen dekken de twee teksten dus alle
 De 364 nummers die beide teksten markeren, staan in beide teksten in
 hetzelfde vers. Er zijn drie kleine verschillen:
 
-- Ponomar markeert Mt 83 zowel bij 21:1 als bij 21:12; Azboeka very alleen bij
+- Ponomar markeert Mt 83 zowel bij 21:1 als bij 21:12; _Azboeka very_ alleen bij
   21:12.
-- Azboeka very heeft een extra markering “17” bij Joh 6:1.
+- _Azboeka very_ heeft een extra markering “17” bij Joh 6:1.
 - Ponomar heeft drie ongenummerde markeringen “(Заⷱ҇)”: bij Mt 7:7, Lc 9:51 en
   Lc 10:19. Dat zijn precies de beginverzen van de varianten Mt 20Б, Lc 48Б
   en Lc 51Б.
@@ -163,7 +171,7 @@ precies met de markering. De 26 afwijkingen vallen in vier groepen:
 + *Begin midden in een vers* (11 gevallen). In beide teksten staat de
   markering midden in vers _v_, terwijl de lijst het zatsjalo pas bij vers
   _v_ + 1 laat beginnen. Deze gevallen zijn gecorrigeerd (zie @correcties).
-+ *Ontbrekende markeringen bij Azboeka very* (Mt 70 en Mt 104). Ponomar
++ *Ontbrekende markeringen bij _Azboeka very_* (Mt 70 en Mt 104). Ponomar
   markeert deze bij 17:1 en 25:1, zoals in de lijst. Zie @twijfel.
 + *Bijzondere gevallen.* Mt 83А: zie @leeswijzer. Lc 52: beide teksten
   markeren 10:23 en de lijst geeft 10:22. Zie @twijfel.
@@ -224,7 +232,7 @@ zelf staat in de voetnoot.
 Hetzelfde item bevat ook een liturgisch Evangelie in de Russische synodale
 vertaling, met de tekst per zatsjalo uitgeschreven @ia-ru. De OCR van dat
 bestand is wel goed leesbaar. De indeling in fragmenten met А/Б komt daarin
-precies overeen met de lijst van Azboeka very. Het is dus waarschijnlijk geen
+precies overeen met de lijst van _Azboeka very_. Het is dus waarschijnlijk geen
 onafhankelijke bron voor de lijst. Het is wel gebruikt om de tekst van Lc 52
 na te gaan.
 
@@ -237,7 +245,7 @@ na te gaan.
     inset: (x: 4pt, y: 3pt),
     stroke: (x, y) => (bottom: if y == 0 { 0.6pt } else { 0.2pt }),
     table.header([*Bron*], [*Wat*], [*Resultaat*]),
-    [@azbyka-spisok], [Lijst van alle zatsjala (Azboeka very)],
+    [@azbyka-spisok], [Lijst van alle zatsjala (_Azboeka very_)],
       [Basis van dit document: 398 fragmenten met verzen en gebruik.],
     [@azbyka-zachalo], [Encyclopedie-artikel «Зачало»], [Definitie (§ 1).],
     [@azbyka-biblia], [Kerkslavische tekst, 89 hoofdstukken],
@@ -270,9 +278,9 @@ na te gaan.
       (pp. 286–288).],
     [@ia-commentaries], [Internet Archive: scans van commentaren], [Bevat
       Boecharev Mt, Mc en Lc, niet Joh.],
-    [@azbyka-evb], [Liturgisch Evangelie (Azboeka very)], [Per zatsjalo
+    [@azbyka-evb], [Liturgisch Evangelie (_Azboeka very_)], [Per zatsjalo
       beginwoorden, verwijzing en gebruik; geen titels.],
-    [@azbyka-sinopsis], [Evangeliesynopsis (Azboeka very)], [Titels van
+    [@azbyka-sinopsis], [Evangeliesynopsis (_Azboeka very_)], [Titels van
       synopsis-perikopen, niet van zatsjala; niet bruikbaar.],
     [@neb], [Nationale Elektronische Bibliotheek (НЭБ)], [Catalogus niet
       bereikbaar («Отключите VPN»).],
@@ -300,7 +308,7 @@ twee manieren om het beginvers op te geven:
 + het vers waarin het zatsjalo volgens de markering in de tekst begint;
 + het vers waar de voorlezer na de formule verdergaat.
 
-*In dit document wordt steeds het eerste bedoeld.* De lijst van Azboeka very
+*In dit document wordt steeds het eerste bedoeld.* De lijst van _Azboeka very_
 volgt in bijna alle gevallen ook die werkwijze. Het lectionarium van Ponomar
 volgt meestal de tweede. Bijvoorbeeld bij Mt 89: de lijst geeft 22:1–14, het
 lectionarium 22:2–14. Een begin midden in een vers wordt in de tabellen niet
@@ -319,7 +327,7 @@ uitgaven het enige nummer dat twee verschillende fragmenten aanduidt:
 83А = 21:1–11, 15–17 en 83Б = 21:12–14, 17–20. In sommige uitgaven heeft de
 tweede lezing geen eigen nummer en heet zij «зачало 83 от полу» (‘zatsjalo
 83 vanaf de helft’) @azbyka-spisok. Ponomar markeert 83 bij 21:1 en bij
-21:12, Azboeka very alleen bij 21:12.
+21:12, _Azboeka very_ alleen bij 21:12.
 
 *Versnummering.* De versnummers volgen de Kerkslavische en Russische synodale
 nummering. Die wijkt op enkele plaatsen af van de westerse; zie Mc 13 en
@@ -330,7 +338,7 @@ Nederlandse vertalingen, is niet systematisch gecontroleerd.
 
 == Mt 70 en Mt 104
 
-In de Kerkslavische tekst van Azboeka very ontbreken de markeringen van
+In de Kerkslavische tekst van _Azboeka very_ ontbreken de markeringen van
 Mt 70 en Mt 104. Alle andere bronnen bevestigen de lijst:
 
 - Ponomar markeert Mt 70 bij 17:1 en Mt 104 bij 25:1 @ponomar-elis.
@@ -391,7 +399,7 @@ genomen. Daarnaast is Mt 52Б gecorrigeerd, waarvan het tweede deel zatsjalo
 Mt 54 is (zie @lectionarium).
 
 In de tabellen zijn deze twaalf fragmenten met † gemarkeerd. De laatste kolom
-geeft het beginvers in de Kerkslavische tekst van Azboeka very; ‖ staat op de
+geeft het beginvers in de Kerkslavische tekst van _Azboeka very_; ‖ staat op de
 plaats van de markering “[Зач. _N_.]”.
 
 #{
@@ -425,7 +433,7 @@ zatsjalo een kop van de vorm «Зач. 25-е. Исцеление слуги со
 25: de genezing van de knecht van de hoofdman’), met daaronder de gelegenheid
 waarop het gelezen wordt. De commentaren op Matteüs (1899) @bukharev-mt,
 Marcus (1900) @bukharev-mk en Lucas (1902) @bukharev-lk staan als
-doorzoekbare tekst op Azboeka very. Scans van dezelfde drukken staan op het
+doorzoekbare tekst op _Azboeka very_. Scans van dezelfde drukken staan op het
 Internet Archive @ia-commentaries.
 
 *Werkwijze (Matteüs, Marcus, Lucas).* De koppen zijn uit de HTML-tekst van
@@ -447,7 +455,7 @@ die titel.
 
 *Wat de titels zijn en niet zijn.* De titels zijn die van Boecharev, niet die
 van de Kerk. Ze zijn hier letterlijk overgenomen, met de schrijfwijze en de
-kleine tikfouten van de transcriptie op Azboeka very (bijvoorbeeld
+kleine tikfouten van de transcriptie op _Azboeka very_ (bijvoorbeeld
 «младенцевв»); alleen een punt aan het eind is weggelaten. Een paar dingen
 vallen op:
 
@@ -462,7 +470,7 @@ vallen op:
   titel.
 - Bij vier zatsjala in Lucas (Lc 75, 84, 97 en 108А) bestaat de kop bij
   Boecharev alleen uit het nummer. Daar staat in de tabel een streepje.
-- In enkele koppen op Azboeka very wijkt het nummer af van de lijst. Of dat
+- In enkele koppen op _Azboeka very_ wijkt het nummer af van de lijst. Of dat
   aan de oorspronkelijke druk of aan de transcriptie ligt, is niet
   nagegaan. De titel is in die gevallen op grond van het beginvers
   toegekend:
@@ -493,7 +501,7 @@ de bron, zoals «Отчет» voor «Ответ» bij Mc 55, zijn in de vertalin
 stilzwijgend verbeterd; het origineel is ongewijzigd gelaten.
 
 *Johannes.* Boecharevs commentaar op Johannes (2e druk, 1915) staat op
-Azboeka very alleen als scan zonder tekstlaag, die pas na inloggen te
+_Azboeka very_ alleen als scan zonder tekstlaag, die pas na inloggen te
 downloaden is @bukharev-jn. Het Internet Archive heeft dit deel niet, en de
 catalogus van de Russische Nationale Elektronische Bibliotheek (НЭБ) was
 vanaf hier niet bereikbaar. De titels voor Johannes zijn daarom met de hand
@@ -501,7 +509,7 @@ overgenomen uit de inhoudsopgave («Оглавление») op pp. 286–288 van
 Daar staat bij iedere titel ook het versbereik van Boecharevs gedeelte
 (bijvoorbeeld «Ст. 1—17. Зач. 1-е. …»), wat het toekennen eenvoudig maakt.
 De druk van 1915 gebruikt de oude spelling (ѣ, і, ѳ, ъ). Om aan te sluiten
-bij de andere drie evangeliën, waarvan Azboeka very een transcriptie in de
+bij de andere drie evangeliën, waarvan _Azboeka very_ een transcriptie in de
 moderne spelling geeft, staat in de tabellen en in de kolom `titel` een
 versie in moderne spelling. De kolom `titel_kop` bevat de titel in de
 oorspronkelijke spelling. Drie gedeelten in de inhoudsopgave hebben geen
@@ -526,18 +534,34 @@ leveren daar de titel. Het nummer 35 komt twee keer voor, bij 9:39 en bij
   onafhankelijk van elkaar gedigitaliseerd zijn, is niet vast te stellen.
   Ze verschillen in schrift en spelling en hebben elk eigen fouten. Het
   Russische liturgische Evangelie op het Internet Archive hangt vermoedelijk
-  samen met de lijst van Azboeka very (zie @scans).
-- *Gebruikskolom.* In de lijst stond bij Lc 1 het feest van de Geboorte van
-  Johannes de Doper op «24 июля» (24 juli). Dat is in `zachala.csv`
-  gecorrigeerd tot «24 июня» (24 juni). De overige gebruiksgegevens zijn
-  ongewijzigd uit de lijst overgenomen en niet gecontroleerd.
+  samen met de lijst van _Azboeka very_ (zie @scans).
+- *Gebruikskolom.* In de lijst staat het feest van de Geboorte van
+  Johannes de Doper bij Lc 1 (liturgie) en Lc 3Б (metten) op «24 июля» (24
+  juli). Dat is in `zachala.csv` gecorrigeerd tot «24 июня» (24 juni), de
+  datum van het feest. Drie andere bronnen geven deze lezingen bij 24 juni:
+  het register van de heiligenkalender in het liturgische Evangelie («Месяц
+  иуний … 24. Рождество честнаго славнаго пророка, Предтечи и Крестителя
+  Иоанна. На утрени Евангелие Луки, зачало 3. На литургии Евангелие Луки,
+  зачало 1») @azbyka-evb; de kop van Boecharev bij Lc 1 («Читается 23-го
+  сент., в день Зачатия, и 24-го июня, в день Рождества Предтечи и
+  Крестителя Иоанна на литургии») @bukharev-lk; en het lectionarium van
+  Ponomar, dat bij dit feest Lc 1:24–25, 57–68, 76, 80 (zatsjalo 3) voor
+  de metten en Lc 1:1–25, 57–68, 76, 80 (zatsjalo 1) voor de liturgie
+  geeft @ponomar-lect. De overige gebruiksgegevens zijn ongewijzigd uit de
+  lijst overgenomen en niet gecontroleerd.
 
 = De zatsjala per evangelie <tabellen>
 
 Nummers met een letter (А, Б, В) zijn fragmenten van hetzelfde zatsjalo
 (@leeswijzer). Een † betekent dat het beginvers is gecorrigeerd
 (@correcties). De titels zijn die van Boecharev (@titels), met een
-Nederlandse vertaling eronder; een titel in grijs is overgenomen van het hoofdfragment.
+Nederlandse vertaling eronder; een titel in grijs is overgenomen van het
+hoofdfragment. De kolom ‘Gebruik’ geeft de gelegenheden waarop het fragment
+gelezen wordt: achtereenvolgens de beweeglijke cyclus, de heiligenkalender
+en de bijzondere diensten, elk op een eigen regel. Deze gegevens komen uit de
+gebruikskolommen van de lijst van _Azboeka very_ @azbyka-spisok (zie
+@lijst). Ze zijn in het Russisch gelaten en, op de datum bij Lc 1 en Lc 3Б na,
+ongewijzigd en ongecontroleerd overgenomen (@beperkingen).
 
 #for (boek, naam) in boeknamen {
   heading(level: 2, numbering: none)[#naam]
@@ -552,7 +576,7 @@ worden opgebouwd:
 - `zachala.csv`: alle 398 fragmenten. Kolommen:
   - `boek`, `nr`, `fragment` en `verzen` (zoals in dit document);
   - `titel`: de titel van Boecharev; `titel_nl`: de Nederlandse vertaling; `titel_kop`: zijn volledige kop zoals
-    die op Azboeka very staat (voor Johannes: zoals in de inhoudsopgave van
+    die op _Azboeka very_ staat (voor Johannes: zoals in de inhoudsopgave van
     de druk van 1915, in de oude spelling); `titel_opmerking`: of de titel van het
     hoofdfragment is overgenomen, of dat het nummer in de bron afwijkt;
   - `gecorrigeerd`;

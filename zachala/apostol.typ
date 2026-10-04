@@ -139,20 +139,20 @@ van de lijst maar een eigenaardigheid van de Apostel zelf:
 - *302* is zowel Tit 2:11–14, 3:4–7 en Tit 3:8–15 als de hele brief aan
   Filemon.
 
-De Kerkslavische tekst op Azboeka very onderscheidt deze gevallen met
+De Kerkslavische tekst op _Azboeka very_ onderscheidt deze gevallen met
 letters (68А en 68Б, 302А, 302Б en 302В); in de tabellen staat het nummer
 gewoon bij het boek waarin het voorkomt.
 
 *Fragmenten.* Zoals bij het Evangelie worden sommige zatsjala bij
 verschillende gelegenheden in verschillende lengtes gelezen. De lijst geeft
 die varianten aan met А, Б, В en Г (bijvoorbeeld 1 Petr 58А–58Г). In de
-Apostel van Azboeka very staan deze letters ook in de Kerkslavische tekst
+Apostel van _Azboeka very_ staan deze letters ook in de Kerkslavische tekst
 zelf.
 
 = Bronnen en werkwijze <werkwijze>
 
 De werkwijze is dezelfde als bij het Evangelie (zie het document over de
-evangeliezatsjala). De lijst komt van Azboeka very, en ieder fragment is aan
+evangeliezatsjala). De lijst komt van _Azboeka very_, en ieder fragment is aan
 vier andere bronnen getoetst.
 
 + *De lijst* «Список всех богослужебных зачал Апостола» @azbyka-apostol-spisok:
@@ -161,13 +161,13 @@ vier andere bronnen getoetst.
   tabelkoppen van de lijst kloppen niet overal met de rijen eronder
   (bijvoorbeeld 44 boven Romeinen, terwijl er 43 nummers volgen); die koppen
   zijn niet gebruikt.
-+ *De Kerkslavische tekst van Azboeka very* @azbyka-biblia-apostol, alle 149
++ *De Kerkslavische tekst van _Azboeka very_* @azbyka-biblia-apostol, alle 149
   hoofdstukken. De markeringen “[Зач. _N_.]” dekken alle 335 nummers; bij
   varianten staat de letter erbij (“Зач. 154А.”).
 + *De Kerkslavische tekst van Ponomar* @ponomar-elis-apostol. Deze markeert
   alle nummers behalve 1 Petr 59 en Kol 255, en heeft daarnaast ongenummerde
   markeringen “(Заⷱ҇)” op de beginverzen van veel varianten.
-+ *Het liturgische Apostelboek van Azboeka very* @azbyka-apb, in burgerlijk
++ *Het liturgische Apostelboek van _Azboeka very_* @azbyka-apb, in burgerlijk
   schrift: per zatsjalo de tekst, de verwijzing en het gebruik.
 + *Het lectionarium van Ponomar* @ponomar-lect, met halve verzen (a, b).
 
@@ -175,7 +175,7 @@ Waar deze bronnen het niet eens waren, zijn bovendien twee gedrukte
 uitgaven van de Apostel bekeken, als afbeelding:
 
 - de liturgische Apostel van de uitgeverij van het Moskous Patriarchaat
-  (2001), in kerkschrift, als scan op Azboeka very @azbyka-apb-cu (alleen
+  (2001), in kerkschrift, als scan op _Azboeka very_ @azbyka-apb-cu (alleen
   na inloggen te downloaden);
 - de Kerkslavische Apostel die in 1955 in Rome is gedrukt @ia-rym, een
   uitgave van de Ruthenische recensie voor de oosterse katholieken, met
@@ -183,7 +183,7 @@ uitgaven van de Apostel bekeken, als afbeelding:
   Kerkslavisch onbruikbaar.
 
 *Resultaat.* Van de 382 fragmenten begonnen er 340 precies bij een
-markering in de tekst van Azboeka very. Van de overige 42 zijn er 25
+markering in de tekst van _Azboeka very_. Van de overige 42 zijn er 25
 gecorrigeerd (@correcties). De andere 17 zijn in orde: 12 varianten waarvan
 de tekst het beginvers niet apart markeert, de vier dubbele nummers in
 Jakobus, 2 Petrus en 1 Johannes (die de tekst met een letter markeert), en
@@ -198,7 +198,7 @@ beide. (Halve verzen zijn daarbij buiten beschouwing gelaten.)
 
 De correcties vallen in vier soorten. Op Hand 48 na (zie hieronder) zijn
 alle bronnen die het betreffende zatsjalo bevatten het steeds met elkaar
-eens, en oneens met de lijst. Het liturgische Apostelboek van Azboeka very
+eens, en oneens met de lijst. Het liturgische Apostelboek van _Azboeka very_
 mist alleen 1 Kor 133 en Gal 206, en de tekst van Ponomar alleen 1 Petr 59;
 daar beslissen de overige bronnen.
 
@@ -214,11 +214,11 @@ daar beslissen de overige bronnen.
 - *Verkeerd vers* (2 gevallen): Gal 206 (3:13, niet 3:12) en Kol 254 (2:8,
   niet 2:2).
 - *Een letter*: Filemon staat in de lijst als 302Б, een letter die de lijst
-  al voor Tit 3:8–15 gebruikt; de tekst van Azboeka very heeft hier 302В.
+  al voor Tit 3:8–15 gebruikt; de tekst van _Azboeka very_ heeft hier 302В.
 
 Een bijzonder geval is *Hand 48*. Beide digitale teksten zetten de
 markering bij 25:14, en zo staat het ook in de lijst. Het liturgische
-Apostelboek van Azboeka very, het lectionarium van Ponomar en beide gedrukte
+Apostelboek van _Azboeka very_, het lectionarium van Ponomar en beide gedrukte
 Apostels (Moskou 2001 en Rome 1955) laten het zatsjalo echter in 25:13
 beginnen, bij de woorden «Агриппа царь» (@hand48). Net als bij Lc 52 in het
 Evangelie is hier de liturgische uitgave gevolgd.
@@ -244,7 +244,7 @@ Evangelie is hier de liturgische uitgave gevolgd.
 }
 
 Daarnaast vond de vergelijking twee fouten in de digitale teksten zelf,
-die de lijst niet raken: Azboeka very heeft een extra markering “47” bij
+die de lijst niet raken: _Azboeka very_ heeft een extra markering “47” bij
 Hand 22:1, en Ponomar markeert 1 Joh 69 bij 1:6 en 1 Tess 273 bij 5:12 in
 plaats van 1:8 en 5:14.
 
@@ -255,7 +255,7 @@ gehaald, die per zatsjalo zijn ingedeeld. Voor de Apostel is geen
 vergelijkbare bron gevonden:
 
 - Boecharev heeft geen commentaar op de Apostel geschreven; zijn werklijst op
-  Azboeka very bevat alleen de vier evangeliecommentaren @bukharev-author.
+  _Azboeka very_ bevat alleen de vier evangeliecommentaren @bukharev-author.
 - Bisschop Michail (Loezin) schreef een «Толковый Апостол», maar alleen over
   Handelingen en de katholieke brieven @luzin-acts @luzin-cath, en met een
   eigen indeling in gedeelten met versbereik, niet per zatsjalo.
@@ -273,7 +273,7 @@ De tabellen geven daarom alleen nummers en verzen.
   afgezien van halve verzen, met alle fragmenten overeen; ze zijn niet aan
   een gedrukte Apostel getoetst.
 - *Afhankelijkheid van bronnen.* Drie van de vijf bronnen (de lijst, de
-  Kerkslavische tekst en het liturgische Apostelboek) komen van Azboeka very.
+  Kerkslavische tekst en het liturgische Apostelboek) komen van _Azboeka very_.
   Dat ze elkaar op 26 plaatsen tegenspreken, laat zien dat ze niet van elkaar
   zijn overgeschreven, maar volledig onafhankelijk zijn ze waarschijnlijk niet.
 - *Recensie.* De gedrukte Apostel van Rome volgt de Ruthenische recensie; de
@@ -302,10 +302,10 @@ De tabellen worden opgebouwd uit `apostol.csv`, met per fragment:
 - `beweeglijke_cyclus`, `menaion`, `bijzondere_diensten`: het liturgische
   gebruik, in het Russisch zoals in de lijst;
 - `liturgisch_apostol`: de verwijzing(en) onder hetzelfde nummer in het
-  liturgische Apostelboek van Azboeka very;
+  liturgische Apostelboek van _Azboeka very_;
 - `ponomar`: de lezingen met dit nummer in het lectionarium van Ponomar;
 - `markering_azbyka`: het vers (of de verzen) waar de Kerkslavische tekst van
-  Azboeka very dit fragment markeert.
+  _Azboeka very_ dit fragment markeert.
 
 = Overzicht van geraadpleegde bronnen
 
