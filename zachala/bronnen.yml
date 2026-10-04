@@ -1,0 +1,182 @@
+azbyka-spisok:
+  type: web
+  title: Список всех богослужебных зачал Евангелия
+  author: Азбука веры
+  organization: Православный портал «Азбука веры»
+  url:
+    value: https://azbyka.ru/shemy/spisok-vseh-bogosluzhebnyh-zachal-evangelija.shtml
+    date: 2026-10-04
+
+azbyka-biblia:
+  type: web
+  title: Библия онлайн. Церковнославянский текст Четвероевангелия
+  author: Азбука веры
+  organization: Православный портал «Азбука веры»
+  url:
+    value: https://azbyka.ru/biblia/?Mt.1&c
+    date: 2026-10-04
+
+azbyka-zachalo:
+  type: web
+  title: Зачало
+  author: Азбука веры
+  organization: Православная энциклопедия «Азбука веры»
+  url:
+    value: https://azbyka.ru/zachala
+    date: 2026-10-04
+
+ponomar-elis:
+  type: repository
+  title: "Ponomar: Kerkslavische tekst van de Elizabeth-bijbel, Ponomar/languages/cu/bible/elis/{Mt,Mk,Lk,Jn}.text"
+  author: Ponomar Project
+  url:
+    value: https://github.com/typiconman/ponomar/tree/master/Ponomar/languages/cu/bible/elis
+    date: 2026-10-04
+
+ponomar-lect:
+  type: repository
+  title: "Ponomar: lectionariumgegevens, Ponomar/languages/xml/lives/*.xml"
+  author: Ponomar Project
+  url:
+    value: https://github.com/typiconman/ponomar/tree/master/Ponomar/languages/xml/lives
+    date: 2026-10-04
+
+ia-evangelie:
+  type: web
+  title: Богослужебное Евангелие (item BogosluzhebnoeEvangelie_20221222_222250_744815)
+  author: Internet Archive
+  url:
+    value: https://archive.org/details/BogosluzhebnoeEvangelie_20221222_222250_744815
+    date: 2026-10-04
+
+ia-mf:
+  type: web
+  title: "Богослужебное Евангелие, Kerkslavische scan van Matteüs (ev_mp_84_mf.pdf)"
+  author: Internet Archive
+  url:
+    value: https://archive.org/download/BogosluzhebnoeEvangelie_20221222_222250_744815/ev_mp_84_mf.pdf
+    date: 2026-10-04
+
+ia-lk:
+  type: web
+  title: "Богослужебное Евангелие, Kerkslavische scan van Lucas (ev_mp_94_lk.pdf)"
+  author: Internet Archive
+  url:
+    value: https://archive.org/download/BogosluzhebnoeEvangelie_20221222_222250_744815/ev_mp_94_lk.pdf
+    date: 2026-10-04
+
+ia-ru:
+  type: web
+  title: "Евангелие богослужебное, Russische synodale vertaling (Евангелие богослужебное.pdf)"
+  author: Internet Archive
+  url:
+    value: https://archive.org/download/BogosluzhebnoeEvangelie_20221222_222250_744815/%D0%95%D0%B2%D0%B0%D0%BD%D0%B3%D0%B5%D0%BB%D0%B8%D0%B5%20%D0%B1%D0%BE%D0%B3%D0%BE%D1%81%D0%BB%D1%83%D0%B6%D0%B5%D0%B1%D0%BD%D0%BE%D0%B5.pdf
+    date: 2026-10-04
+
+ia-search:
+  type: web
+  title: Internet Archive Advanced Search
+  author: Internet Archive
+  url:
+    value: https://archive.org/advancedsearch.php
+    date: 2026-10-04
+
+gh-ponomar-font:
+  type: repository
+  title: "slavonic/Ponomar: Ponomar typeface"
+  author: Slavonic Computing Initiative
+  url:
+    value: https://github.com/slavonic/Ponomar
+    date: 2026-10-04
+
+gh-ponomar-library:
+  type: repository
+  title: "slavonic/ponomar-library"
+  author: Slavonic Computing Initiative
+  url:
+    value: https://github.com/slavonic/ponomar-library
+    date: 2026-10-04
+
+gh-csbu:
+  type: repository
+  title: "asdf-a11/ChurchSlavonicBibleInUtf8"
+  author: asdf-a11
+  url:
+    value: https://github.com/asdf-a11/ChurchSlavonicBibleInUtf8
+    date: 2026-10-04
+
+bukharev-mt:
+  type: book
+  title: Толкование на Евангелие от Матфея
+  author: Бухарев, Иоанн
+  date: 1899
+  publisher: кн. маг. В. В. Думнова
+  location: Москва
+  url:
+    value: https://azbyka.ru/otechnik/Ivan_Buharev/tolkovanie-na-evangelie-ot-matfeja/
+    date: 2026-10-04
+
+bukharev-mk:
+  type: book
+  title: Толкование на Евангелие от Марка
+  author: Бухарев, Иоанн
+  date: 1900
+  publisher: кн. маг. В. В. Думнова
+  location: Москва
+  url:
+    value: https://azbyka.ru/otechnik/Ivan_Buharev/tolkovanie-na-evangelie-ot-marka/
+    date: 2026-10-04
+
+bukharev-lk:
+  type: book
+  title: Толкование на Евангелие от Луки
+  author: Бухарев, Иоанн
+  date: 1902
+  publisher: кн. маг. В. В. Думнова
+  location: Москва
+  url:
+    value: https://azbyka.ru/otechnik/Ivan_Buharev/tolkovanie-na-evangelie-ot-luki/
+    date: 2026-10-04
+
+bukharev-jn:
+  type: book
+  title: Толкование на Евангелие от Иоанна
+  author: Бухарев, Иоанн
+  date: 1915
+  edition: 2
+  location: Москва
+  url:
+    value: https://azbyka.ru/otechnik/Ivan_Buharev/tolkovanie-na-evangelie-ot-ioanna/
+    date: 2026-10-04
+
+ia-commentaries:
+  type: web
+  title: Толкования на Священное Писание (item BibleCommentaries)
+  author: Internet Archive
+  url:
+    value: https://archive.org/details/BibleCommentaries
+    date: 2026-10-04
+
+azbyka-evb:
+  type: web
+  title: Евангелие богослужебное (гражданским шрифтом с ударениями)
+  author: Азбука веры
+  url:
+    value: https://azbyka.ru/otechnik/Pravoslavnoe_Bogosluzhenie/evangelie-bogosluzhebnoe-grazhdanskim-shriftom-s-udarenijami/
+    date: 2026-10-04
+
+azbyka-sinopsis:
+  type: web
+  title: Евангельский синопсис
+  author: Азбука веры
+  url:
+    value: https://azbyka.ru/otechnik/Biblia/evangelskij-sinopsis/9
+    date: 2026-10-04
+
+neb:
+  type: web
+  title: Национальная электронная библиотека, catalogus
+  author: НЭБ
+  url:
+    value: https://rusneb.ru/catalog/000199_000009_003624528/
+    date: 2026-10-04
