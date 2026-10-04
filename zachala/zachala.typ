@@ -30,8 +30,8 @@
     if r.titel == "" { return text(fill: luma(50%))[—] }
     let kleur = if r.titel_opmerking.contains("titel van het hoofdfragment") { luma(45%) } else { black }
     set text(fill: kleur)
-    [#r.titel_nl.trim(".", at: end) \
-      #text(size: 7.5pt, fill: if kleur == black { luma(35%) } else { luma(60%) }, r.titel.trim(".", at: end))]
+    [#r.titel.trim(".", at: end) \
+      #text(size: 7.5pt, fill: if kleur == black { luma(35%) } else { luma(60%) }, r.titel_nl.trim(".", at: end))]
   }
   set text(size: 8.5pt)
   set par(justify: false)
@@ -39,7 +39,7 @@
     columns: (auto, 3.6cm, 1fr),
     inset: (x: 4pt, y: 2.4pt),
     stroke: (x, y) => (bottom: if y == 0 { 0.6pt } else { 0.15pt + luma(75%) }),
-    table.header([*Nr.*], [*Verzen*], [*Titel (Boecharev), vertaald; daaronder het origineel*]),
+    table.header([*Nr.*], [*Verzen*], [*Titel (Boecharev); daaronder een Nederlandse vertaling*]),
     ..rijen
       .map(r => (
         align(right, [#r.nr#r.fragment]),
@@ -481,14 +481,14 @@ vallen op:
     van Lucas en #tel("Joh") van de #tot("Joh") van Johannes een titel.]
 }
 
-*Vertaling.* In de tabellen staat bij iedere titel een Nederlandse
-vertaling, met het Russische origineel eronder. De vertalingen zijn voor dit
+*Vertaling.* In de tabellen staat onder iedere Russische titel een
+Nederlandse vertaling. De vertalingen zijn voor dit
 document gemaakt met behulp van een AI-assistent (Claude) en zijn niet
 ontleend aan een gepubliceerde vertaling. Ze volgen het Russisch zo letterlijk
 als het Nederlands toelaat, met de gangbare Nederlandse bijbelse namen en
 termen (zoals hoofdman, tollenaar, Opdracht van de Heer in de Tempel).
 «(продолжение)» is weergegeven als ‘(vervolg)’ en «(окончание)» als ‘(slot)’;
-een afgekorte naam als «И. Христос» als ‘J. Christus’. Zichtbare tikfouten in
+een afgekorte naam als «И. Христос» voluit als ‘Jezus Christus’. Zichtbare tikfouten in
 de bron, zoals «Отчет» voor «Ответ» bij Mc 55, zijn in de vertaling
 stilzwijgend verbeterd; het origineel is ongewijzigd gelaten.
 
@@ -536,8 +536,8 @@ leveren daar de titel. Het nummer 35 komt twee keer voor, bij 9:39 en bij
 
 Nummers met een letter (А, Б, В) zijn fragmenten van hetzelfde zatsjalo
 (@leeswijzer). Een † betekent dat het beginvers is gecorrigeerd
-(@correcties). De titels zijn die van Boecharev (@titels), vertaald, met het
-origineel eronder; een titel in grijs is overgenomen van het hoofdfragment.
+(@correcties). De titels zijn die van Boecharev (@titels), met een
+Nederlandse vertaling eronder; een titel in grijs is overgenomen van het hoofdfragment.
 
 #for (boek, naam) in boeknamen {
   heading(level: 2, numbering: none)[#naam]
