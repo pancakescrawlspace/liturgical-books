@@ -4,7 +4,9 @@
 
 #set document(title: "De evangeliezatsjala van het Kerkslavische Evangelie")
 #set page(paper: "a4", margin: (x: 2.2cm, y: 2.4cm), numbering: "1")
-#set text(size: 10.5pt, lang: "nl")
+// Ponomar Unicode (Kerkslavisch) als terugvalfont voor tekens die Libertinus
+// mist, zoals de superscriptletter en het teken in «Заⷱ҇».
+#set text(size: 10.5pt, lang: "nl", font: ("Libertinus Serif", "Ponomar Unicode"))
 #set par(justify: true)
 #set heading(numbering: "1.", supplement: [§])
 #show link: set text(fill: rgb("#1a4f8b"))

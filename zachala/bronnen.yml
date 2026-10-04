@@ -180,3 +180,85 @@ neb:
   url:
     value: https://rusneb.ru/catalog/000199_000009_003624528/
     date: 2026-10-04
+
+azbyka-apostol-spisok:
+  type: web
+  title: Список всех богослужебных зачал Апостола
+  author: Азбука веры
+  url:
+    value: https://azbyka.ru/shemy/spisok-vseh-bogosluzhebnyh-zachal-apostola.shtml
+    date: 2026-10-04
+
+azbyka-biblia-apostol:
+  type: web
+  title: Библия онлайн. Церковнославянский текст Деяний и Посланий
+  author: Азбука веры
+  url:
+    value: https://azbyka.ru/biblia/?Act.1&c
+    date: 2026-10-04
+
+ponomar-elis-apostol:
+  type: repository
+  title: "Ponomar: Kerkslavische tekst van de Elizabeth-bijbel, Ponomar/languages/cu/bible/elis/{Acts,Jas,…,Heb}.text"
+  author: Ponomar Project
+  url:
+    value: https://github.com/typiconman/ponomar/tree/master/Ponomar/languages/cu/bible/elis
+    date: 2026-10-04
+
+azbyka-apb:
+  type: web
+  title: Апостол богослужебный (гражданским шрифтом с ударениями)
+  author: Азбука веры
+  url:
+    value: https://azbyka.ru/otechnik/Pravoslavnoe_Bogosluzhenie/apostol-bogosluzhebnyj-grazhdanskim-shriftom-s-udarenijami/
+    date: 2026-10-04
+
+azbyka-apb-cu:
+  type: book
+  title: Апостол (богослужебный, церковнославянский шрифт)
+  publisher: Издательство Московской Патриархии
+  location: Москва
+  date: 2001
+  url:
+    value: https://azbyka.ru/otechnik/Pravoslavnoe_Bogosluzhenie/apostol-bogosluzhebnyj-na-tserkovnoslavjanskom-jazyke/
+    date: 2026-10-04
+
+ia-rym:
+  type: book
+  title: Апостол
+  location: Рим
+  date: 1955
+  url:
+    value: https://archive.org/details/apostol-1955
+    date: 2026-10-04
+
+bpdsmn:
+  type: web
+  title: "3.3. Апостол, его построение, порядок зачал, дублирующие зачала, киноварные вставки в тексте и подстрочник"
+  url:
+    value: https://bpdsmn.wordpress.com/3-церковный-устав-2/3-3-апостол-его-построение-порядок-зача/
+    date: 2026-10-04
+
+luzin-acts:
+  type: book
+  title: Толковый Апостол. Деяния апостолов
+  author: Михаил (Лузин)
+  url:
+    value: https://azbyka.ru/otechnik/Mihail_Luzin/tolkovyj-apostol-dejanija-apostolov/
+    date: 2026-10-04
+
+luzin-cath:
+  type: book
+  title: Толковый Апостол. Соборные послания
+  author: Михаил (Лузин)
+  url:
+    value: https://azbyka.ru/otechnik/Mihail_Luzin/tolkovyj-apostol/
+    date: 2026-10-04
+
+bukharev-author:
+  type: web
+  title: Протоиерей Иоанн Бухарев, overzicht van werken
+  author: Азбука веры
+  url:
+    value: https://azbyka.ru/otechnik/Ivan_Buharev/
+    date: 2026-10-04
