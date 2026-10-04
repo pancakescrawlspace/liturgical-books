@@ -45,3 +45,8 @@ gedaan, en de sleutel in `bronnen.yml` als die al bestaat.
 - In Andreevs literatuurlijst: Мироносицкий П. П., «О порядке церковных чтений Евангелия»; Успенский Н. Д., «О сентябрьской преступке евангельских чтений»; Уржумцев П. В., «Годичный круг евангельских чтений» (ЖМП); Скабалланович М. Н., «Об отступках в чтении Евангелий…».
 
 - Zoekresultaat: _Azboeka very_ test «bogosluzhebnye knigi 2» (niet relevant).
+
+## Later gevonden (2026-10-04), nog niet gebruikt in het document
+
+- **Типикон-Устав (2002)**, scan van de uitgave van het Patriarchaat van Moskou, in het item «Богослужебные книги» op het Internet Archive (origineel DjVu met bladwijzers, 18,6 MB; PDF met OCR door het Internet Archive, 1198 pp., 240 ppi). https://archive.org/details/bogosluzhebnye-knigi — lokaal als `Типикон-Устав (2002).pdf` (git-genegeerd). Hetzelfde item bevat o.a. Никольский, Пособие к изучению устава (1907) en Розанов, Богослужебный устав (1902), beide door Andreev geciteerd.
+- **Типикон, kerkslavische Unicode-tekst**: `slavonic/cu-md-sandbox/Tipikon` (Markdown; voorheen `slavonic/cu-books`, XML). OCR van orthlib.ru («дореволюционное издание начала XX века»), omgezet uit HIP door Ponomar. Hoofdstukindeling als op _Azboeka very_ (hfdst. 10 = «О еже како чтутся Евангелиа»; hfdst. 54 = «Столпи евангельстии»). https://github.com/slavonic/cu-md-sandbox/tree/master/Tipikon
