@@ -6,10 +6,12 @@
 #let cu-letter = ("Ponomar Unicode",)
 
 // Paginaformaat en marges (ook nodig voor de kanttekeningen).
-#let pagina-breed = 17cm
-#let pagina-hoog = 25.6cm
-#let marge-binnen = 2.1cm
-#let marge-buiten = 2.7cm
+// Gemeten in de scan van de druk van 2002: blad ca. 14,6 × 22,25 cm, zetspiegel 12,9 cm breed,
+// regelafstand 7,45 mm (≈ 21,1 pt), 29 regels per bladzijde, ca. 55 tekens per volle regel.
+#let pagina-breed = 14.62cm
+#let pagina-hoog = 22.25cm
+#let marge-binnen = 0.8cm
+#let marge-buiten = 1.0cm
 
 // ------------------------------------------------------------------ kerkslavische getallen
 
@@ -43,24 +45,25 @@
 
 #let r(body) = text(fill: rood, body)
 #let raz(body) = text(tracking: 0.12em, body)
-#let ini(body) = text(fill: rood, size: 1.45em, body)
+// Grote rode beginletter; top-edge zo dat de regel er niet hoger door wordt (1em van de lopende tekst).
+#let ini(body) = text(fill: rood, size: 1.45em, top-edge: 0.69em, body)
 
 // Kanttekening in de buitenmarge, op de hoogte van de huidige regel.
 #let kant(body, kleur: luma(35%)) = box(width: 0pt, context {
   let x = here().position().x
   let rechts = calc.odd(here().page())
-  let breed = marge-buiten - 0.7cm
-  let inhoud = text(size: 7.5pt, fill: kleur, body)
+  let breed = marge-buiten - 0.2cm
+  let inhoud = text(size: 6.5pt, fill: kleur, top-edge: "cap-height", body)
   if rechts {
-    place(dx: pagina-breed - marge-buiten - x + 0.35cm, dy: -0.72em, block(width: breed, align(left, inhoud)))
+    place(dx: pagina-breed - marge-buiten - x + 0.12cm, dy: -0.55em, block(width: breed, align(left, par(leading: 0.15em, inhoud))))
   } else {
-    place(dx: -x + 0.35cm, dy: -0.72em, block(width: breed, align(right, inhoud)))
+    place(dx: -x + 0.08cm, dy: -0.55em, block(width: breed, align(right, par(leading: 0.15em, inhoud))))
   }
 })
 
 #let zri = kant([зрѝ], kleur: black)
 // Folio en bladzijde van de Synodale druk (bv. «рп҃в ѡ҆б.»), klein en grijs in de marge.
-#let folio(l) = kant([л. #l])
+#let folio(l) = kant(l)
 
 // ------------------------------------------------------------------ koppen
 

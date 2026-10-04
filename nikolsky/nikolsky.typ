@@ -12,25 +12,32 @@
   author: "Константин Никольский",
 )
 
+// Bladspiegel naar de scan van de 7e druk (1907, gemeten): blad 13,24 × 21,19 cm, zetspiegel
+// 11,46 cm breed, regelafstand 4,0 mm (≈ 11,3 pt), ca. 59 tekens per volle regel (oude spelling).
 #set page(
-  width: 15cm,
-  height: 23cm,
-  margin: (top: 2.1cm, bottom: 2cm, inside: 2.1cm, outside: 1.9cm),
+  width: 13.24cm,
+  height: 21.19cm,
+  margin: (top: 1.45cm, bottom: 0.85cm, x: 0.89cm),
+  header-ascent: 45%,
   header: context {
     // voetnoten per bladzijde opnieuw nummeren, zoals in het origineel
     counter(footnote).update(0)
     if counter(page).get().first() > 2 {
-      align(center, text(size: 9pt)[— #counter(page).display() —])
+      align(center, text(size: 8.5pt)[— #counter(page).display() —])
     }
   },
 )
-#set text(font: ("Old Standard TT", "Ponomar Unicode"), size: 10pt, lang: "ru", hyphenate: true)
-#set par(justify: true, leading: 0.5em, spacing: 0.5em, first-line-indent: (amount: 1.6em, all: true))
+// top-edge 1em: afstand tussen de grondlijnen = korps + leading (11,6 − 0,26 = 11,34 pt). Het origineel
+// is compres gezet in een bredere letter (ca. 56 tekens per volle regel in de nieuwe spelling); Old Standard
+// is smaller, daarom iets groter en net iets compresser dan compres (getest: de regels raken elkaar niet).
+#set text(font: ("Old Standard TT", "Ponomar Unicode"), size: 11.6pt, lang: "ru", hyphenate: true, top-edge: 1em)
+#set par(justify: true, leading: -0.26pt, spacing: 0.5pt, first-line-indent: (amount: 1.6em, all: true))
 
 #set footnote(numbering: "1)")
 #set footnote.entry(separator: line(length: 25%, stroke: 0.4pt), gap: 0.35em, indent: 0em)
-#show footnote.entry: set text(size: 8pt)
-#show footnote.entry: set par(leading: 0.4em, first-line-indent: (amount: 1.2em, all: true))
+// voetnoten: regelafstand 3,1 mm (≈ 8,8 pt)
+#show footnote.entry: set text(size: 8.2pt)
+#show footnote.entry: set par(leading: 0.6pt, spacing: 0.6pt, first-line-indent: (amount: 1.2em, all: true))
 
 // Koppen zoals in de druk van 1907: gespatieerde kapitalen met schreef, gecentreerd.
 #show heading: it => {
@@ -62,14 +69,15 @@
 
 // ------------------------------------------------------------------ titelpagina
 
-#page(header: none, margin: (x: 1.8cm, top: 2.4cm, bottom: 2cm))[
+#page(header: none, margin: (x: 1.2cm, top: 2cm, bottom: 1.6cm))[
   #set par(first-line-indent: 0em, justify: false)
+  #set text(hyphenate: false)
   #align(center)[
     #text(size: 12pt, tracking: 0.12em)[ПОСОБИЕ]
     #v(0.4em)
     #text(size: 11pt, tracking: 0.05em)[К ИЗУЧЕНИЮ]
     #v(0.6em)
-    #text(size: 22pt, weight: "bold", tracking: 0.04em)[УСТАВА БОГОСЛУЖЕНИЯ]
+    #text(size: 18pt, weight: "bold", tracking: 0.03em)[УСТАВА БОГОСЛУЖЕНИЯ]
     #v(0.4em)
     #text(size: 15pt, weight: "bold", tracking: 0.06em)[ПРАВОСЛАВНОЙ ЦЕРКВИ.]
     #v(0.8em)

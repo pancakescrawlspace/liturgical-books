@@ -12,14 +12,15 @@
 #set page(
   width: pagina-breed,
   height: pagina-hoog,
-  margin: (top: 2.4cm, bottom: 2.2cm, inside: marge-binnen, outside: marge-buiten),
+  margin: (top: 1.05cm, bottom: 0.75cm, inside: marge-binnen, outside: marge-buiten),
+  header-ascent: 40%,
   numbering: n => cu(n),
   header: context {
     let p = here().page()
     if p <= 2 { return }
     let k = lopende-kop.get()
     let nr = counter(page).display(n => cu(n))
-    set text(size: 9pt, tracking: 0.1em, fill: black)
+    set text(size: 11pt, tracking: 0.1em, fill: black, top-edge: "cap-height")
     if calc.odd(p) {
       grid(columns: (1fr, auto, 1fr), [], k.rechts, align(right, text(fill: rood, nr)))
     } else {
@@ -29,8 +30,9 @@
   footer: none,
 )
 
-#set text(font: cu-letter, size: 12.5pt, lang: "cu", hyphenate: false)
-#set par(justify: true, leading: 0.62em, spacing: 0.62em, first-line-indent: 1.2em)
+// top-edge 1em: afstand tussen de grondlijnen = korps + leading (15,5 + 5,6 = 21,1 pt).
+#set text(font: cu-letter, size: 15.5pt, lang: "cu", hyphenate: false, top-edge: 1em)
+#set par(justify: true, leading: 5.6pt, spacing: 5.6pt, first-line-indent: 1.2em)
 #set footnote(numbering: "*")
 #show footnote.entry: set text(size: 9pt)
 

@@ -16,20 +16,24 @@
 #let tekstletter = ("Old Standard TT", "Ponomar Unicode")
 #import "stijl.typ": *
 
+// Bladspiegel naar de scan van de druk van 1902 (gemeten): blad 14,05 × 17,93 cm, zetspiegel
+// 10,6 cm breed, regelafstand 3,73 mm (≈ 10,6 pt), ca. 63 tekens per volle regel.
 #set page(
-  width: 15cm,
-  height: 23cm,
-  margin: (top: 2.1cm, bottom: 2cm, inside: 2.1cm, outside: 1.9cm),
+  width: 14.05cm,
+  height: 17.93cm,
+  margin: (top: 1.2cm, bottom: 0.9cm, x: 1.73cm),
+  header-ascent: 45%,
   header: context {
     // voetnoten per bladzijde opnieuw nummeren, zoals in het origineel
     counter(footnote).update(0)
     if counter(page).get().first() > 2 {
-      align(center, text(size: 9pt)[— #counter(page).display() —])
+      align(center, text(size: 8.5pt)[— #counter(page).display() —])
     }
   },
 )
-#set text(font: tekstletter, size: 10pt, lang: "ru", hyphenate: true)
-#set par(justify: true, leading: 0.5em, spacing: 0.5em, first-line-indent: (amount: 1.6em, all: true))
+// top-edge 1em: de afstand tussen de grondlijnen is dan korps + leading (10,1 + 0,47 = 10,57 pt).
+#set text(font: tekstletter, size: 10.1pt, lang: "ru", hyphenate: true, top-edge: 1em)
+#set par(justify: true, leading: 0.47pt, spacing: 0.47pt, first-line-indent: (amount: 1.6em, all: true))
 
 #set footnote(numbering: "1)")
 #set footnote.entry(
@@ -37,8 +41,9 @@
   gap: 0.35em,
   indent: 0em,
 )
+// voetnoten: regelafstand 3,05 mm (≈ 8,65 pt)
 #show footnote.entry: set text(size: 8pt)
-#show footnote.entry: set par(leading: 0.4em, first-line-indent: (amount: 1.2em, all: true))
+#show footnote.entry: set par(leading: 0.65pt, spacing: 0.65pt, first-line-indent: (amount: 1.2em, all: true))
 
 #show heading: it => {
   set par(first-line-indent: 0em, justify: false)
@@ -52,13 +57,13 @@
     align(center, kopletter(weight: "bold", size: 12pt, it.body))
     v(0.9em, weak: true)
   } else if it.level == 3 {
-    v(1.1em, weak: true)
+    v(0.9em, weak: true)
     align(center, kopletter(weight: "bold", size: 11pt, it.body))
-    v(0.8em, weak: true)
+    v(0.6em, weak: true)
   } else {
-    v(0.7em, weak: true)
+    v(0.45em, weak: true)
     align(center, text(style: "italic", it.body))
-    v(0.5em, weak: true)
+    v(0.3em, weak: true)
   }
 }
 
