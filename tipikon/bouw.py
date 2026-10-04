@@ -97,6 +97,7 @@ def zet_hoofdstuk(naam, titel_manifest, inhoud):
     tempel = naam == 'temple'
     eerste = True
     rood_open = False            # rood dat over een alinea-einde doorloopt
+    na_kop = False               # de eerste alinea na een kop springt in, zoals in de druk; de andere niet
     for a in alineas(tekst):
         if rood_open:
             a = '=' + a
@@ -128,7 +129,9 @@ def zet_hoofdstuk(naam, titel_manifest, inhoud):
                 inhoud.append(('temple', '', 'Ѡ҆ хра́мѣхъ', label))
             eerste = False
             if body:
-                uit.append(initiaal(inline(body)) + '\n')
+                uit.append('#inspring ' + initiaal(inline(body)) + '\n')
+            else:
+                na_kop = True
             continue
         if naam == '01' and eerste:
             # titel van het boek boven hoofdstuk 1
@@ -136,6 +139,7 @@ def zet_hoofdstuk(naam, titel_manifest, inhoud):
             continue
         if kop3:
             uit.append(f'#tussenkop[{inline(a)}]\n')
+            na_kop = True
             continue
         kaa = kaal(a)
         if naam.startswith('48_') and kaa.startswith('мѣсѧцъ'):
@@ -143,6 +147,7 @@ def zet_hoofdstuk(naam, titel_manifest, inhoud):
             uit.append(f'#maand("{maand}")[{inline(a)}]\n')
             inhoud.append((naam, '', re.split(r'[,.]|\s+и҆мѣ́ѧй', re.sub(r'<<[^>]*>>', '', a).strip())[0], f'mc-{naam}'))
             uit[-1] = uit[-1].replace('#maand(', f'#maand(label: "mc-{naam}", ', 1)
+            na_kop = True
             continue
         if re.fullmatch(r'(<<[^>]*>>\s*)+', a):
             uit.append(''.join(f'#folio("{x.strip()}")' for x in re.findall(r'<<([^:>]+)', a)) + '\n')
@@ -150,7 +155,8 @@ def zet_hoofdstuk(naam, titel_manifest, inhoud):
         if re.fullmatch(r'=.*=', a) and a.count('=') == 2:
             uit.append(f'#rubriek[{inline(a[1:-1])}]\n')
             continue
-        uit.append(initiaal(inline(a)) + '\n')
+        uit.append(('#inspring ' if na_kop else '') + initiaal(inline(a)) + '\n')
+        na_kop = False
     return '\n'.join(uit)
 
 def ophalen():

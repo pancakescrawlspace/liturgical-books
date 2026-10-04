@@ -44,6 +44,8 @@
 // ------------------------------------------------------------------ tekens in de lopende tekst
 
 #let r(body) = text(fill: rood, body)
+// Eerste alinea na een kop: ingesprongen (de andere alinea's niet), zoals in de druk van 2002.
+#let inspring = h(1.2em)
 #let raz(body) = text(tracking: 0.12em, body)
 // Grote rode beginletter; top-edge zo dat de regel er niet hoger door wordt (1em van de lopende tekst).
 #let ini(body) = text(fill: rood, size: 1.45em, top-edge: 0.69em, body)

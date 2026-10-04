@@ -32,7 +32,8 @@
 
 // top-edge 1em: afstand tussen de grondlijnen = korps + leading (15,5 + 5,6 = 21,1 pt).
 #set text(font: cu-letter, size: 15.5pt, lang: "cu", hyphenate: false, top-edge: 1em)
-#set par(justify: true, leading: 5.6pt, spacing: 5.6pt, first-line-indent: 1.2em)
+// Geen inspringing, behalve de eerste alinea na een kop (#inspring), zoals in de druk van 2002.
+#set par(justify: true, leading: 5.6pt, spacing: 5.6pt, first-line-indent: 0em)
 #set footnote(numbering: "*")
 #show footnote.entry: set text(size: 9pt)
 
