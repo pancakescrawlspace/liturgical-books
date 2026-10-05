@@ -22,11 +22,14 @@
     let hier = query(<kop-hier>).filter(m => m.location().page() == p)
     let k = if hier.len() > 0 { hier.first().value } else { lopende-kop.get() }
     let nr = counter(page).display()
-    set text(size: 8.5pt, tracking: 0.08em, fill: black, top-edge: "cap-height")
+    set text(size: 8.5pt, tracking: 0.08em, fill: black, top-edge: "cap-height", hyphenate: false)
+    // ruimte voor de paginanummers aan weerszijden
+    let max = pagina-breed - marge-binnen - marge-buiten - 2.4cm
+    let opmaak = s => text(size: 8.5pt, tracking: 0.08em, s)
     if calc.odd(p) {
-      grid(columns: (1fr, auto, 1fr), [], k.rechts, align(right, text(fill: rood, nr)))
+      grid(columns: (1fr, auto, 1fr), [], eenregel(k.rechts, max, opmaak), align(right, text(fill: rood, nr)))
     } else {
-      grid(columns: (1fr, auto, 1fr), text(fill: rood, nr), k.links, [])
+      grid(columns: (1fr, auto, 1fr), text(fill: rood, nr), eenregel(k.links, max, opmaak), [])
     }
   },
   footer: none,

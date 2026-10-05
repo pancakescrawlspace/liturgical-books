@@ -67,6 +67,30 @@
 
 // ------------------------------------------------------------------ koppen
 
+// ------------------------------------------------------------------ lopende kop op één regel
+
+// Platte tekst van een kop (zonder kanttekeningen en opmaak), voor de lopende kop.
+#let platte(c) = {
+  if c == none { "" }
+  else if type(c) == str { c }
+  else if c.func() in (box, place, metadata, footnote) { "" }
+  else if c.has("text") { platte(c.text) }
+  else if c.has("children") { (("",) + c.children.map(platte)).join() }
+  else if c.has("body") { platte(c.body) }
+  else if c.func() == [ ].func() { " " }
+  else { "" }
+}
+
+// Lopende kop: nooit over twee regels. Te lang → afgebroken bij een woordgrens, met beletselteken.
+// opmaak: functie die de tekst opmaakt (korps, spatiëring); nodig om de breedte te meten.
+#let eenregel(body, max, opmaak) = {
+  let s = platte(body).replace(regex("\s+"), " ").trim()
+  if measure(opmaak(s)).width <= max { return opmaak(s) }
+  let w = s.split(" ")
+  while w.len() > 1 and measure(opmaak(w.join(" ") + "…")).width > max { w = w.slice(0, -1) }
+  opmaak(w.join(" ").trim(regex("[,.:;]+"), at: end) + "…")
+}
+
 #let lopende-kop = state("lopende-kop", (links: "", rechts: ""))
 
 #let kopsiersel = align(center, block(above: 0.4em, below: 0.9em, {
