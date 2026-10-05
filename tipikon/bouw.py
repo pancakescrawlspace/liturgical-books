@@ -129,7 +129,7 @@ def zet_hoofdstuk(naam, titel_manifest, inhoud):
                 inhoud.append(('temple', '', 'Ѡ҆ хра́мѣхъ', label))
             eerste = False
             if body:
-                uit.append('#inspring ' + initiaal(inline(body)) + '\n')
+                uit.append(initiaal(inline(body)) + '\n')
             else:
                 na_kop = True
             continue
@@ -155,9 +155,16 @@ def zet_hoofdstuk(naam, titel_manifest, inhoud):
         if re.fullmatch(r'=.*=', a) and a.count('=') == 2:
             uit.append(f'#rubriek[{inline(a[1:-1])}]\n')
             continue
-        uit.append(('#inspring ' if na_kop else '') + initiaal(inline(a)) + '\n')
+        uit.append(initiaal(inline(a)) + '\n')
         na_kop = False
-    return '\n'.join(uit)
+    # titel die met een komma eindigt en in een korte volgende alinea doorloopt (bv. hfdst. 2:
+    # «Чи́нъ вели́кїѧ вече́рни, / сі́есть бдѣ́нїѧ…»): de voortzetting hoort bij de titel, zoals in de druk
+    for i in range(len(uit) - 1):
+        m = re.match(r'(#hoofdstuk\("[^"]*", \[.*),\](, label: .*)$', uit[i].rstrip('\n'), re.S)
+        if m and not uit[i + 1].startswith('#') and len(uit[i + 1]) < 200:
+            uit[i] = m.group(1) + ', #linebreak() #text(size: 0.85em)[' + uit[i + 1].strip() + ']]' + m.group(2) + '\n'
+            uit[i + 1] = ''
+    return '\n'.join(x for x in uit if x)
 
 def ophalen():
     def haal(u):

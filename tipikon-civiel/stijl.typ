@@ -18,8 +18,9 @@
 }
 
 #let r(body) = text(fill: rood, body)
-// Eerste alinea na een kop: ingesprongen (de andere alinea's niet), zoals in de druk van 2002.
-#let inspring = h(1.2em)
+// Aanvulling uit de kerkslavische tekst (door Azboeka very weggelaten), tussen punthaken.
+#let punthaak(c) = text(font: "New Computer Modern Math", fill: luma(35%), c)
+#let aanvulling(body) = [#punthaak[⟨]#body#punthaak[⟩]]
 // Alinea die bij de volgende tabel hoort: niet afbreken, bij de tabel houden.
 #let voor-tabel(body) = block(breakable: false, sticky: true, above: 0.6em, below: 0.6em, body)
 #let cu(body) = text(font: "Ponomar Unicode", body)
@@ -58,10 +59,12 @@
   if groot and label != "p1" { pagebreak(weak: true) }
   if groot { kopsiersel }
   let kort = if num != "" { num + "." } else { titel }
+  // het hoofdstuknummer staat als Romeins cijfer boven de titel; het gaat mee als supplement van de kop
+  let rom = if num != "" { numbering("I", int(num.split(" ").last())) } else { none }
   if not groot { ruimte(9em) }
   lopende-kop.update(k => (links: kort, rechts: kort))
   [#metadata((links: kort, rechts: kort)) <kop-hier>]
-  heading(level: 1, if num != "" [#num. #titel] else { titel })
+  heading(level: 1, supplement: rom, titel)
   if label != "" { [#metadata(label)#std.label(label)] }
 }
 
@@ -72,7 +75,8 @@
   context [#metadata((links: lopende-kop.get().links, rechts: body)) <kop-hier>]
 }
 
-#let tussenkop(body) = { ruimte(9em); heading(level: 3, outlined: false, body) }
+// num: Romeins nummer van een hoofdstuk van de tempelhoofdstukken («XIV»), of none
+#let tussenkop(body, num: none) = { ruimte(9em); heading(level: 3, outlined: false, supplement: num, body) }
 
 #let onderschrift(body) = align(center, block(above: 0.2em, below: 0.8em, text(fill: rood, size: 0.92em, body)))
 

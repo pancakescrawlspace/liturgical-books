@@ -87,6 +87,13 @@ def inline(n):
             uit.append(inline(k))
     return ''.join(uit)
 
+def zonder_rood(t):
+    """Rode spannen weg: koppen zijn al rood, en zo worden ze in de inhoud niet half rood."""
+    while True:
+        u = re.sub(r'#r\[((?:[^\[\]\\]|\\.)*)\]', r'\1', t)
+        if u == t: return t
+        t = u
+
 def randen(t):
     t = t.strip()
     while True:
@@ -226,7 +233,7 @@ def zet_om(naam):
         nonlocal na_kop
         if buf:
             a = ' '.join(buf)
-            uit.append(('#inspring ' if na_kop else '') + a + '\n')
+            uit.append(a + '\n')
             na_kop = False
             buf.clear()
     vorige = None
@@ -250,14 +257,14 @@ def zet_om(naam):
                     uit.append(f'#hoofdstuk("", [{titel}], label: "p{naam}")\n')
                 na_kop = True
             elif t == 'h2':
-                uit.append(f'#afdeling[{randen(inline(k))}]\n'); na_kop = True
+                uit.append(f'#afdeling[{zonder_rood(randen(inline(k)))}]\n'); na_kop = True
             elif t == 'h3':
-                uit.append(f'#tussenkop[{randen(inline(k))}]\n'); na_kop = True
+                uit.append(f'#tussenkop[{zonder_rood(randen(inline(k)))}]\n'); na_kop = True
             elif t == 'onder':
                 uit.append(f'#onderschrift[{alinea(k)}]\n')
             elif t == 'tabel':
                 # een korte alinea direct vóór de tabel niet afbreken en bij de tabel houden
-                if uit and (not uit[-1].startswith('#') or uit[-1].startswith(('#inspring', '#ini', '#r[', '#zri', '#smotri', '#mrk'))) and len(uit[-1]) < 400:
+                if uit and (not uit[-1].startswith('#') or uit[-1].startswith(('#ini', '#r[', '#zri', '#smotri', '#mrk'))) and len(uit[-1]) < 400:
                     uit[-1] = '#voor-tabel[' + uit[-1].rstrip('\n') + ']\n'
                 uit.append(tabel(k))
         vorige = t
@@ -267,7 +274,76 @@ def zet_om(naam):
     for woord, functie in (('Зри', '#zri'), ('Смотри', '#smotri'), ('МРК', '#mrk')):
         tekst = re.sub(r'\\\[' + woord + r'\\\]\s*', functie + ' ', tekst)
     tekst = re.sub(r'#r\[((?:#(?:zri|smotri|mrk) )+)\]', r'\1', tekst)      # lege rode spanne eromheen
+    tekst = aanvullen(naam, tekst)
+    # «Глава 14. Аще…» van de tempelhoofdstukken: Romeins nummer boven de titel (zie stijl.typ)
+    tekst = re.sub(r'#tussenkop\[Глав[аы] (\d+)(?: и (\d+))?\. ',
+                   lambda m: '#tussenkop(num: "' + ' и '.join(romeins(int(g)) for g in m.groups() if g) + '")[', tekst)
+    # Begin van de tempelhoofdstukken zoals in de druk: de korte titel «О храмех святаго или святыя» als
+    # kop (Azboeka very: «О храмех. Главы 1–58» en daarna de hele lange titel van hoofdstuk 1 in kapitalen);
+    # de rest van die titel («от месяца септемвриа…») is de titel van hoofdstuk I.
+    tekst = tekst.replace('#hoofdstuk("", [О храмех. Главы 1–58], label: "p61")\n\n'
+                          '#tussenkop(num: "I")[О ХРАМЕХ СВЯТАГО ИЛИ СВЯТЫЯ, от ',
+                          '#hoofdstuk("", [О храмех святаго или святыя], label: "p61")\n\n'
+                          '#tussenkop(num: "I")[От ')
     tekst = re.sub(r'(?<!\\)\](?=[(\[.])', r']\\', tekst)
+    return tekst
+
+def romeins(n):
+    uit = ''
+    for w, l in ((1000, 'M'), (900, 'CM'), (500, 'D'), (400, 'CD'), (100, 'C'), (90, 'XC'), (50, 'L'), (40, 'XL'),
+                 (10, 'X'), (9, 'IX'), (5, 'V'), (4, 'IV'), (1, 'I')):
+        while n >= w: uit += l; n -= w
+    return uit
+
+# ------------------------------------------------------------------ aanvullingen uit de kerkslavische tekst
+
+def los_patroon(zin):
+    """Regex voor een zinsdeel in de gegenereerde Typst-tekst: opmaak (#r[, #ini[, ]) en leestekens
+    tussen de woorden toegestaan, ook ná de eerste letter (#ini[Н]а)."""
+    tussen = r'(?:[\s,.:;!?-]|#(?:r|ini|emph)\[|\])+'
+    wn = re.findall(r'\w+', zin)
+    eerste = r'(?:#(?:r|ini)\[)?' + re.escape(wn[0][0]) + r'\]?' + re.escape(wn[0][1:])
+    return re.compile(tussen.join([eerste] + [re.escape(w) for w in wn[1:]]), re.I)
+
+def aanvullen(naam, tekst):
+    from aanvullingen import AANVULLINGEN, KOPPEN, woordenboek, burgerlijk
+    wb = None
+    for pag, kop, zin, van, tot in KOPPEN:
+        if pag != naam: continue
+        if wb is None: wb = woordenboek(PAGINAS, sys.modules[__name__])
+        ksl = re.sub(r'\s+', ' ', ''.join(open(os.path.join(KSL, f), encoding='utf-8').read() for f in ksl_bestanden(naam)))
+        i = ksl.find(van); j = ksl.find(tot, i + 1)
+        assert i >= 0 and j > i, (naam, van)
+        titel = burgerlijk(ksl[i:j], wb).rstrip(':').strip()
+        m = re.search(r'#tussenkop\[' + re.escape(kop) + r' (' + re.escape(zin) + r'.*?)\]\n', tekst)
+        assert m, (naam, kop)
+        tekst = tekst[:m.start()] + f'#tussenkop[{kop} #aanvulling[{titel}]]\n\n{m.group(1)}.\n' + tekst[m.end():]
+    for pag, na, voor, van, tot, ctx in AANVULLINGEN:
+        if pag != naam: continue
+        if wb is None: wb = woordenboek(PAGINAS, sys.modules[__name__])
+        ksl = ''.join(open(os.path.join(KSL, f), encoding='utf-8').read() for f in ksl_bestanden(naam))
+        ksl = re.sub(r'\s+', ' ', ksl)
+        i = ksl.find(van, ksl.find(ctx) if ctx else 0); j = ksl.find(tot, i + 1)
+        assert i >= 0 and j > i, (naam, van)
+        stuk = burgerlijk(ksl[i:j], wb)
+        m0 = los_patroon(na).search(tekst)
+        assert m0, (naam, na)
+        m = los_patroon(voor).search(tekst, m0.end())
+        assert m, (naam, voor)
+        k = m.start()
+        volgt = tekst[k:]
+        # een grote initiaal van de volgende tekst komt nu midden in de alinea: gewone rode letter
+        volgt = re.sub(r'^#ini\[', '#r[', volgt)
+        # staat het invoegpunt binnen een rode spanne, dan die eromheen sluiten en weer openen
+        stapel = []
+        for t in re.findall(r'#\w+\[|\\.|\[|\]', tekst[tekst.rfind('\n\n', 0, k) + 1:k]):
+            if t.startswith('\\'): continue
+            if t == ']': stapel and stapel.pop()
+            else: stapel.append(t)
+        if '#r[' in stapel:
+            tekst = tekst[:k] + '] #aanvulling[' + stuk + '] #r[' + volgt
+        else:
+            tekst = tekst[:k] + '#aanvulling[' + stuk + '] ' + volgt
     return tekst
 
 def ophalen():

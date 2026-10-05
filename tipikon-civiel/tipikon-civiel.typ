@@ -34,18 +34,37 @@
 
 // top-edge 1em: afstand tussen de grondlijnen = korps + leading (11,5 + 3 = 14,5 pt).
 #set text(font: ("Old Standard TT", "Ponomar Unicode"), size: 11.5pt, lang: "ru", hyphenate: true, top-edge: 1em, costs: (widow: 1000%, orphan: 1000%))
-// Geen inspringing, behalve de eerste alinea na een kop (#inspring), zoals in de druk van 2002.
-#set par(justify: true, leading: 3pt, spacing: 3pt, first-line-indent: 0em)
+// Elke alinea springt in, ook de eerste na een kop, zoals in de druk van 2002 (die weinig alinea's heeft).
+#set par(justify: true, leading: 3pt, spacing: 3pt, first-line-indent: (amount: 1.2em, all: true))
+
+// Romeins hoofdstuknummer (het supplement van de kop) boven de titel, de titel kleiner eronder.
+// (supplement: none komt als lege inhoud terug, vandaar ook [])
+#let kopnummer(it) = if it.supplement not in (none, auto, []) { it.supplement } else { none }
 
 #show heading: it => {
-  set par(first-line-indent: 0em, justify: false)
+  set par(first-line-indent: 0em, justify: false, leading: 0.4em)
   set text(hyphenate: false, fill: rood)
+  let nr = kopnummer(it)
   if it.level == 1 {
-    block(above: 1.4em, below: 0.9em, sticky: true, width: 100%, align(center, text(size: 1.15em, it.body)))
+    block(above: 1.4em, below: 0.9em, sticky: true, width: 100%, align(center, {
+      if nr != none { block(below: 0.55em, text(size: 1.45em, tracking: 0.06em, nr)) }
+      // de titel onder het nummer: kleiner en niet vet
+      if nr != none { text(size: 1.05em, weight: "regular", it.body) } else { text(size: 1.15em, it.body) }
+    }))
   } else if it.level == 2 {
     block(above: 1.2em, below: 0.6em, sticky: true, width: 100%, align(center, text(size: 1.05em, tracking: 0.03em, it.body)))
   } else {
-    block(above: 1em, below: 0.5em, sticky: true, width: 100%, align(center, it.body))
+    if nr != none {
+      // tempelhoofdstukken: nummer gecentreerd, de titel als rode uitgevulde alinea, zoals in de druk
+      block(above: 1em, below: 0.5em, sticky: true, width: 100%, {
+        align(center, block(below: 0.4em, text(size: 1.15em, tracking: 0.05em, nr)))
+        set par(justify: true, first-line-indent: (amount: 1.2em, all: true))
+        set text(weight: "regular", hyphenate: true)
+        par(it.body)
+      })
+    } else {
+      block(above: 1em, below: 0.5em, sticky: true, width: 100%, align(center, it.body))
+    }
   }
 }
 
@@ -85,6 +104,11 @@
   Набрано заново шрифтом Old Standard; знаки Типикона (#cu[🕀 🕁 🕂 🕃]) и знак марковой главы (#mrk) —
   шрифтом Ponomar Unicode. Киноварь (красный цвет) — по разметке «Азбуки веры». На полях: «зри»,
   «смотри» — как в печатном издании. Размер страницы — как в церковнославянском наборе того же Типикона.
+
+  #v(0.4em)
+  Места, опущенные в тексте «Азбуки веры» (главным образом последование малой вечерни в субботу
+  вечера), восполнены по церковнославянскому тексту издания 2002 года, переложенному гражданским
+  шрифтом, и заключены в угловые скобки: #aanvulling[…].
   #counter(page).update(0)
 ]
 
@@ -98,6 +122,14 @@
   v(0.6em)
   show outline.entry.where(level: 1): set block(above: 0.5em)
   show outline.entry.where(level: 1): set text(fill: black)
+  // Romeins hoofdstuknummer vet vóór de titel, in één doorlopende regel
+  show outline.entry.where(level: 1): it => {
+    let nr = kopnummer(it.element)
+    link(it.element.location(), it.indented(none, if nr != none [#text(weight: "bold")[#nr.] #it.inner()] else { it.inner() }))
+  }
+  // afdelingen (maanden, weken) ingesprongen onder hun hoofdstuk; afgebroken regels nog iets verder
+  show outline.entry.where(level: 2): it => link(it.element.location(),
+    pad(left: 1.4em, par(hanging-indent: 1.4em, it.inner())))
   outline(title: none, depth: 2, indent: 1.4em)
 }
 #pagebreak()
