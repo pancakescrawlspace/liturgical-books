@@ -1,0 +1,9 @@
+.DS_Store
+__pycache__/
+# Scans and compiled output stay local.
+*.pdf
+*.djvu
+# Local plain-text copy of the Typikon from Azboeka very.
+zachala/tipikon/
+# Cache, rebuilt by aanvullingen.py.
+tipikon-civiel/woordenboek.json
