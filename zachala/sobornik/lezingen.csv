@@ -1,0 +1,598 @@
+id,soort,dienst,rol,voorwaarde,alt,boek,nr,tot,fragment,verzen,polu,opm,gecorrigeerd,opmerking,csv,ponomar
+09-01,E,liturgie,новому лету,,,Lc,13,,,4:16–22,,,,,datum,ja
+09-01,E,liturgie,преподобному,,,Mt,43,,,11:27–30,,,,,algemeen,ja
+09-01,A,liturgie,,,,1 Tim,282,,,2:1–7,,,,,naam,ja
+09-01,A,liturgie,другий,,,Kol,258,,,3:12–16,,,,,algemeen,ja
+09-04,E,metten,,,,Joh,36,,,10:9–16,,,,,algemeen,– geen metten
+09-04,E,liturgie,,,,Joh,36,,,10:9–16,,,,,algemeen,– gedachtenis ontbreekt
+09-04,A,liturgie,,,,Hebr,318,,А,7:26–8:2,,,,,algemeen,– gedachtenis ontbreekt
+09-05,E,liturgie,,,,Mt,96,,,23:29–39,,,,,algemeen,ja
+09-05,A,liturgie,,,,Hebr,314,,,6:13–20,,,,,datum,ja
+09-06,E,liturgie,,,,Lc,51,,А,10:16–21,,,,,algemeen,ja
+09-06,A,liturgie,,,,Hebr,305,,,2:2–10,,,,,datum,ja
+09-07,E,liturgie,,,,Joh,52,,,15:17–16:2,,,,,algemeen,ja
+09-07,A,liturgie,,,,Ef,233,,,6:10–17,,,,,algemeen,ja
+09-08,E,metten,,,,Lc,4,,,"1:39–49,56",,,,,naam,ja
+09-08,E,liturgie,,,,Lc,54,,,10:38–42; 11:27–28,,,,,naam,ja
+09-08,A,liturgie,,,,Fil,240,,,2:5–11,,,,,naam,ja
+09-09,E,liturgie,,,,Lc,36,,,8:16–21,,,,,datum,ja
+09-09,A,liturgie,,,,Gal,210,,В,4:22–31,ja,,,,datum,ja
+09-11,E,metten,,,,Mt,43,,,11:27–30,,,,,algemeen,ja
+09-11,E,liturgie,,,,Lc,24,,,6:17–23,,,,,algemeen,ja
+09-11,A,liturgie,дне и святаго,,,Gal,213,,,5:22–6:2,,,,,algemeen,ja
+09-12,E,liturgie,,,,Lc,54,,,10:38–42; 11:27–28,,,,,naam,ja
+09-12,A,liturgie,дне и праздника,,,Fil,240,,,2:5–11,,,,,naam,ja
+09-z1,E,liturgie,,,,Mt,39,,,10:37–11:1,,,,,naam,ja
+09-z1,A,liturgie,,,,1 Kor,126,,,2:6–9,,,,,naam,ja
+09-z2,E,liturgie,,,,Joh,9,,,3:13–17,,,,,naam,ja
+09-z2,A,liturgie,,,,Gal,215,,А,6:11–18,,,,,fragment volgens Ponomar,ja
+09-13,E,liturgie,,,,Mt,67,,А,16:13–18,,,,,datum,ja
+09-13,A,liturgie,,,,Hebr,307,,,3:1–4,,,,,enig fragment,ja
+09-14,E,metten,,,,Joh,42,,Б,12:28–36,ja,,,,datum,ja
+09-14,E,liturgie,,,,Joh,60,,,"19:6–11,13–20,25–28,30–35",,,,,datum,ja
+09-14,A,liturgie,,,,1 Kor,125,,А,1:18–24,,,,,naam,ja
+09-z3,E,liturgie,,,,Joh,30,,,8:21–30,,,,,naam,ja
+09-z3,A,liturgie,,,,1 Kor,125,,Б,1:26–29,ja,,,,naam,ja
+09-z4,E,liturgie,,,,Mc,37,,,8:34–9:1,,,,,naam,ja
+09-z4,A,liturgie,,,,Gal,203,,,2:16–20,,,,,naam,ja
+09-16,E,liturgie,,,,Lc,33,,,7:36–50,,,,,algemeen,ja
+09-16,A,liturgie,дне и святыя,,,2 Kor,181,,,6:1–10,,,,,algemeen,ja
+09-20,E,liturgie,,,,Lc,106,,,21:12–19,,,,,algemeen,ja
+09-20,A,liturgie,дне и святаго,,,Ef,233,,,6:10–17,,,,,algemeen,ja
+09-21,E,metten,,,,Joh,35,,Б,10:1–9,ja,,,,algemeen,– geen metten
+09-21,E,liturgie,,,,Joh,36,,,10:9–16,,,,,algemeen,–
+09-21,A,liturgie,праздника и святаго,,,Hebr,318,,А,7:26–8:2,,,,,algemeen,–
+09-23,E,liturgie,,,,Lc,2,,,1:5–25,,,,,datum,ja
+09-23,A,liturgie,,,,Gal,210,,В,4:22–31,ja,,,,datum,ja
+09-25,E,metten,,,,Mt,43,,,11:27–30,,,,,algemeen,ja
+09-25,E,liturgie,,,,Lc,24,,,6:17–23,,,,,algemeen,ja
+09-25,A,liturgie,,,,Gal,213,,,5:22–6:2,,,,,algemeen,ja
+09-26,E,metten,,,,Joh,67,,,21:15–25,,,,,algemeen,ja
+09-26,E,liturgie,,,,Joh,61,,Б,19:25–27; 21:24–25,,,,,datum,ja
+09-26,A,liturgie,,,,1 Joh,73,,В,4:12–19,ja,,,,datum,ja
+09-28,E,metten,,,,Mt,10,,А,4:25–5:12,,,,,algemeen,ja
+09-28,E,liturgie,,,,Lc,24,,,6:17–23,,,,,algemeen,ja
+09-28,A,liturgie,,,,2 Kor,176,,,4:6–15,,,,,algemeen,ja
+09-30,E,liturgie,,,,Joh,36,,,10:9–16,,,,,algemeen,ja
+09-30,A,liturgie,,,,Hebr,318,,А,7:26–8:2,,,,,algemeen,ja
+10-01,E,metten,,,,Lc,4,,,"1:39–49,56",,,,,naam,ja
+10-01,E,liturgie,,,,Lc,54,,,10:38–42; 11:27–28,,,,,naam,ja
+10-01,E,liturgie,апостолу Анании,,,Lc,51,,А,10:16–21,,,,,algemeen,– gedachtenis ontbreekt
+10-01,A,liturgie,,,,Hebr,320,,,9:1–7,,,,,enig fragment,ja
+10-01,A,liturgie,апостолу,,,Hand,21,,Б,9:10–19,ja,,,,datum,– gedachtenis ontbreekt
+10-03,E,liturgie,,,,Mt,55,,,13:44–54,,,,,datum,ja
+10-03,A,liturgie,,,,Hand,40,,А,17:16–34,,,,,datum,ja
+10-05,E,metten,,,,Joh,36,,,10:9–16,,,,,algemeen,ja
+10-05,E,liturgie,,,,Mt,11,,,5:14–19,,,,,algemeen,ja
+10-05,A,liturgie,,,,Hebr,335,,,13:17–21,,,,,algemeen,ja
+10-06,E,metten,,,,Joh,67,,,21:15–25,,,,,algemeen,ja
+10-06,E,liturgie,,,,Joh,65,,В,20:19–31,,,,,datum,ja
+10-06,A,liturgie,,,,1 Kor,131,,,4:9–16,,,,,algemeen,ja
+10-09,E,metten,,,,Joh,67,,,21:15–25,,,,,algemeen,ja
+10-09,E,liturgie,,,,Lc,51,,А,10:16–21,,,,,algemeen,ja
+10-09,A,liturgie,,,,1 Kor,131,,,4:9–16,,,,,algemeen,ja
+10-10,E,metten,,,,Mt,43,,,11:27–30,,,,,algemeen,– geen metten
+10-10,E,liturgie,,,,Lc,24,,,6:17–23,,,,,algemeen,ja
+10-10,A,liturgie,,,,Gal,213,,,5:22–6:2,,,,,algemeen,ja
+10-11,E,liturgie,,,,Lc,50,,А,10:1–15,,,,,fragment volgens Ponomar,ja
+10-11,A,liturgie,,,,Hand,20,,,8:26–39,,,,,enig fragment,ja
+10-z1,E,liturgie,,,,Joh,56,,,17:1–13,,,,,naam,ja
+10-z1,A,liturgie,,,,Hebr,334,,,13:7–16,,,,,algemeen,ja
+10-13,E,metten,,,,Lc,4,,,"1:39–49,56",,,,,naam,– geen metten
+10-13,E,liturgie,,,,Lc,54,,,10:38–42; 11:27–28,,,,,naam,ja
+10-13,A,liturgie,,,,Fil,240,,,2:5–11,,,,,naam,ja
+10-16,E,liturgie,,,,Mt,113,,,27:33–54,,,,,datum,ja
+10-16,A,liturgie,,,,2 Tim,292,,,2:1–10,,,,,algemeen,ja
+10-18,E,metten,,,,Joh,67,,,21:15–25,,,,,algemeen,ja
+10-18,E,liturgie,,,,Lc,51,,А,10:16–21,,,,,algemeen,ja
+10-18,A,liturgie,,,,Kol,260,,Б,"4:5–9,14,18",ja,,,,datum,ja
+10-22,E,metten,,,,Lc,4,,,"1:39–49,56",,,,,naam,– geen metten
+10-22,E,liturgie,,,,Lc,54,,,10:38–42; 11:27–28,,,,,naam,ja
+10-22,A,liturgie,,,,Fil,240,,,2:5–11,,,,,naam,ja
+10-23,E,liturgie,,,,Mt,56,,,13:53–58,,,,,datum,ja
+10-23,A,liturgie,,,,Gal,200,,,1:11–19,,,,,datum,ja
+10-24,E,metten,,,,Lc,4,,,"1:39–49,56",,,,,naam,– geen metten
+10-24,E,liturgie,,,,Lc,54,,,10:38–42; 11:27–28,,,,,naam,– gedachtenis ontbreekt
+10-24,A,liturgie,,,,Fil,240,,,2:5–11,,,,,naam,– gedachtenis ontbreekt
+10-26,E,metten,,,,Mt,36,,,10:16–22,,,,,algemeen,ja
+10-26,E,liturgie,,,,Mt,27,,,8:23–27,,,,,datum,ja
+10-26,E,liturgie,святому,,,Joh,52,,,15:17–16:2,,,,,algemeen,ja
+10-26,A,liturgie,трясения,,,Hebr,331,,Б,"12:6–13,25–27",ja,,,,datum,ja
+10-26,A,liturgie,святаго,,,2 Tim,292,,,2:1–10,,,,,algemeen,ja
+10-28,E,metten,,,,Joh,35,,Б,10:1–9,ja,,,,algemeen,– geen metten
+10-28,E,liturgie,,,,Joh,36,,,10:9–16,,,,,algemeen,– gedachtenis ontbreekt
+10-28,A,liturgie,,,,Hebr,318,,А,7:26–8:2,,,,,algemeen,– gedachtenis ontbreekt
+10-29,E,liturgie,,,,Mt,43,,,11:27–30,,,,,algemeen,ja
+10-29,A,liturgie,,,,Gal,213,,,5:22–6:2,,,,,algemeen,ja
+11-01,E,liturgie,,,,Mt,34,,Б,"10:1,5–8",ja,,,,datum,ja
+11-01,A,liturgie,,,,1 Kor,153,,,12:27–13:8,,,,,algemeen,ja
+11-05,E,metten,,,,Joh,36,,,10:9–16,,,,,algemeen,– geen metten
+11-05,E,liturgie,,,,Joh,36,,,10:9–16,,,,,algemeen,–
+11-05,A,liturgie,,,,Hebr,318,,А,7:26–8:2,,,,,algemeen,–
+11-06,E,liturgie,,,,Lc,34,,,8:1–3,,,,ja,enig fragment,"nee: Lc 24, Lc 64"
+11-06,A,liturgie,,,,Gal,213,,,5:22–6:2,,,,,algemeen,ja
+11-08,E,metten,,,,Mt,52,,Б,"13:24–30,36–43",,,,,datum,ja
+11-08,E,liturgie,,,,Lc,51,,А,10:16–21,,,,,algemeen,ja
+11-08,A,liturgie,,,,Hebr,305,,,2:2–10,,,,,datum,ja
+11-13,E,metten,,,,Joh,35,,Б,10:1–9,ja,,,,algemeen,ja
+11-13,E,liturgie,,,,Joh,36,,,10:9–16,,,,,algemeen,ja
+11-13,A,liturgie,,,,Hebr,318,,А,7:26–8:2,,,,,algemeen,ja
+11-14,E,metten,,,,Joh,67,,,21:15–25,,,,,algemeen,ja
+11-14,E,liturgie,,,,Joh,5,,,1:43–51,,,,,datum,ja
+11-14,A,liturgie,,,,1 Kor,131,,,4:9–16,,,,,algemeen,ja
+11-15,E,metten,,,,Mt,43,,,11:27–30,,,,,algemeen,– geen metten
+11-15,E,liturgie,,,,Lc,24,,,6:17–23,,,,,algemeen,– gedachtenis ontbreekt
+11-15,A,liturgie,,,,Hebr,334,,,13:7–16,,,,,algemeen,– gedachtenis ontbreekt
+11-16,E,metten,,,,Joh,67,,,21:15–25,,,,,algemeen,ja
+11-16,E,liturgie,,,,Mt,30,,,9:9–13,,,,,datum,ja
+11-16,A,liturgie,,,,1 Kor,131,,,4:9–16,,,,,algemeen,ja
+11-19,E,metten,,,,Mt,35,,,10:9–15,ja,,,ja,enig fragment,– geen metten
+11-19,E,liturgie,,,,Mt,11,,,5:14–19,,,,,algemeen,ja
+11-19,A,liturgie,,,,Ef,233,,,6:10–17,,,,,algemeen,– gedachtenis ontbreekt
+11-21,E,metten,,,,Lc,4,,,"1:39–49,56",,,,,naam,ja
+11-21,E,liturgie,,,,Lc,54,,,10:38–42; 11:27–28,,,,,naam,ja
+11-21,A,liturgie,,,,Hebr,320,,,9:1–7,,,,,naam,ja
+11-22,E,liturgie,,,,Lc,50,,А,10:1–15,,,,,fragment volgens Ponomar,ja
+11-22,A,liturgie,дне и святым,,,Filem,302,,В,1:1–25,,,,,datum,ja
+11-23,E,metten,,,,Mt,43,,,11:27–30,,,,,algemeen,ja
+11-23,E,liturgie,,,,Mt,43,,,11:27–30,,,,,algemeen,ja
+11-23,A,liturgie,дне и святаго,,,Gal,213,,,5:22–6:2,,,,,algemeen,ja
+11-24,E,liturgie,,,,Lc,106,,,21:12–19,,,,,algemeen,ja
+11-24,A,liturgie,дне и святыя,,,Ef,233,,,6:10–17,,,,,algemeen,ja
+11-25,E,liturgie,,,,Lc,54,,,10:38–42; 11:27–28,,,,,naam,ja
+11-25,E,liturgie,святым,,,Mt,11,,,5:14–19,,,,,algemeen,ja
+11-25,A,liturgie,,,,Hebr,320,,,9:1–7,,,,,enig fragment,ja
+11-25,A,liturgie,святым,,,Fil,246,,,3:20–4:3,,,,,algemeen,ja
+11-27,E,metten,,,,Lc,4,,,"1:39–49,56",,,,,naam,ja
+11-27,E,liturgie,,,,Lc,54,,,10:38–42; 11:27–28,,,,,naam,ja
+11-27,E,liturgie,святому,,,Joh,50,,,15:1–7,,,,,enig fragment,ja
+11-27,A,liturgie,,,,Hebr,320,,,9:1–7,,,,,enig fragment,ja
+11-27,A,liturgie,апостолу,,,Ef,233,,,6:10–17,,,,,algemeen,ja
+11-28,A,liturgie,,,,2 Tim,291,,,1:8–18,,,,,algemeen,ja
+11-30,E,metten,,,,Mt,9,,,4:18–23,,,,,enig fragment,ja
+11-30,E,liturgie,,,,Joh,4,,,1:35–51,,,,,datum,ja
+11-30,A,liturgie,,,,1 Kor,131,,,4:9–16,,,,,algemeen,ja
+12-03,E,liturgie,,,,Mt,10,,А,4:25–5:12,,,,,algemeen,ja
+12-03,A,liturgie,,,,Gal,213,,,5:22–6:2,,,,,algemeen,ja
+12-04,E,metten,,,,Mt,104,,,25:1–13,,,,,enig fragment,– geen metten
+12-04,E,liturgie,,,,Mc,21,,,5:24–34,,,,,algemeen,ja
+12-04,A,liturgie,,,,Gal,208,,А,3:23–29,,,,,algemeen,ja
+12-05,E,metten,,,,Lc,24,,,6:17–23,,,,,algemeen,ja
+12-05,E,liturgie,,,,Mt,43,,,11:27–30,,,,,algemeen,ja
+12-05,A,liturgie,,,,Gal,213,,,5:22–6:2,,,,,algemeen,ja
+12-06,E,metten,,,,Joh,36,,,10:9–16,,,,,algemeen,ja
+12-06,E,liturgie,,,,Lc,24,,,6:17–23,,,,,algemeen,ja
+12-06,A,liturgie,,,,Hebr,335,,,13:17–21,,,,,algemeen,ja
+12-09,E,liturgie,,,,Lc,36,,,8:16–21,,,,,datum,ja
+12-09,A,liturgie,,,,Gal,210,,В,4:22–31,ja,,,,fragment volgens Ponomar,ja
+12-10,E,liturgie,,,,Lc,106,,,21:12–19,,,,,algemeen,ja
+12-10,A,liturgie,,,,Ef,233,,,6:10–17,,,,,algemeen,ja
+12-12,E,liturgie,,,,Lc,24,,,6:17–23,,,,,algemeen,ja
+12-12,A,liturgie,,,,Hebr,335,,,13:17–21,,,,,algemeen,ja
+12-13,E,metten,,,,Mt,36,,,10:16–22,,,,,algemeen,ja
+12-13,E,liturgie,,,,Lc,106,,,21:12–19,,,,,algemeen,ja
+12-13,A,liturgie,,,,Ef,233,,,6:10–17,,,,,algemeen,ja
+12-17,E,liturgie,,,,Lc,62,,,11:47–12:1,,,,,algemeen,ja
+12-17,A,liturgie,,,,Hebr,330,,,11:33–12:2,,,,,algemeen,ja
+12-z1,E,liturgie,,,,Lc,76,,,14:16–24,,,,,naam,–
+12-z1,A,liturgie,,,,Kol,257,,,3:4–11,,,,,naam,–
+12-z2,E,liturgie,,,,Lc,72,,,13:18–29,,,,,naam,ja
+12-z2,A,liturgie,,,,Gal,205,,,3:8–12,,,,,naam,ja
+12-z3,E,liturgie,,,,Mt,1,,,1:1–25,,,,,naam,ja
+12-z3,A,liturgie,,,,Hebr,328,,,"11:9–10,17–23,32–40",,,,,enig fragment,ja
+12-20,E,liturgie,святаго праведнаго,,,Mt,11,,,5:14–19,,,,,algemeen,"nee: Lc 26, Mc 41"
+12-20,E,liturgie,священномученику,,,Mc,41,,,9:33–41,,,,,datum,ja
+12-20,A,liturgie,,,,Hebr,311,,А,4:14–5:6,,,,,fragment volgens Ponomar,ja
+12-21,E,metten,,,,Joh,35,,Б,10:1–9,ja,,,,algemeen,ja
+12-21,E,liturgie,,,,Lc,24,,,6:17–23,,,,,algemeen,ja
+12-21,A,liturgie,,,,Hebr,318,,А,7:26–8:2,,,,,algemeen,ja
+12-22,E,liturgie,,,,Lc,33,,,7:36–50,,,,,algemeen,ja
+12-22,A,liturgie,,,,Gal,208,,А,3:23–29,,,,,algemeen,ja
+12-24,E,uur 1,,,,Mt,2,,,1:18–25,,,,,naam,ja
+12-24,E,uur 3,,,,Lc,5,,,2:1–20,,,,,naam,ja
+12-24,E,uur 6,,,,Mt,3,,,2:1–12,,,,,naam,ja
+12-24,E,uur 9,,,,Mt,4,,,2:13–23,,,,,naam,ja
+12-24,E,liturgie,,,,Lc,5,,,2:1–20,,,,,naam,ja
+12-24,E,liturgie,,"Аще навечерие в субботу, или в неделю",,Mt,53,,,13:31–36,,,,,datum,ja
+12-24,A,uur 1,,,,Hebr,303,,,1:1–12,,,,,naam,ja
+12-24,A,uur 3,,,,Gal,208,,А,3:23–29,,,,,algemeen,ja
+12-24,A,uur 6,,,,Hebr,304,,,1:10–2:3,,,,,enig fragment,ja
+12-24,A,uur 9,,,,Hebr,306,,,2:11–18,,,,,enig fragment,ja
+12-24,A,liturgie,,,,Hebr,303,,,1:1–12,,,,,naam,ja
+12-24,A,liturgie,,Аще прилучится суббота или неделя,,Gal,207,,,3:15–22,,,,,enig fragment,ja
+12-25,E,metten,,,,Mt,2,,,1:18–25,,,,,naam,ja
+12-25,E,liturgie,,,,Mt,3,,,2:1–12,,,,,naam,ja
+12-25,A,liturgie,,,,Gal,209,,,4:4–7,,,,,naam,ja
+12-26,E,liturgie,,,,Mt,4,,,2:13–23,,,,,datum,ja
+12-26,A,liturgie,,,,Hebr,306,,,2:11–18,,,,,naam,ja
+12-z4,E,liturgie,,,,Mt,46,,Б,12:15–21,,,,,naam,ja
+12-z4,A,liturgie,,,,1 Tim,288,,,6:11–16,,,,,naam,ja
+12-z5,E,liturgie,,,,Mt,4,,,2:13–23,,,,,naam,ja
+12-z5,A,liturgie,,,,Gal,200,,,1:11–19,,,,,naam,ja
+12-27,E,liturgie,,,,Mt,87,,,21:33–42,,,,,datum,ja
+12-27,A,liturgie,дне и святаго,,,Hand,17,,,"6:8–7:5,47–60",,,,,datum,ja
+12-28,E,liturgie,,,,Lc,51,,Б,10:19–21,ja,,,,fragment volgens Ponomar,ja
+12-28,A,liturgie,дне и святых,,,Rom,96,,Б,8:3–9,ja,,,,datum,ja
+12-29,E,liturgie,,,,Mt,4,,,2:13–23,,,,,datum,ja
+12-29,A,liturgie,дне и святых,,,2 Kor,180,,,5:15–21,,,,,enig fragment,ja
+12-31,E,liturgie,,,,,,,,,,дне,,,,
+12-31,A,liturgie,,,,,,,,,,дне,,,,
+01-01,E,metten,,,,Joh,36,,,10:9–16,,,,,algemeen,ja
+01-01,E,liturgie,,,,Lc,6,,,"2:20–21,40–52",,,,,datum,ja
+01-01,E,liturgie,святому,,,Lc,24,,,6:17–23,,,,,algemeen,ja
+01-01,A,liturgie,,,,Kol,254,,,2:8–12,,,,,naam,ja
+01-01,A,liturgie,святаго,,,Hebr,318,,А,7:26–8:2,,,,,algemeen,ja
+01-z1,E,liturgie,,,,Mt,5,,,3:1–11,,,,,naam,ja
+01-z1,A,liturgie,,,,1 Tim,284,,,3:14–4:5,,,,,naam,ja
+01-z2,E,liturgie,,,,Mc,1,,,1:1–8,,,,,naam,ja
+01-z2,A,liturgie,,,,2 Tim,298,,,4:5–8,,,,,naam,ja
+01-02,E,metten,,,,Mt,43,,,11:27–30,,,,,algemeen,– geen metten
+01-02,E,liturgie,,,,Lc,24,,,6:17–23,,,,,algemeen,ja
+01-02,A,liturgie,,,,Gal,213,,,5:22–6:2,,,,,algemeen,ja
+01-04,E,liturgie,,,,Lc,50,,А,10:1–15,,,,,fragment volgens Ponomar,ja
+01-04,A,liturgie,,,,Rom,96,,В,8:8–14,,,,,datum,ja
+01-05,E,uur 1,,,,Mt,5,,,3:1–11,,,,,naam,ja
+01-05,E,uur 3,,,,Mc,1,,,1:1–8,,,,,naam,ja
+01-05,E,uur 6,,,,Mc,2,,Б,1:9–15,,,,,naam,ja
+01-05,E,uur 9,,,,Mt,6,,,3:13–17,,,,,naam,ja
+01-05,E,liturgie,,,,Lc,9,,,3:1–18,,,,,datum,ja
+01-05,E,waterwijding,,,,Mc,2,,А,1:9–11,,,,,naam,ja
+01-05,A,uur 1,,,,Hand,33,,,13:25–32,,,,,enig fragment,ja
+01-05,A,uur 3,,,,Hand,42,,,19:1–8,,,,,enig fragment,ja
+01-05,A,uur 6,,,,Rom,91,,,6:3–11,,,,,enig fragment,ja
+01-05,A,uur 9,,,,Tit,302,,А,2:11–14; 3:4–7,,,,,fragment volgens Ponomar,ja
+01-05,A,liturgie,,,,1 Kor,143,,А,9:19–27,,,,,naam,ja
+01-05,A,liturgie,,Аще ли несть пост,,1 Kor,143,,Б,10:1–4,ja,начинаем его от полу,,,naam,ja
+01-05,A,waterwijding,,,,1 Kor,143,,Б,10:1–4,ja,,,,naam,ja
+01-06,E,metten,,,,Mc,2,,А,1:9–11,,,,,naam,ja
+01-06,E,liturgie,,,,Mt,6,,,3:13–17,,,,,naam,ja
+01-06,E,waterwijding,,,,Mc,2,,А,1:9–11,,,,,naam,ja
+01-06,A,liturgie,,,,Tit,302,,А,2:11–14; 3:4–7,,,,,naam,ja
+01-07,E,liturgie,,,,Joh,3,,,1:29–34,,,,,datum,ja
+01-07,A,liturgie,дне и Предтечи,,,Hand,42,,,19:1–8,,,,,datum,ja
+01-z3,E,liturgie,,,,Mt,7,,,4:1–11,,,,,naam,ja
+01-z3,A,liturgie,,,,Ef,233,,,6:10–17,,,,,naam,ja
+01-z4,E,liturgie,,,,Mt,8,,,4:12–17,,,,,naam,ja
+01-z4,A,liturgie,,,,Ef,224,,Б,4:7–13,ja,и дне,,,naam,ja
+01-09,E,metten,,,,Lc,24,,,6:17–23,,,,,algemeen,– geen metten
+01-09,E,liturgie,,,,Joh,36,,,10:9–16,,,,,algemeen,ja
+01-09,A,liturgie,,,,Hebr,335,,,13:17–21,,и дне,,,algemeen,ja
+01-10,E,metten,,,,Joh,35,,Б,10:1–9,ja,,,,algemeen,– geen metten
+01-10,E,liturgie,,,,Joh,36,,,10:9–16,,,,,algemeen,ja
+01-10,A,liturgie,,,,Hebr,318,,А,7:26–8:2,,и дне,,,algemeen,ja
+01-10-2,E,liturgie,,,,Mt,34,,Б,"10:1,5–8",ja,,,,datum,ja
+01-10-2,A,liturgie,,,,1 Kor,151,,,12:7–11,,и дне,,,enig fragment,ja
+01-11,E,metten,,,,Lc,24,,,6:17–23,,,,,algemeen,ja
+01-11,E,liturgie,,,,Mt,43,,,11:27–30,,,,,algemeen,ja
+01-11,A,liturgie,,,,2 Kor,176,,,4:6–15,,и дне,,,algemeen,ja
+01-14,E,metten,,,,Mt,34,,Б,"10:1,5–8",ja,,,,fragment volgens Ponomar,ja
+01-14,E,liturgie,,,,Mt,104,,,25:1–13,,,,,datum,ja
+01-14,A,liturgie,дне и святыя,,,1 Kor,131,,,4:9–16,,,,,algemeen,ja
+01-16,E,liturgie,,,,Joh,67,,,21:15–25,,,,,algemeen,ja
+01-16,A,liturgie,,,,Hand,29,,,12:1–11,,,,,enig fragment,ja
+01-17,E,metten,,,,Mt,43,,,11:27–30,,,,,algemeen,ja
+01-17,E,liturgie,,,,Lc,24,,,6:17–23,,,,,algemeen,ja
+01-17,A,liturgie,,,,Hebr,335,,,13:17–21,,,,,algemeen,ja
+01-20,E,metten,,,,Mt,43,,,11:27–30,,,,,algemeen,ja
+01-20,E,liturgie,,,,Lc,24,,,6:17–23,,,,,algemeen,ja
+01-20,A,liturgie,,,,Hebr,335,,,13:17–21,,,,,algemeen,ja
+01-z5,E,liturgie,,,,Lc,105,106,,21:8–19,,,,,enig fragment,nee: Lc 106
+01-z5,A,liturgie,гласа и новомучеников,,,Rom,99,,,8:28–39,,,,,naam,ja
+01-24,E,metten,,,,Mt,43,,,11:27–30,,,,,algemeen,– gedachtenis ontbreekt
+01-24,E,liturgie,,,,Lc,54,,,10:38–42; 11:27–28,,,,,enig fragment,– gedachtenis ontbreekt
+01-24,A,liturgie,,,,Gal,213,,,5:22–6:2,,,,,algemeen,– gedachtenis ontbreekt
+01-25,E,metten,,,,Joh,35,,Б,10:1–9,ja,,,,algemeen,ja
+01-25,E,liturgie,,,,Joh,36,,,10:9–16,,,,,algemeen,ja
+01-25,A,liturgie,,,,1 Kor,151,,,12:7–11,,,,,enig fragment,ja
+01-27,E,metten,,,,Joh,35,,Б,10:1–9,ja,,,,algemeen,ja
+01-27,E,liturgie,,,,Joh,36,,,10:9–16,,,,,algemeen,ja
+01-27,A,liturgie,,,,Hebr,318,,А,7:26–8:2,,,,,algemeen,ja
+01-30,E,metten,,,,Joh,36,,,10:9–16,,,,,algemeen,ja
+01-30,E,liturgie,,,,Mt,11,,,5:14–19,,,,,algemeen,ja
+01-30,A,liturgie,,,,Hebr,334,,,13:7–16,,,,,algemeen,ja
+02-02,E,metten,,,,Lc,8,,А,2:25–32,,,,,datum,ja
+02-02,E,liturgie,,,,Lc,7,,,2:22–40,,,,,datum,ja
+02-02,A,liturgie,,,,Hebr,316,,,7:7–17,,,,,naam,ja
+02-03,E,liturgie,,,,Lc,8,,Б,2:25–38,,,,,datum,ja
+02-03,A,liturgie,дне и святаго,,,Hebr,321,,Б,9:11–14,ja,,,,naam,ja
+02-05,E,metten,,,,Joh,36,,,10:9–16,,,,,algemeen,ja
+02-05,E,liturgie,,,,Lc,24,,,6:17–23,,,,,algemeen,ja
+02-05,A,liturgie,дне и святителя,,,Hebr,335,,,13:17–21,,,,,algemeen,ja
+02-08,E,liturgie,,,,Mt,36,,,10:16–22,,,,,algemeen,ja
+02-08,A,liturgie,дне и святаго,,,2 Tim,292,,,2:1–10,,,,,algemeen,ja
+02-09,E,liturgie,,,,,,,,,,дне,,,,
+02-09,A,liturgie,,,,Hebr,316,,,7:7–17,,,,,naam,–
+02-12,E,metten,,,,Lc,4,,,"1:39–49,56",,,,,naam,ja
+02-12,E,liturgie,,,,Lc,54,,,10:38–42; 11:27–28,,,,,naam,ja
+02-12,E,liturgie,святителю,,,Lc,24,,,6:17–23,,,,,algemeen,ja
+02-12,A,liturgie,,,,Fil,240,,,2:5–11,,,,,naam,ja
+02-12,A,liturgie,святителя,,,Hebr,335,,,13:17–21,,,,,algemeen,ja
+02-17,E,liturgie,,,,Joh,52,,,15:17–16:2,,,,,algemeen,ja
+02-17,A,liturgie,,,,2 Tim,292,,,2:1–10,,,,,algemeen,ja
+02-24,E,metten,,,,Lc,31,,,7:17–30,,,,,datum,ja
+02-24,E,liturgie,,,,Mt,40,,,11:2–15,,,,,datum,ja
+02-24,A,liturgie,,,,2 Kor,176,,,4:6–15,,,,,algemeen,ja
+03-09,E,metten,,,,Lc,106,,,21:12–19,,,,,algemeen,ja
+03-09,E,liturgie,,,,Mt,80,,,20:1–16,,,,,datum,ja
+03-09,A,liturgie,,,,Hebr,331,,А,12:1–10,,,,,datum,ja
+03-25,E,metten,,,,Lc,4,,,"1:39–49,56",,,,,naam,ja
+03-25,E,liturgie,,,,Lc,3,,А,1:24–38,,,,,datum,ja
+03-25,A,liturgie,,,,Hebr,306,,,2:11–18,,,,,naam,ja
+04-23,E,metten,,,,Lc,63,,,12:2–12,,,,,datum,ja
+04-23,E,liturgie,,,,Joh,52,,,15:17–16:2,,,,,algemeen,ja
+04-23,A,liturgie,дне и святаго,,,Hand,29,,,12:1–11,,,,,datum,ja
+04-25,E,metten,,,,Lc,50,,А,10:1–15,,,,,fragment volgens Ponomar,ja
+04-25,E,liturgie,,,,Mc,23,,,6:7–13,,,,,datum,ja
+04-25,A,liturgie,дне и святаго,,,1 Petr,63,,,5:6–14,,,,,datum,ja
+04-27,E,liturgie,,,,Mt,56,,,13:53–58,,,,,enig fragment,ja
+04-27,A,liturgie,дне и святаго,,,1 Kor,131,,,4:9–16,,,,,algemeen,ja
+04-30,E,metten,,,,Joh,67,,,21:15–25,,,,,algemeen,– geen metten
+04-30,E,liturgie,,,,Lc,17,,,5:1–11,,,,,datum,ja
+04-30,A,liturgie,дне и святаго,,,Hand,29,,,12:1–11,,,,,datum,ja
+05-01,E,liturgie,,,,Lc,14,,,4:22–30,,,,,datum,ja
+05-01,A,liturgie,дне и пророка,,,1 Kor,156,,,14:20–25,,,,,enig fragment,ja
+05-02,E,metten,,,,Lc,106,,,21:12–19,,,,,algemeen,ja
+05-02,E,liturgie,,,,Joh,52,,,15:17–16:2,,,,,algemeen,ja
+05-02,A,liturgie,дне и святым,,,Rom,99,,,8:28–39,,,"«к римляном, Зачало 49»",,algemeen,ja
+05-03,E,metten,,,,Lc,24,,,6:17–23,,,,,algemeen,ja
+05-03,E,liturgie,,,,Mt,43,,,11:27–30,,,,,algemeen,ja
+05-03,A,liturgie,дне и святаго,,,Hebr,334,,,13:7–16,,,,,algemeen,ja
+05-07,E,liturgie,,,,Joh,60,,,"19:6–11,13–20,25–28,30–35",,,,,datum,ja
+05-07,A,liturgie,дне и Креста,,,1 Kor,125,,А,1:18–24,,,,,naam,ja
+05-08,E,metten,,,,Joh,67,,,21:15–25,,,,,algemeen,ja
+05-08,E,liturgie,,,,Joh,61,,Б,19:25–27; 21:24–25,,,,,datum,ja
+05-08,A,liturgie,дне и святаго,,,1 Joh,68,,,1:1–7,,,"«в Деяниих, Зачало 68»",,datum,ja
+05-09,E,metten,,,,Joh,35,,Б,10:1–9,ja,,,,algemeen,ja
+05-09,E,liturgie,,,,Lc,24,,,6:17–23,,,,,algemeen,ja
+05-09,A,liturgie,дне и святаго,,,Hebr,335,,,13:17–21,,,,,algemeen,ja
+05-10,E,metten,,,,Joh,67,,,21:15–25,,,,,algemeen,ja
+05-10,E,liturgie,,,,Mt,56,,,13:53–58,,,,,datum,ja
+05-10,A,liturgie,дне и святаго,,,1 Kor,131,,,4:9–16,,,,,algemeen,ja
+05-11,E,metten,,,,Joh,36,,,10:9–16,,,,,algemeen,– geen metten
+05-11,E,liturgie,,,,Mt,11,,,5:14–19,,,,,algemeen,ja
+05-11,A,liturgie,дне и святым,,,Hebr,318,,А,7:26–8:2,,,,,algemeen,ja
+05-12,E,metten,,,,Joh,35,,Б,10:1–9,ja,,,,algemeen,– geen metten
+05-12,E,liturgie,,,,Joh,36,,,10:9–16,,,,,algemeen,– gedachtenis ontbreekt
+05-12,A,liturgie,дне и святаго,,,Hebr,335,,,13:17–21,,,,,algemeen,– gedachtenis ontbreekt
+05-15,E,metten,,,,Lc,106,,,21:12–19,,,,,algemeen,– geen metten
+05-15,E,liturgie,,,,Joh,52,,,15:17–16:2,,,,,algemeen,ja
+05-15,A,liturgie,дне и святаго,,,2 Tim,292,,,2:1–10,,,,,algemeen,ja
+05-19,E,metten,,,,Mt,43,,,11:27–30,,,,,algemeen,ja
+05-19,E,liturgie,,,,Lc,24,,,6:17–23,,,,,algemeen,ja
+05-19,A,liturgie,,,,Gal,213,,,5:22–6:2,,,,,algemeen,ja
+05-20,E,metten,,,,Joh,35,,Б,10:1–9,ja,,,,algemeen,– geen metten
+05-20,E,liturgie,,,,Lc,24,,,6:17–23,,,,,algemeen,ja
+05-20,A,liturgie,,,,Hebr,335,,,13:17–21,,,,,algemeen,ja
+05-21,E,metten,,,,Joh,36,,,10:9–16,,,,,algemeen,– geen metten
+05-21,E,liturgie,,,,Joh,35,,Б,10:1–9,ja,,,,algemeen,ja
+05-21,A,liturgie,,,,Gal,200,,,1:11–19,,,,,enig fragment,"nee: Fil 240, Hand 49"
+05-21,A,liturgie,,Аще ли прилучится внутрь 50-цы,,Hand,49,,,"26:1–5,12–20",,,,,datum,ja
+05-21-2,E,metten,,,,Lc,4,,,"1:39–49,56",,,,,naam,ja
+05-21-2,E,liturgie,,,,Lc,54,,,10:38–42; 11:27–28,,,,,naam,ja
+05-21-2,A,liturgie,,,,Fil,240,,,2:5–11,,,,,naam,ja
+05-23,E,liturgie,,,,Mt,11,,,5:14–19,,,,,algemeen,ja
+05-23,A,liturgie,,,,Hebr,318,,А,7:26–8:2,ja,,,,algemeen,ja
+05-25,E,metten,,,,Lc,31,,,7:17–30,,,"«На утрени Евангелие Луки, зачало 11»",,datum,ja
+05-25,E,liturgie,,,,Mt,40,,,11:2–15,,,,,datum,ja
+05-25,A,liturgie,,,,2 Kor,176,,,4:6–15,,,,,algemeen,ja
+05-27,E,metten,,,,Mt,43,,,11:27–30,,,,,algemeen,– geen metten
+05-27,E,liturgie,,,,Lc,64,,,12:8–12,,,,,enig fragment,– gedachtenis ontbreekt
+05-27,A,liturgie,,,,Ef,233,,,6:10–17,,,,,algemeen,– gedachtenis ontbreekt
+06-08,E,liturgie,,,,Mt,36,,,10:16–22,,,,,algemeen,ja
+06-08,A,liturgie,,,,2 Tim,292,,,2:1–10,,,,,algemeen,ja
+06-09,E,liturgie,,,,Mt,11,,,5:14–19,,,,,algemeen,ja
+06-09,A,liturgie,,,,Hebr,334,,,13:7–16,,,,,algemeen,ja
+06-09-2,E,liturgie,,,,Lc,24,,,6:17–23,,,,,algemeen,– gedachtenis ontbreekt
+06-09-2,A,liturgie,,,,Gal,213,,,5:22–6:2,,,,,algemeen,– gedachtenis ontbreekt
+06-10,E,metten,,,,Joh,35,,Б,10:1–9,ja,,,,algemeen,– geen metten
+06-10,E,liturgie,,,,Joh,36,,,10:9–16,,,,,algemeen,ja
+06-10,A,liturgie,,,,Hebr,335,,,13:17–21,,,,,algemeen,ja
+06-11,E,metten,,,,Joh,67,,,21:15–25,,,,,algemeen,ja
+06-11,E,liturgie,,,,Lc,51,,А,10:16–21,,,,,algemeen,ja
+06-11,A,liturgie,,,,Hand,28,,,"11:19–26,29–30",,,,,enig fragment,ja
+06-14,E,liturgie,,,,Lc,14,,,4:22–30,,,,,enig fragment,ja
+06-14,A,liturgie,,,,Jak,57,,Б,5:10–20,,,,,fragment volgens Ponomar,ja
+06-15,E,metten,,,,Joh,35,,Б,10:1–9,ja,,,,algemeen,– geen metten
+06-15,E,liturgie,,,,Joh,36,,,10:9–16,,,,,algemeen,ja
+06-15,A,liturgie,,,,Hebr,335,,,13:17–21,,,,,algemeen,ja
+06-18,E,metten,,,,Lc,4,,,"1:39–49,56",,,,,naam,– gedachtenis ontbreekt
+06-18,E,liturgie,,,,Lc,54,,,10:38–42; 11:27–28,,,,,naam,– gedachtenis ontbreekt
+06-18,E,liturgie,святому,,,Joh,52,,,15:17–16:2,,,,,algemeen,ja
+06-18,A,liturgie,,,,Fil,240,,,2:5–11,,,,,naam,– gedachtenis ontbreekt
+06-18,A,liturgie,святаго,,,Hand,29,,,12:1–11,,,,,enig fragment,ja
+06-19,E,metten,,,,Joh,67,,,21:15–25,,,,,algemeen,– geen metten
+06-19,E,liturgie,,,,Joh,48,,Б,14:21–24,,,,,datum,ja
+06-19,A,liturgie,,,,Jud,77,,,1:1–10,,,,,enig fragment,ja
+06-19-2,E,metten,,,,Joh,35,,Б,10:1–9,ja,,,,algemeen,ja
+06-19-2,E,liturgie,,,,Joh,36,,,10:9–16,,,,,algemeen,ja
+06-19-2,A,liturgie,,,,Hebr,318,,А,7:26–8:2,,,,,algemeen,ja
+06-23,E,metten,,,,Lc,4,,,"1:39–49,56",,,,,naam,– geen metten
+06-23,E,liturgie,,,,Lc,54,,,10:38–42; 11:27–28,,,,,naam,ja
+06-23,A,liturgie,,,,Fil,240,,,2:5–11,,,,,naam,ja
+06-24,E,metten,,,,Lc,3,,Б,"1:24–25,57–68,76,80",,,,,datum,ja
+06-24,E,liturgie,,,,Lc,1,,,"1:1–25,57–68,76,80",,,,,datum,ja
+06-24,A,liturgie,,,,Rom,112,,,13:11–14:4,,,,,naam,ja
+06-25,E,liturgie,,,,Mt,10,,А,4:25–5:12,,,,,algemeen,ja
+06-25,A,liturgie,,,,Gal,213,,,5:22–6:2,,,,,algemeen,ja
+06-26,E,metten,,,,Lc,4,,,"1:39–49,56",,,,,naam,ja
+06-26,E,liturgie,,,,Lc,54,,,10:38–42; 11:27–28,,,,,naam,ja
+06-26,A,liturgie,,,,Fil,240,,,2:5–11,,,,,naam,ja
+06-28,E,metten,,,,Lc,4,,,"1:39–49,56",,,,,naam,– geen metten
+06-28,E,liturgie,,,,Lc,54,,,10:38–42; 11:27–28,,,,,naam,– gedachtenis ontbreekt
+06-28,A,liturgie,,,,Fil,240,,,2:5–11,,,,,naam,– gedachtenis ontbreekt
+06-28-2,E,metten,,,,Mt,43,,,11:27–30,,,,,algemeen,– geen metten
+06-28-2,E,liturgie,,,,Lc,24,,,6:17–23,,,,,algemeen,– gedachtenis ontbreekt
+06-28-2,A,liturgie,,,,Gal,213,,,5:22–6:2,,,,,algemeen,– gedachtenis ontbreekt
+06-29,E,metten,,,,Joh,67,,,21:15–25,,,,,algemeen,ja
+06-29,E,liturgie,,,,Mt,67,,Б,16:13–19,,,,,datum,ja
+06-29,A,liturgie,,,,2 Kor,193,,,11:21–12:9,,,,,datum,ja
+06-30,E,liturgie,,,,Mc,12,,,3:13–19,,,,,datum,ja
+06-30,A,liturgie,,,,1 Kor,131,,,4:9–16,,,,,algemeen,ja
+07-01,E,liturgie,,,,Mt,34,,Б,"10:1,5–8",ja,,,,datum,ja
+07-01,A,liturgie,,,,1 Kor,153,,,12:27–13:8,,,,,algemeen,ja
+07-02,E,liturgie,,,,Lc,54,,,10:38–42; 11:27–28,,,,,naam,ja
+07-02,A,liturgie,,,,Hebr,320,,,9:1–7,,,,,enig fragment,ja
+07-03,E,metten,,,,Joh,35,,Б,10:1–9,ja,,,,algemeen,ja
+07-03,E,liturgie,,,,Joh,36,,,10:9–16,,,,,algemeen,ja
+07-03,A,liturgie,,,,Hebr,335,,,13:17–21,,,,,algemeen,ja
+07-04,E,metten,,,,Mt,36,,,10:16–22,,,,,algemeen,ja
+07-04,E,liturgie,,,,Joh,52,,,15:17–16:2,,,,,algemeen,ja
+07-04,A,liturgie,,,,Rom,99,,,8:28–39,,,,,algemeen,ja
+07-04-2,E,metten,,,,Mt,43,,,11:27–30,,,,,algemeen,– gedachtenis ontbreekt
+07-04-2,E,liturgie,,,,Lc,24,,,6:17–23,,,,,algemeen,– gedachtenis ontbreekt
+07-04-2,A,liturgie,,,,Hebr,334,,,13:7–16,,,,,algemeen,– gedachtenis ontbreekt
+07-05,E,metten,,,,Mt,43,,,11:27–30,,,,,algemeen,– geen metten
+07-05,E,liturgie,,,,Lc,24,,,6:17–23,,,,,algemeen,ja
+07-05,A,liturgie,,,,Gal,213,,,5:22–6:2,,,,,algemeen,ja
+07-08,E,metten,,,,Lc,4,,,"1:39–49,56",,,,,naam,– geen metten
+07-08,E,liturgie,,,,Lc,54,,,10:38–42; 11:27–28,,,,,naam,ja
+07-08,A,liturgie,,,,Fil,240,,,2:5–11,,,,,naam,ja
+07-10,E,metten,,,,Mt,112,,,27:27–32,,,,,datum,– geen metten
+07-10,E,liturgie,,,,Mc,67,,А,15:16–32,,,,,datum,ja
+07-10,A,liturgie,,,,1 Kor,125,,А,1:18–24,,,,,fragment volgens Ponomar,ja
+07-10,A,liturgie,святаго,,,Gal,213,,,5:22–6:2,,,,,algemeen,ja
+07-11,E,liturgie,,,,Lc,33,,,7:36–50,,,,,datum,ja
+07-11,A,liturgie,,,,2 Kor,181,,,6:1–10,,,,,algemeen,– gedachtenis ontbreekt
+07-12,E,metten,,,,Lc,4,,,"1:39–49,56",,,,,naam,– geen metten
+07-12,E,liturgie,,,,Lc,54,,,10:38–42; 11:27–28,,,,,naam,–
+07-12,A,liturgie,,,,Fil,240,,,2:5–11,,,,,naam,–
+07-13,E,liturgie,,,,Lc,51,,А,10:16–21,,,,,algemeen,ja
+07-13,A,liturgie,,,,Hebr,305,,,2:2–10,,,,,enig fragment,ja
+07-15,E,metten,,,,Joh,36,,,10:9–16,,,,,algemeen,ja
+07-15,E,liturgie,,,,Joh,35,,Б,10:1–9,ja,,,,algemeen,ja
+07-15,A,liturgie,,,,Gal,200,,,1:11–19,,,,,enig fragment,ja
+07-z1,E,liturgie,,,,Joh,56,,,17:1–13,,,,,naam,ja
+07-z1,A,liturgie,дне и отцев,,,Hebr,334,,,13:7–16,,,,,algemeen,ja
+07-19,E,metten,,,,Mt,43,,,11:27–30,,,,,algemeen,ja
+07-19,E,liturgie,,,,Lc,24,,,6:17–23,,,,,algemeen,ja
+07-19,A,liturgie,,,,Gal,213,,,5:22–6:2,,,,,algemeen,ja
+07-20,E,metten,,,,Lc,14,,,4:22–30,,,,,datum,ja
+07-20,E,liturgie,,,,Lc,14,,,4:22–30,,,,,datum,ja
+07-20,A,liturgie,,,,Jak,57,,Б,5:10–20,,,,,naam,ja
+07-22,E,liturgie,,,,Lc,34,,,8:1–3,,,"«На литургии Евангелие Луки, зачало 24»",,enig fragment,ja
+07-22,A,liturgie,,,,1 Kor,141,,,9:2–12,,,,,enig fragment,ja
+07-23,E,metten,,,,Lc,4,,,"1:39–49,56",,,,,naam,– geen metten
+07-23,E,liturgie,,,,Lc,54,,,10:38–42; 11:27–28,,,,,naam,ja
+07-23,A,liturgie,,,,Hebr,320,,,9:1–7,,,,,enig fragment,ja
+07-24,E,metten,,,,Lc,106,,,21:12–19,,,,,algemeen,ja
+07-24,E,liturgie,,,,Joh,52,,,15:17–16:2,,,,,algemeen,ja
+07-24,A,liturgie,,,,Rom,99,,,8:28–39,,,,,algemeen,ja
+07-25,E,liturgie,,,,Lc,36,,,8:16–21,,,,,datum,ja
+07-25,A,liturgie,,,,Gal,210,,В,4:22–31,ja,,,,fragment volgens Ponomar,ja
+07-27,E,metten,,,,Lc,106,,,21:12–19,,,,,algemeen,ja
+07-27,E,liturgie,,,,Joh,52,,,15:17–16:2,,,,,algemeen,ja
+07-27,A,liturgie,,,,2 Tim,292,,,2:1–10,,,,,algemeen,ja
+07-28,E,metten,,,,Lc,4,,,"1:39–49,56",,,,,naam,– geen metten
+07-28,E,liturgie,,,,Lc,54,,,10:38–42; 11:27–28,,,,,naam,ja
+07-28,A,liturgie,,,,Fil,240,,,2:5–11,,,,,naam,ja
+07-30,E,metten,,,,Joh,51,,,15:9–16,,,,,enig fragment,– geen metten
+07-30,E,liturgie,,,,Mt,69,,,16:24–28,,,,,enig fragment,–
+07-30,A,liturgie,,,,Rom,116,,,15:1–7,,,,,enig fragment,–
+08-01,E,liturgie,,,,Joh,60,,,"19:6–11,13–20,25–28,30–35",,,,,datum,ja
+08-01,E,liturgie,святым,,,Mt,38,,А,"10:32–33,37–38; 19:27–30",,,,,datum,ja
+08-01,E,waterwijding,,,,Joh,14,,А,5:1–4,,,,,naam,– geen waterwijding
+08-01,A,liturgie,,,,1 Kor,125,,А,1:18–24,,,,,naam,ja
+08-01,A,liturgie,святым,,,Hebr,330,,,11:33–12:2,,,,,algemeen,ja
+08-02,E,liturgie,,,,Mt,87,,,21:33–42,,,,,enig fragment,ja
+08-02,A,liturgie,,,,Hand,17,,,"6:8–7:5,47–60",,,,,enig fragment,ja
+08-06,E,metten,,,,Lc,45,,,9:28–36,,,,,datum,ja
+08-06,E,liturgie,,,,Mt,70,,,17:1–9,,,,,datum,ja
+08-06,A,liturgie,,,,2 Petr,65,,,1:10–19,,,,,naam,ja
+08-07,E,metten,,,,Joh,35,,Б,10:1–9,ja,,,,algemeen,– geen metten
+08-07,E,liturgie,,,,Joh,36,,,10:9–16,,,,,algemeen,– gedachtenis ontbreekt
+08-07,A,liturgie,дне и святаго,,,Hebr,318,,А,7:26–8:2,,,,,algemeen,– gedachtenis ontbreekt
+08-09,E,metten,,,,Joh,67,,,21:15–25,,,,,algemeen,– geen metten
+08-09,E,liturgie,,,,Lc,40,,,9:1–6,,,,,datum,ja
+08-09,A,liturgie,дне и святаго,,,Hand,2,,,"1:12–17,21–26",,,,,enig fragment,ja
+08-13,E,metten,,,,Joh,36,,,10:9–16,,,,,algemeen,– geen metten
+08-13,E,liturgie,дне и святаго,,,Mt,11,,,5:14–19,,,,,algemeen,ja
+08-13,A,liturgie,дне и святаго,,,Hebr,318,,А,7:26–8:2,,,,,algemeen,ja
+08-15,E,metten,,,,Lc,4,,,"1:39–49,56",,,,,naam,ja
+08-15,E,liturgie,,,,Lc,54,,,10:38–42; 11:27–28,,,,,naam,ja
+08-15,A,liturgie,,,,Fil,240,,,2:5–11,,,,,naam,ja
+08-16,E,metten,,,,Lc,48,,Б,9:51–56; 10:22–24,ja,,,,fragment volgens Ponomar,ja
+08-16,E,liturgie,,,,Lc,48,,Б,9:51–56; 10:22–24,ja,,,,fragment volgens Ponomar,ja
+08-16,A,liturgie,,,,Kol,250,,,1:12–18,,и дне,,,enig fragment,ja
+08-23,E,liturgie,,,,Lc,54,,,10:38–42; 11:27–28,,,,,naam,ja
+08-23,A,liturgie,дне и праздника,,,Fil,240,,,2:5–11,,,,,naam,ja
+08-24,E,liturgie,,,,Joh,36,,,10:9–16,,,,,algemeen,ja
+08-24,A,liturgie,,,,Hebr,318,,А,7:26–8:2,,,,,algemeen,ja
+08-25,E,liturgie,,,,Mt,11,,,5:14–19,,,,,algemeen,ja
+08-25,A,liturgie,,,,Tit,300,,А,"1:1–4; 2:15–3:3,12–13,15",,,,,datum,ja
+08-26,E,metten,,,,Lc,4,,,"1:39–49,56",,,,,naam,– geen metten
+08-26,E,liturgie,,,,Lc,54,,,10:38–42; 11:27–28,,,,,naam,ja
+08-26,A,liturgie,,,,Fil,240,,,2:5–11,,,,,naam,ja
+08-29,E,metten,,,,Mt,57,,,14:1–13,,,,,datum,ja
+08-29,E,liturgie,,,,Mc,24,,,6:14–30,,,,,datum,ja
+08-29,A,liturgie,,,,Hand,33,,,13:25–32,,,,,datum,ja
+08-30,E,metten,,,,Mt,43,,,11:27–30,,,,,algemeen,ja
+08-30,E,liturgie,,,,Mt,43,,,11:27–30,,,,,algemeen,ja
+08-30,A,liturgie,,,,Gal,213,,,5:22–6:2,,,,,algemeen,ja
+08-31,E,liturgie,,,,Lc,54,,,10:38–42; 11:27–28,,,,,naam,ja
+08-31,A,liturgie,,,,Hebr,320,,,9:1–7,,,,,enig fragment,ja
+alg-01,E,metten,,,,Lc,4,,,"1:39–49,56",,,,,enig fragment,
+alg-01,E,liturgie,,,,Lc,54,,,10:38–42; 11:27–28,,,,,enig fragment,
+alg-01,A,liturgie,,,,Fil,240,,,2:5–11,,,,,enig fragment,
+alg-01,A,liturgie,другий,,,Hebr,320,,,9:1–7,,,,,enig fragment,
+alg-02,E,liturgie,,,,Lc,51,,А,10:16–21,,,,,algemeen,
+alg-02,E,liturgie,,,или,Mt,52,,Б,"13:24–30,36–43",,,,,algemeen,
+alg-02,A,liturgie,,,,Hebr,305,,,2:2–10,,,,,algemeen,
+alg-03,E,liturgie,,,,Mt,96,,,23:29–39,,,,,algemeen,
+alg-03,E,liturgie,,,или,Lc,62,,,11:47–12:1,,,,,algemeen,
+alg-03,A,liturgie,,,,1 Kor,156,,,14:20–25,,,,,enig fragment,
+alg-03,A,liturgie,другий,,,Hebr,314,,,6:13–20,,,,,enig fragment,
+alg-03,A,liturgie,третий,,,Jak,57,,Б,5:10–20,,,,,algemeen,
+alg-04,E,liturgie,апостола единаго,,,Mt,34,,А,9:36–10:8,,,,,geen gebruik,
+alg-04,E,liturgie,апостолом обще,,,Lc,50,,Б,10:1–21,,,,,algemeen,
+alg-04,E,liturgie,,,или,Lc,51,,А,10:16–21,,,,,algemeen,
+alg-04,A,liturgie,,,,1 Kor,131,,,4:9–16,,,,,algemeen,
+alg-05,E,liturgie,,,,Joh,36,,,10:9–16,,,,,algemeen,
+alg-05,A,liturgie,,,,Hebr,318,,А,7:26–8:2,,,,,algemeen,
+alg-06,E,liturgie,,,,Mt,11,,,5:14–19,,,,,algemeen,
+alg-06,E,liturgie,,,или,Joh,35,,Б,10:1–9,ja,,,,algemeen,
+alg-06,A,liturgie,,,,Hebr,335,,,13:17–21,,,,,algemeen,
+alg-07,E,liturgie,,,,Mt,43,,,11:27–30,,,,,algemeen,
+alg-07,E,liturgie,,,или,Lc,24,,,6:17–23,,,,,algemeen,
+alg-07,A,liturgie,,,,Gal,213,,,5:22–6:2,,,,,algemeen,
+alg-08,E,liturgie,,,,Lc,63,,,12:2–12,,,,,algemeen,
+alg-08,E,liturgie,,,или,Joh,52,,,15:17–16:2,,,,,algemeen,
+alg-08,A,liturgie,,,,2 Tim,292,,,2:1–10,,,,,algemeen,
+alg-09,E,liturgie,,,,Mt,36,,,10:16–22,,,,,algemeen,
+alg-09,E,liturgie,,,или,Lc,106,,,21:12–19,,,,,algemeen,
+alg-09,A,liturgie,,,,Rom,99,,,8:28–39,,,,,algemeen,
+alg-09,A,liturgie,,,или,Hebr,330,,,11:33–12:2,,,,,algemeen,
+alg-10,E,liturgie,,,,Lc,67,,,12:32–40,,,,,algemeen,
+alg-10,A,liturgie,,,,Hebr,334,,,13:7–16,,,,,algemeen,
+alg-11,E,liturgie,,,,Lc,24,,,6:17–23,,,,,algemeen,
+alg-11,E,liturgie,,,или,Lc,52,,,10:22–24,,,,,enig fragment,
+alg-11,E,liturgie,,,или,Lc,77,,,14:25–35,,,,,enig fragment,
+alg-11,A,liturgie,,,,Hebr,318,,А,7:26–8:2,,,,,algemeen,
+alg-11,A,liturgie,,,или,Fil,246,,,3:20–4:3,,,,,algemeen,
+alg-12,E,liturgie,преподобномученику единому,,,Mc,37,,,8:34–9:1,,,,,enig fragment,
+alg-12,E,liturgie,преподобномучеником,,,Mt,38,,А,"10:32–33,37–38; 19:27–30",,,,,algemeen,
+alg-12,E,liturgie,,,или,Lc,64,,,12:8–12,,,,,enig fragment,
+alg-12,A,liturgie,преподобномученика единаго,,,2 Tim,291,,,1:8–18,,,,,algemeen,
+alg-12,A,liturgie,преподобномучеником,,,Rom,99,,,8:28–39,,,,,algemeen,
+alg-13,E,liturgie,,,,Mt,62,,,15:21–28,,,,,enig fragment,
+alg-13,E,liturgie,,,или,Mc,21,,,5:24–34,,,,,algemeen,
+alg-13,A,liturgie,,,,2 Kor,181,,,6:1–10,,,,,algemeen,
+alg-13,A,liturgie,другий,,,Gal,208,,А,3:23–29,,,,,algemeen,
+alg-14,E,liturgie,,,,Mt,104,,,25:1–13,,,,,enig fragment,
+alg-14,E,liturgie,,,или,Lc,33,,,7:36–50,,,,,algemeen,
+alg-14,A,liturgie,,,,Gal,208,,А,3:23–29,,,,,algemeen,
+alg-15,E,liturgie,,,,Lc,64,,,12:8–12,,,,,algemeen,
+alg-15,A,liturgie,,,,Ef,233,,,6:10–17,,,,,algemeen,
+alg-16,E,liturgie,,,,Mt,34,,Б,"10:1,5–8",,,,,algemeen,
+alg-16,A,liturgie,,,,1 Kor,153,,,12:27–13:8,,,,,algemeen,
+upokoj,E,liturgie,пн,,,Joh,15,,,5:17–24,,,,,enig fragment,
+upokoj,E,liturgie,вт,,,Joh,16,,,5:24–30,,,,,enig fragment,
+upokoj,E,liturgie,ср,,,Joh,21,,,6:35–39,,,,,enig fragment,
+upokoj,E,liturgie,чт,,,Joh,22,,,6:40–44,,,,,enig fragment,
+upokoj,E,liturgie,пт,,,Joh,23,,,6:48–54,,,,,enig fragment,
+upokoj,E,liturgie,сб,,,Joh,16,,,5:24–30,,,,,enig fragment,
+upokoj,A,liturgie,пн,,,Rom,113,,,14:6–9,,,,,enig fragment,
+upokoj,A,liturgie,вт,,,1 Kor,162,,,15:39–45,,,,,enig fragment,
+upokoj,A,liturgie,ср,,,2 Kor,178,,,5:1–10,,,,,naam,
+upokoj,A,liturgie,чт,,,1 Kor,160,,,15:20–28,,,,,naam,
+upokoj,A,liturgie,пт,,,1 Kor,163,,,15:47–57,,,,,naam,
+upokoj,A,liturgie,сб,,,1 Tess,270,,,4:13–17,,,,,naam,

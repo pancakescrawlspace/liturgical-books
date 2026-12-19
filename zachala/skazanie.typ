@@ -168,12 +168,17 @@ Goede Week (@vasten), de Pinkstertijd (@pinkstertijd) en de weken na Pinksteren
 (@na-pinksteren). De metten-evangeliën op zon- en feestdagen staan apart in
 @metten.
 
-Al deze dagen worden gerekend vanaf Pasen, een beweeglijk feest. Feesten en
-gedachtenissen op een vaste kalenderdatum vallen daarom buiten dit rooster;
-die horen in een afzonderlijke opsomming. Waar de twee cycli elkaar raken,
-vooral bij de overgang op Lucas na de Kruisverheffing (14 september) en bij
-de aansluiting op de Triodion na Theofanie, geeft @sprong de regels en de
-gegevens.
+*Wat dit rooster niet bevat.* Al deze dagen worden gerekend vanaf Pasen, een
+beweeglijk feest. De lezingen voor de vaste kalenderdata staan daarom niet in
+dit rooster, maar in het afzonderlijke document _Соборник двунадесятим
+месяцем_ (`sobornik.pdf`): de negen grote feesten met een vaste datum, de
+zaterdagen en zondagen vóór en na de Kruisverheffing, Kerstmis en Theofanie,
+de zondagen van de voorvaderen en van de vaders van de concilies, de heiligen
+met eigen lezingen, en de algemene lezingen voor heiligen en overledenen. Op
+zo’n dag vervangen die lezingen de lezingen van dit rooster of komen ze
+erbij. Waar de twee cycli elkaar raken, vooral bij de overgang op Lucas na de
+Kruisverheffing (14 september) en bij de aansluiting op de Triodion na
+Theofanie, geeft @sprong de regels en de gegevens.
 
 *Benamingen.* In de Russische liturgiewetenschap heet een leesrooster
 «лекционарий» (_lektsionari_, lectionarium); Andreev gebruikt die term

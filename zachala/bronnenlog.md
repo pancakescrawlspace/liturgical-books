@@ -50,3 +50,19 @@ gedaan, en de sleutel in `bronnen.yml` als die al bestaat.
 
 - **Типикон-Устав (2002)**, scan van de uitgave van het Patriarchaat van Moskou, in het item «Богослужебные книги» op het Internet Archive (origineel DjVu met bladwijzers, 18,6 MB; PDF met OCR door het Internet Archive, 1198 pp., 240 ppi). https://archive.org/details/bogosluzhebnye-knigi — lokaal als `Типикон-Устав (2002).pdf` (git-genegeerd). Hetzelfde item bevat o.a. Никольский, Пособие к изучению устава (1907) en Розанов, Богослужебный устав (1902), beide door Andreev geciteerd.
 - **Типикон, kerkslavische Unicode-tekst**: `slavonic/cu-md-sandbox/Tipikon` (Markdown; voorheen `slavonic/cu-books`, XML). OCR van orthlib.ru («дореволюционное издание начала XX века»), omgezet uit HIP door Ponomar. Hoofdstukindeling als op _Azboeka very_ (hfdst. 10 = «О еже како чтутся Евангелиа»; hfdst. 54 = «Столпи евангельстии»). https://github.com/slavonic/cu-md-sandbox/tree/master/Tipikon
+
+## Sobornik (vaste kalender), 2026-12-19
+
+Voor `sobornik.typ`, het leesrooster van de vaste kalender.
+
+1. **Евангелие богослужебное** en **Апостол богослужебный** (burgerlijk schrift), _Azboeka very_ — sleutels `azbyka-evb`, `azbyka-apb`.
+   2026-12-19. Bijlage «Соборник двунадесятим месяцем» van beide, opgehaald met `sobornik/haal.py` (Evangelie: anker 0_481 tot 0_512; Apostel: 0_504 tot 0_730). Lokaal: `sobornik/evangelie.txt`, `sobornik/apostel.txt`. **Hoofdbron.**
+
+2. **Ponomar Project**, GitHub typiconman/ponomar — nieuwe sleutel `ponomar-menaion`, en `ponomar-lect`.
+   2026-12-19, blobless sparse clone op commit b1025b3 (22-11-2026): `Ponomar/languages/cu/xml/MM/DD.xml` (gedachtenissen per juliaanse datum), `Ponomar/languages/xml/lives/<CId>.xml` (lezingen per gedachtenis), `Ponomar/languages/cu/xml/lives/` (namen). Weekdaggebonden dagen: CId 9900–9912, 9908 (voorvaderen), 9914 (zevende concilie), 9969 (zes concilies), 6613 (nieuwe martelaren). Controle van 528 lezingen: 441 gelijk, 4 echte afwijkingen, de rest gedachtenissen of diensten die Ponomar niet heeft (met de hand nagegaan; zie `PON_AFWEZIG` in `sobornik/bouw.py`).
+
+3. **Типикон**, hfdst. 48, _Azboeka very_ (lokaal `tipikon/48.txt`) — sleutel `tipikon`.
+   2026-12-19. Nagelezen voor twijfelgevallen: 22 juli (Maria Magdalena) Apostel 1 Kor 141, Evangelie Lc 34 (correctie van Lc 24); 25 mei (derde vinding van het hoofd van Johannes) metten Lc 31 (correctie van Lc 11), liturgie 2 Kor 176, Mt 40; 6 november (Varlaam van Choetyn) geen lezingen.
+
+4. **Апостол (Kerkslavisch, Moskou 2001)**, scan `Апостол богослужебный (церковнославянский шрифт).pdf` — sleutel `azbyka-apb-cu`.
+   2026-12-19, blz. 494–497 (Соборник, mei): bevestigt 8 mei «Ап҃лъ, зача́ло ѯи» zonder boek, 3 mei Hebr 334, 23 mei Hebr 318 от полу. 2 mei staat er niet in (die uitgave heeft daar Athanasius).

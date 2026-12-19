@@ -310,6 +310,14 @@ tikhon-2019:
     value: https://publishing.mpda.ru/index.php/praxis/article/download/680/567
     date: 2026-10-04
 
+ponomar-menaion:
+  type: repository
+  title: "Ponomar: gedachtenissen per datum, Ponomar/languages/cu/xml/MM/DD.xml, met hun lezingen in Ponomar/languages/xml/lives/*.xml (commit b1025b3, 22-11-2026)"
+  author: Ponomar Project
+  url:
+    value: https://github.com/typiconman/ponomar/tree/master/Ponomar/languages/cu/xml
+    date: 2026-12-19
+
 ponomar-cycli:
   type: repository
   title: "Ponomar: dagbestanden van de Triodion en de Pinkstertijd, Ponomar/languages/xml/{triodion,pentecostarion}/*.xml (commit 0af645f, 17-08-2025)"

@@ -17,6 +17,7 @@ bouw() {  # bouw MAP DOCUMENT [typst-opties...]
 bouw zachala zachala
 bouw zachala apostol
 bouw zachala skazanie
+bouw zachala sobornik
 bouw rozanov rozanov --font-path fonts
 bouw nikolsky nikolsky --font-path fonts
 bouw tipikon tipikon --font-path fonts

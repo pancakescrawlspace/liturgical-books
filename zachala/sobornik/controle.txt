@@ -1,0 +1,14 @@
+Alleen in de Apostel: 11-28 «Святаго преподобномученика Стефана Новаго»
+Correctie 05-02: «к римляном, Зачало 49» -> Rom 99: Zatsjalo 49 staat niet in de Romeinenbrief maar in de Handelingen (Hand 26:1–5, 12–20, de lezing voor Constantijn en Helena op 21 mei). Bij dezelfde heiligen op 24 juli geeft de Apostel Rom 99, de algemene lezing voor martelaren, en Ponomar geeft op 2 mei ook Rom 99. «49» is dus kennelijk een drukfout voor «99».
+Correctie 05-08: «в Деяниих, Зачало 68» -> 1 Joh 68: Zatsjalo 68 is 1 Joh 1:1–7, dezelfde lezing als bij Johannes de Theoloog op 26 september; Ponomar geeft die ook. De Kerkslavische uitgave van 2001 noemt alleen «Апостол, зачало 68», zonder boek; «в Деяниих» is een vergissing in de tekst van Azboeka very.
+Correctie 05-25: «На утрени Евангелие Луки, зачало 11» -> Lc 31: Lc 11 (3:23–4:1) is de geslachtslijst van Jezus. Het Typikon geeft bij de metten «Евангелие Луки, зачало 31: Изыде слово о Иисусе» (Lc 7:17–30), de lijst van Azboeka very noemt Lc 31 bij 25 mei op de metten, en Ponomar geeft het ook; zo luidt ook het metten-evangelie bij de eerste en tweede vinding van het hoofd op 24 februari.
+Correctie 07-22: «На литургии Евангелие Луки, зачало 24» -> Lc 34: Lc 24 (6:17–23) is de algemene lezing voor monastieke heiligen. Het Typikon geeft bij Maria Magdalena «Евангелие от Луки, зачало 34: Прохождаше Иисус сквозе грады и веси» (Lc 8:1–3, met Maria Magdalena), en Ponomar ook.
+
+Gedachtenissen: 207; lezingen: 597
+Telling: Ponomar: ja: 441, Ponomar: nee: 4, Ponomar: –: 11, Ponomar: – gedachtenis ontbreekt: 33, Ponomar: – geen metten: 38, Ponomar: – geen waterwijding: 1, lijst: algemeen: 296, lijst: datum: 88, lijst: enig fragment: 65, lijst: fragment volgens Ponomar: 15, lijst: geen gebruik: 1, lijst: naam: 129
+
+Lezingen waar Ponomar voor dezelfde gedachtenis iets anders geeft:
+  11-06 liturgie E Lc 34 [] — lijst: enig fragment; Ponomar: nee: Lc 24, Lc 64
+  12-20 liturgie E Mt 11 [святаго праведнаго] — lijst: algemeen; Ponomar: nee: Lc 26, Mc 41
+  01-z5 liturgie E Lc 105 [] — lijst: enig fragment; Ponomar: nee: Lc 106
+  05-21 liturgie A Gal 200 [] — lijst: enig fragment; Ponomar: nee: Fil 240, Hand 49
