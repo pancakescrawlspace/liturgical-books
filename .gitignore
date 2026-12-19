@@ -1,8 +1,15 @@
 .DS_Store
 __pycache__/
-# Scans and compiled output stay local.
+# Scans stay local; the compiled PDFs are committed, for reading online.
 *.pdf
 *.djvu
+!zachala/zachala.pdf
+!zachala/apostol.pdf
+!zachala/skazanie.pdf
+!rozanov/rozanov.pdf
+!nikolsky/nikolsky.pdf
+!tipikon/tipikon.pdf
+!tipikon-civiel/tipikon-civiel.pdf
 # Local plain-text copy of the Typikon from Azboeka very.
 zachala/tipikon/
 # Cache, rebuilt by aanvullingen.py.
