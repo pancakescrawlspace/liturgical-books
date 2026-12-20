@@ -106,6 +106,7 @@ Start from the top of `sacramentarion/lectorwijding.typ`: it imports `stijl.typ`
   - a line that starts with `-`, `+`, `=`, or a number with a full stop, becomes a list or a heading: escape its first character;
   - use en dashes `–` where the print has dashes.
 - **Misprints:** the `.typ` may correct misprints that the `.txt` keeps; list them in its header.
+- **Chant marks:** if someone has pencilled pitch marks over sung texts (strokes up or down, underlines for held syllables), set them with the macros in `sacramentarion/toontekens.typ`, as in the troparia of `lectorwijding.typ`. That file explains how they fit lines without height. Read them per line from full-size crops of the straightened, uncleaned photo, and place each mark on the syllable whose vowel it stands over.
 
 Build with `typst compile --font-path fonts name.typ`.
 

@@ -3,9 +3,20 @@
 //
 // Tekst: lectorwijding.txt (OCR van de voorbewerkte foto's, met de hand
 // verbeterd). Twee drukfouten zijn hier verbeterd: blz. 81 «naat hem toe»
-// (naar) en «zcdat» (zodat). Wat met de hand in het boek is toegevoegd
-// (potlood bij de troparia en bij «Amen.», «naar hem toe.» in inkt) staat
-// er niet in.
+// (naar) en «zcdat» (zodat). «naar hem toe.», in inkt met de hand
+// toegevoegd, staat er niet in.
+//
+// Toontekens: een vorige eigenaar heeft in potlood aangegeven hoe de troparia
+// en de «Amen.» gezongen worden: een streepje omhoog of omlaag boven de
+// lettergreep, voor een hogere of lagere toon (twee boven elkaar: twee
+// stappen; naast elkaar: twee tonen op één lettergreep), een liggend
+// streepje voor dezelfde toon, en een streep onder een aangehouden
+// lettergreep. Ze staan hier met de tekens van pitch-marks.typ en hold.typ
+// (zie toontekens.typ), op de foto's afgelezen. Een lettergreep met twee
+// tekens en twee strepen eronder is gesplitst («fl-u-it»), en waar het
+// potlood een toon op een streepje of een open plek zet, staat dat er ook
+// («A-postelen», «vre-  de»). Onder «zie» en twee keer onder «red» (blz. 83)
+// is de streep dubbel getrokken; hier enkel.
 //
 // Maten in het boek gemeten: blad 126 × 181 mm, regellengte 92 mm. De rest
 // is daarnaar op de foto's gemeten: regelafstand 4,18 mm, tussen de blokken
@@ -18,6 +29,7 @@
 // Bouwen: typst compile --font-path fonts lectorwijding.typ
 
 #import "stijl.typ": opmaak
+#import "toontekens.typ": *
 
 #let (boek, bladzijde, kapitalen, wit, wie, kopje, rubriek, troparion,
       rechts, door, regel, tab, alinea, rood) = opmaak(
@@ -36,8 +48,11 @@
 )
 #set document(title: "Lectorwijding")
 #show: boek
+#show: toontekens
 
-#let amen = rechts[– Amen. –]
+#let amen = rechts[#streep(risetwo) Amen. #streep(risetwo)]
+// Op blz. 84 en 85 met aangehouden lettergrepen.
+#let amen-aangehouden = rechts[#streep(risetwo) #hold[A]#hold[men]. #streep(risetwo)]
 
 
 #bladzijde(81)[
@@ -106,65 +121,65 @@
   #kopje[TROPARION DER APOSTELEN]
   #wit(1.5)
   #troparion[
-    #wie[t.3]– Heilige Apostelen, \* bidt tot de barm- \
-    hartige God, \* dat Hij de vergeving der zonden \* \
-    moge schenken aan onze zie - len. –
+    #wie[t.3]#streep(falltwo) Hei#rise[li]#rise[ge] #fall[A]#rise[-]#risetwice[pos]te#hold[len], \* bidt tot de barm- \
+    #fall[#hold[har]]#fall[ti]#fall[ge] #fall[#hold[God]], \* #rise[dat] #rise[Hij] de verge#fall[ving] #rise[der] #risetwice[zon]#hold[den] \* \
+    moge schenken aan #fall[on]#fall[ze] #spaced-left((up-stroke, up-stroke, up-stroke), [zie]) #spaced-left((down-stroke, down-stroke, down-stroke), [-])#rise[#hold[~~]]#fall[#hold[len]]. –
   ]
   #wit(2)
   #kopje[TROPARION JOANNES CHRYSOSTOMOS]
   #wit(1.5)
   #troparion[
-    #wie[t.8]– De lieflijkheid van uw mond, stralend als \
-    een vlam, heeft de aarde verlicht. \* Aan de we- \
-    reld heeft zij geschonken schatten van onbaat- \
-    zuchtigheid, \* en ons getoond de verhevenheid \
-    van de deemoed. \* Ons lerende door Uw woor- #door
+    #wie[t.8]– De #rise[lief]#rise[lijk]heid van uw #hold[mond], stralend als \
+    een #rise[vlam], heeft #fall[de] #fall[#hold[aar]]de ver#fall[#hold[licht]]. \* Aan #rise[de] #rise[we]- \
+    reld heeft zij geschonken schatten van #rise[on]#fall[baat]- \
+    #fall[zuch]tig#fall[#hold[heid]], \* en ons #rise[ge]#rise[toond] de ver#rise[he]ven#fall[heid] \
+    van de #fall[#hold[dee]]#fall[#hold[moed]]. \* Ons lerende door #rise[Uw] #rise[woor]- #door
   ]
 ]
 
 #bladzijde(83)[
   #troparion[
-    den, Vader Joannes Chrysostomos, \* bid ook tot \
-    Christus God, het Woord,\* om redding te schen- \
-    ken aan onze zielen. –
+    den, Vader Jo#rise[an]nes #fall[Chry]#fall[sos]to#fall[#hold[mos]], \* bid #rise[ook] #rise[tot] \
+    #rise[Chris]#fall[tus] #fall[God], het #fall[#hold[Woord]],\* om #rise[red]#rise[ding] te schen- \
+    ken aan #fall[on]#rise[ze] #rise[#hold[zie]]#fall[#hold[len]]. #streep(risetwo)
   ]
   #wit(2)
   #kopje[TROPARION H. Basilios]
   #wit(1.5)
   #troparion[
-    #wie[t.1]– Over de gehele aarde is uw roep uitge- \
-    gaan, \* toen zij uw woord aannam, \* waardoor \
-    gij het wezen der dingen hebt uitgelegd, \* en de \
-    zeden der mensen schoner gemaakt. \* Konink- \
-    lijke Priester, heilige Vader Basilios, \* bid \
-    tot Christus God om onze zielen te redden. –
+    #wie[t.1]– Over de gehele #rise[#hold[aar]]#rise[#hold[de]] #falltwo[is] #rise[uw] #rise[roep] #rise[#hold[uit]]ge- \
+    #hold[gaan], \* #fall[toen] zij uw #fall[#hold[woord]] #hold[aan]#fall[#hold[nam]], \* waar#rise[#hold[door]] \
+    #rise[#hold[gij]] #falltwo[het] wezen der din#rise[gen] #rise[hebt] #rise[#hold[uit]]ge#hold[legd], \* #fall[en] de \
+    zeden der mensen #fall[#hold[scho]]ner ge#fall[#hold[maakt]]. \* Konink- \
+    lijke #rise[#hold[Prie]]#rise[#hold[ster]], #falltwo[hei]lige Va#rise[der] #rise[Ba]#rise[#hold[si]]li#hold[os], \* #fall[bid] \
+    tot Christus #hold[God] om onze zielen te #rise[#hold[red]]#fall[#hold[den]]. #streep(risetwo)
   ]
   #wit(2)
   #kopje[TROPARION H. GREGORIOS DIALOGOS]
   #wit(1.5)
   #troparion[
-    #wie[t.1]– De herdersfluit van uw theologie \* had de \
-    overhand op de luide bazuinen der rhetoren. \* \
-    Want gij hebt de diepten doorvorst van de geest, \
-    \* en hebt daardoor de volmaaktheid der rede- \
-    kunst verworven. \* Bid nu ook tot Christus God, \
-    heilige Vader Gregorios, \* om onze zielen te \
-    red-den. –
+    #wie[t.1]– De herdersfl#rise[#hold[u]]#rise[#hold[it]] #falltwo[van] uw the#rise[o]#rise[lo]#rise[#hold[gie]] \* #fall[had] de \
+    overhand op de luide bazuinen der rhe#fall[#hold[to]]#fall[#hold[ren]]. \* \
+    Want #rise[#hold[g]]#rise[#hold[ij]] #falltwo[hebt] de diepten doorvorst #rise[van] #rise[de] #rise[#hold[geest]], \
+    \* #fall[en] hebt daardoor de volmaaktheid der rede- \
+    kunst ver#fall[#hold[wor]]#fall[#hold[ven]]. \* Bid nu ook tot Christus #rise[#hold[Go]]#rise[#hold[d]], \
+    #falltwo[hei]lige Va#rise[der] #rise[Gre]#rise[#hold[go]]ri#hold[os], \* #fall[om] onze zielen te \
+    #rise[#hold[red]]-#fall[den]. #streep(risetwo)
   ]
   #wit(2)
   – Eer aan de Vader, de Zoon en de Heilige Geest \
   \* nu en altijd en in de eeuwen der eeuwen. Amen.
   #wit(2)
   #troparion[
-    #wie[t.4]– Door de gebeden van alle Heiligen, \* en \
-    van de Moeder Gods: \* schenk ons, o Heer, Uw #door
+    #wie[t.4]#streep(risetwo) Door de gebeden van alle #hold[Hei]#rise[#hold[li]]#fall[#hold[gen]], \* #rise[en] \
+    van de #level[#hold[Moe]]der #fall[#hold[Gods]]: \* schenk ons, o Heer, Uw #door
   ]
 ]
 
 #bladzijde(84)[
   #troparion[
-    vre- de, \* en ontferm U over ons, \* als de enig \
-    Barmhartige. –
+    #level[#hold[vre]]-#rise[#hold[~~]]#fall[#hold[de]], \* #rise[en] ontferm U #hold[o]#hold[ver] #fall[#hold[ons]], \* als de enig \
+    Barm#hold[har]#rise[#hold[ti]]#fall[#hold[ge]]. #streep(risetwo)
   ]
   #wit(2)
   #kopje[DE TONSUUR]
@@ -202,7 +217,7 @@
   senliefde van Uw eengeboren Zoon, met Wie Gij \
   geprezen zijt, tesamen met Uw alheilige, goede \
   en levendmakende Geest; nu en altijd en in de \
-  eeuwen der eeuwen. #amen
+  eeuwen der eeuwen. #amen-aangehouden
   #wit(1.5)
   #rubriek[
     De bisschop opent het Boek van de Apostel \
@@ -245,7 +260,7 @@
   aan Zijn Dienst.
 
   #h(alinea)Door Jesus Christus onze Heer; Hem zij de eer \
-  in de eeuwen der eeuwen. #amen
+  in de eeuwen der eeuwen. #amen-aangehouden
   #wit(1.5)
   #h(tab)Gezegend zij de Heer! Zie, de dienaar \
   Gods .N. is Lezer geworden van de heilige kerk \
