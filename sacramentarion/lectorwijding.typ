@@ -16,7 +16,11 @@
 // tekens en twee strepen eronder is gesplitst («fl-u-it»), en waar het
 // potlood een toon op een streepje of een open plek zet, staat dat er ook
 // («A-postelen», «vre-  de»). Onder «zie» en twee keer onder «red» (blz. 83)
-// is de streep dubbel getrokken; hier enkel.
+// is de streep dubbel getrokken; hier enkel. In «uitge-gaan» (blz. 83) staat
+// de streep, als in het potlood, alleen onder «aan»: onder de staart van de
+// g zou hij de tekens boven «het» in de volgende regel raken.
+// In «g-ij» (Gregorios) staat de streep onder «ij» 0,1 em naar rechts, als in
+// het potlood, zodat de twee korte strepen los van elkaar staan.
 //
 // Maten in het boek gemeten: blad 126 × 181 mm, regellengte 92 mm. De rest
 // is daarnaar op de foto's gemeten: regelafstand 4,18 mm, tussen de blokken
@@ -148,7 +152,7 @@
   #wit(1.5)
   #troparion[
     #wie[t.1]– Over de gehele #rise[#hold[aar]]#rise[#hold[de]] #falltwo[is] #rise[uw] #rise[roep] #rise[#hold[uit]]ge- \
-    #hold[gaan], \* #fall[toen] zij uw #fall[#hold[woord]] #hold[aan]#fall[#hold[nam]], \* waar#rise[#hold[door]] \
+    g#hold[aan], \* #fall[toen] zij uw #fall[#hold[woord]] #hold[aan]#fall[#hold[nam]], \* waar#rise[#hold[door]] \
     #rise[#hold[gij]] #falltwo[het] wezen der din#rise[gen] #rise[hebt] #rise[#hold[uit]]ge#hold[legd], \* #fall[en] de \
     zeden der mensen #fall[#hold[scho]]ner ge#fall[#hold[maakt]]. \* Konink- \
     lijke #rise[#hold[Prie]]#rise[#hold[ster]], #falltwo[hei]lige Va#rise[der] #rise[Ba]#rise[#hold[si]]li#hold[os], \* #fall[bid] \
@@ -160,7 +164,7 @@
   #troparion[
     #wie[t.1]– De herdersfl#rise[#hold[u]]#rise[#hold[it]] #falltwo[van] uw the#rise[o]#rise[lo]#rise[#hold[gie]] \* #fall[had] de \
     overhand op de luide bazuinen der rhe#fall[#hold[to]]#fall[#hold[ren]]. \* \
-    Want #rise[#hold[g]]#rise[#hold[ij]] #falltwo[hebt] de diepten doorvorst #rise[van] #rise[de] #rise[#hold[geest]], \
+    Want #rise[#hold[g]]#rise[#hold(dx: 0.1em)[ij]] #falltwo[hebt] de diepten doorvorst #rise[van] #rise[de] #rise[#hold[geest]], \
     \* #fall[en] hebt daardoor de volmaaktheid der rede- \
     kunst ver#fall[#hold[wor]]#fall[#hold[ven]]. \* Bid nu ook tot Christus #rise[#hold[Go]]#rise[#hold[d]], \
     #falltwo[hei]lige Va#rise[der] #rise[Gre]#rise[#hold[go]]ri#hold[os], \* #fall[om] onze zielen te \

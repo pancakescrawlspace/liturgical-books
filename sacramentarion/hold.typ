@@ -55,15 +55,30 @@
 // would still eat into that gap.
 // Sizes are in em, written as their point size at layout.typ's 18pt body
 // text divided by 18 -- see the same note in pitch-marks.typ.
-#let hold-color = red
-#let hold-thickness = 2em / 18
-#let hold-clearance = 1.5em / 18  // gap between the syllable's own bottom edge and the rule
+//
+// Colour, thickness and clearance are states, like mark-clearance in
+// pitch-marks.typ and for the same reason: a document can change them with
+// e.g. hold-color.update(black), which a plain `#let` here would not allow
+// (a document's own `#let hold-color = ...` only shadows the name, and this
+// module keeps using its own binding). The defaults are the values these
+// had as plain constants. `clearance:` on hold, hold-wide and hold-exact
+// overrides hold-clearance for that one syllable, as on the marks -- e.g.
+// to drop the rule below a descender instead of running through it.
+// `length:` sets the rule's length outright (instead of the syllable's width
+// shrunk or widened by hold-gap), and `dx:` moves the rule sideways from its
+// centred place (positive: to the right), e.g. to keep the rules of two
+// short neighbouring syllables apart. Neither changes the box's width.
+#let hold-color = state("pitch-marks-hold-color", red)
+#let hold-thickness = state("pitch-marks-hold-thickness", 2em / 18)
+#let hold-clearance = state("pitch-marks-hold-clearance", 1.5em / 18)  // gap between the syllable's own bottom edge and the rule
 #let hold-gap = 4em / 18          // shrink/extend the rule by this much in total
 
-#let hold-below(delta, body) = context {
+#let hold-below(delta, body, clearance: auto, length: auto, dx: 0pt) = context {
+  let clearance = if clearance == auto { hold-clearance.get() } else { clearance }
+  let thickness = hold-thickness.get()
   let w = measure(body).width
-  let len = w + delta
-  let x0 = (w - len) / 2
+  let len = if length == auto { w + delta } else { length }
+  let x0 = (w - len) / 2 + dx
   // Force the box's own layout width to the syllable's width, same as the
   // syllable alone would take up: hold-wide's rule is longer than the
   // syllable and would otherwise widen the box, consuming extra horizontal
@@ -90,19 +105,19 @@
   // `body` -- a `set` inside `if reset {}` would scope to the if-block instead.
   let reset = state("pitchmarks-reserve-line-height", true).get()
   let reset-edges = if reset { (top-edge: "cap-height", bottom-edge: "baseline") } else { (:) }
-  box(width: w, inset: (bottom: hold-clearance + hold-thickness))[
-    #place(bottom, dx: x0, dy: hold-clearance + hold-thickness / 2, line(start: (0pt, 0pt), end: (len, 0pt), stroke: (paint: hold-color, thickness: hold-thickness)))
+  box(width: w, inset: (bottom: clearance + thickness))[
+    #place(bottom, dx: x0, dy: clearance + thickness / 2, line(start: (0pt, 0pt), end: (len, 0pt), stroke: (paint: hold-color.get(), thickness: thickness)))
     #{ set text(..reset-edges); body }
   ]
 }
 
-#let hold(body) = hold-below(-hold-gap, body)
+#let hold(body, clearance: auto, length: auto, dx: 0pt) = hold-below(-hold-gap, body, clearance: clearance, length: length, dx: dx)
 
 // The mirror image of hold: extends the rule *beyond* the syllable on each
 // side instead of falling short, for a syllable that should read as held
 // even wider than its own width.
-#let hold-wide(body) = hold-below(hold-gap, body)
+#let hold-wide(body, clearance: auto, length: auto, dx: 0pt) = hold-below(hold-gap, body, clearance: clearance, length: length, dx: dx)
 
 // Underlines the syllable's full width exactly, neither shortened (hold) nor
 // lengthened (hold-wide).
-#let hold-exact(body) = hold-below(0pt, body)
+#let hold-exact(body, clearance: auto, length: auto, dx: 0pt) = hold-below(0pt, body, clearance: clearance, length: length, dx: dx)
