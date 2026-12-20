@@ -13,73 +13,31 @@
 // buitenmarge 12,5 mm (p82, waar de rand van het blad op de foto staat),
 // dus binnenmarge (spiraal) 21,5 mm. Boven- en ondermarge zijn geschat.
 //
+// De opmaak staat in stijl.typ, de maten van dit boek hieronder.
+//
 // Bouwen: typst compile --font-path fonts lectorwijding.typ
 
-#let rood = rgb("#c0281e")
-#let regel = 4.18mm      // afstand tussen de basislijnen
-#let tab = 11.6mm        // tekst na «B.» en «t.3», en de kopjes
-#let alinea = 3.5mm      // inspringing van een nieuwe alinea in een gebed
+#import "stijl.typ": opmaak
 
+#let (boek, bladzijde, kapitalen, wit, wie, kopje, rubriek, troparion,
+      rechts, door, regel, tab, alinea, rood) = opmaak(
+  kopregel: [LECTORWIJDING],
+  blad: (126mm, 181mm),
+  // boven: tot de basislijn van de kopregel. Onder is ruim genoeg voor de
+  // 35 regels van een bladzijde; die eindigen 20 mm boven de rand.
+  binnen: 21.5mm, buiten: 12.5mm, boven: 14mm, onder: 12mm,
+  letter: "TeX Gyre Schola", korps: 10.65pt,
+  regel: 4.18mm,
+  kopwit: 2,
+  tab: 11.6mm,           // tekst na «B.» en «t.3», en de kopjes
+  alinea: 3.5mm,         // inspringing van een nieuwe alinea in een gebed
+  inspringen: (left: 5.8mm, right: 4.8mm),
+  ruim: 1.5,             // de troparia
+)
 #set document(title: "Lectorwijding")
-#set page(
-  width: 126mm, height: 181mm,
-  // top: de basislijn van de kopregel. Onder is ruim genoeg voor de 35
-  // regels van een bladzijde; die eindigen 20 mm boven de rand.
-  margin: (inside: 21.5mm, outside: 12.5mm, top: 14mm, bottom: 12mm),
-  numbering: "1", header: none, footer: none,
-)
-#counter(page).update(81)
-// Regels zonder hoogte: elke afstand hieronder gaat van basislijn tot
-// basislijn.
-#set text(
-  font: "TeX Gyre Schola", size: 10.65pt, tracking: 0.01em,
-  lang: "nl", hyphenate: false,
-  top-edge: "baseline", bottom-edge: "baseline",
-)
-#set par(justify: true, leading: regel, spacing: regel)
-#set block(spacing: regel)
-// Elke regel eindigt waar hij in de druk eindigt; ook die regels worden
-// uitgevuld.
-#set linebreak(justify: true)
-// Het sterretje van de letter is klein en hoog; in de druk is het groot.
-#show "*": set text(size: 1.3em, baseline: 0.12em)
+#show: boek
 
-// Extra wit: de afstand tot de vorige basislijn wordt n regels.
-#let wit(n) = v((n - 1) * regel)
-
-// Kapitalen van de kopjes en de kopregel, iets gespatieerd als in de druk.
-#let kapitalen(body) = text(tracking: 0.02em, body)
-
-#let kop(nr) = {
-  let titel = text(fill: rood, kapitalen[LECTORWIJDING])
-  grid(
-    columns: (1fr, auto, 1fr),
-    if calc.even(nr) [#nr],
-    titel,
-    if calc.odd(nr) { align(right)[#nr] },
-  )
-}
-
-#let bladzijde(nr, body) = {
-  kop(nr)
-  wit(2)
-  body
-  pagebreak(weak: true)
-}
-
-// «B.» (bisschop) of de toon «t.3» vooraan de regel, in rood.
-#let wie(l) = box(width: tab, text(fill: rood, l))
-#let kopje(body) = pad(left: tab, kapitalen(body))
-// Blokken over de volle breedte: anders krimpen ze om hun inhoud en valt
-// er niets uit te vullen.
-#let rubriek(body) = block(width: 100%, inset: (left: 5.8mm, right: 4.8mm), text(fill: rood, body))
-#let troparion(body) = block(width: 100%, {
-  set par(leading: 1.5 * regel)
-  body
-})
-#let amen = [#h(1fr) – Amen. –]
-// Laatste regel van een bladzijde midden in een alinea: ook uitvullen.
-#let door = linebreak()
+#let amen = rechts[– Amen. –]
 
 
 #bladzijde(81)[

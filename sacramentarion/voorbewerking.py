@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Voorbewerking van de foto's in ../photos, voor OCR en voor een kleine PDF.
+"""Foto's van gedrukte bladzijden voorbewerken: voor OCR en voor een kleine PDF.
 
 Per foto:
 1. draaien volgens de EXIF-oriëntatie;
@@ -9,49 +9,49 @@ Per foto:
    zetwerk en de eerste en laatste basislijn gaat een vierhoek, die een
    rechthoek wordt;
 4. de inkt scheiden: elke letter (samenhangende inktvlek) is zwart of rood
-   naar de verhouding van zijn dichtheid in het rode, groene en blauwe
-   kanaal; doorschijnende druk van de achterkant valt onder de drempel weg;
+   naar zijn kleurmaat (dichtheid in het rode en blauwe kanaal tegen het
+   groene); doorschijnende druk van de achterkant valt onder de drempel weg;
 5. opnieuw inkten: zwart en een helder rood op wit, elke letter naar zijn
    eigen piekdichtheid, zodat zwakke rode en onscherpe druk even donker
    wordt als de rest.
 Potlood en inkt die met de hand zijn toegevoegd worden zwart.
 
-Uit (in ../photos/voorbewerkt/, net als de foto's buiten git):
-  pNN-ocr.png    grijs, beide inkten zwart, ±550 dpi: invoer voor Tesseract
+De foto's: een per bladzijde, op naam gesorteerd in de volgorde van de
+bladzijden (de tijdstempels van een camera doen dat vanzelf). Elke foto moet
+een stuk lopende tekst met rechte kantlijnen bevatten.
+
+Uit, in --uit (standaard: de map van de foto's/voorbewerkt):
+  pNN-ocr.png    grijs, beide inkten zwart, ware grootte bij ±550 dpi:
+                 de invoer voor Tesseract
   pNN-kleur.png  zwart en rood op wit, 16 kleuren, 300 dpi: voor de PDF
-en lectorwijding-scan.pdf hier, de kleurenbladzijden achter elkaar.
+  pNN-ocr.txt, ocr.txt  met --ocr: de ruwe OCR, per bladzijde en samen
+en --pdf: de kleurenbladzijden achter elkaar, op ware grootte.
 
-Gebruik: python3 voorbewerking.py
+Voor deze map (Lectorwijding, blz. 81-85, regellengte 92 mm):
+  python3 voorbewerking.py ../photos --eerste 81 --regellengte 92 \
+      --pdf lectorwijding-scan.pdf --ocr nld
+De ruwe OCR is daarna met de hand verbeterd tot lectorwijding.txt.
 
-Daarna de OCR (het Nederlandse model, tessdata_best/nld.traineddata, hoort
-in de tessdata-map, of geef die met --tessdata-dir):
-  for p in 81 82 83 84 85; do
-    tesseract ../photos/voorbewerkt/p$p-ocr.png ../photos/voorbewerkt/p$p-ocr -l nld --psm 4
-  done
-De ruwe uitvoer is met de hand verbeterd tot lectorwijding.txt.
+Nodig: Python met numpy, scipy en Pillow; tesseract (met het taalmodel voor
+--ocr, bijv. tessdata_best/nld.traineddata) en img2pdf.
 """
+import argparse
 import re
 import subprocess
 import sys
+import tempfile
 from pathlib import Path
 
 import numpy as np
 from PIL import Image, ImageOps
 from scipy import ndimage as ndi
 
-HIER = Path(__file__).resolve().parent
-FOTOS = HIER.parent / 'photos'
-UIT = FOTOS / 'voorbewerkt'
-PDF = HIER / 'lectorwijding-scan.pdf'
-EERSTE_BLADZIJDE = 81
-
 ZETBREEDTE = 2000        # px; de breedte van het zetwerk in de OCR-beelden
 MARGE = 140              # px rond het zetwerk (bij ZETBREEDTE)
 PDF_DPI = 300
-ZETBREEDTE_MM = 92       # regellengte, in het boek gemeten
-OCR_DPI = ZETBREEDTE / (ZETBREEDTE_MM / 25.4)   # ware grootte
 ZWART = np.array([20, 20, 20], np.float32)
 ROOD = np.array([205, 35, 30], np.float32)
+BEELDEN = ('.jpg', '.jpeg', '.png', '.tif', '.tiff')
 
 
 def log(*a):
@@ -101,6 +101,7 @@ def hocr(grijs, pad):
             continue
         regels.append(dict(
             links=min(w[0] for w in goed), rechts=max(w[1] for w in goed),
+            tekst=' '.join(re.findall(r"x_wconf \d+'>(?:<[^>]*>)*([^<]*)", blok)),
             y=(y0 + y1) / 2, xsize=xsize,
             # basislijn: y = y1 + afstand + helling * (x - x0)
             basis=lambda x, x0=x0, y1=y1, h=helling, a=afstand: y1 + a + h * (x - x0)))
@@ -146,11 +147,11 @@ def snijpunt(a, b, basis):
     return a + b * y, y
 
 
-def rechtzetten(foto, naam):
+def rechtzetten(foto, werkmap):
     rgb = np.asarray(foto, np.float32)
     norm = gelijktrekken(rgb)
     grijs = (norm[..., 1] * 255).astype(np.uint8)
-    regels = hocr(grijs, UIT / f'{naam}-opmaak.png')
+    regels = hocr(grijs, Path(werkmap) / 'opmaak.png')
     xs = np.median([r['xsize'] for r in regels])
     # Krap: anders past ook een scheve lijn van een ingesprongen rubriek
     # bovenaan naar de kantlijn onderaan (p85).
@@ -187,7 +188,7 @@ def rechtzetten(foto, naam):
     return np.asarray(recht, np.float32) / 255, xs * schaal
 
 
-def inkten(norm, xhoogte):
+def inkten(norm, xhoogte, drempel=0.65, histogram=False):
     """Splits in zwarte en rode inkt; geeft dekking (0..1) per inkt."""
     D = dichtheid(np.clip(norm, 0.01, 1))
     DR, DG, DB = (ndi.gaussian_filter(D[..., k], 0.7) for k in range(3))
@@ -203,9 +204,17 @@ def inkten(norm, xhoogte):
     # Kleurmaat per vlek. Zwart verloopt over een foto van R/G 0.71 en B/G
     # 1.25 (boven) naar 0.53 en 1.8 (onder), rood blijft rond 0.3 en 1.2;
     # deze som is voor zwart 0.8-1.1 en voor rood 0.3-0.5, met daartussen
-    # op alle vijf foto's een leeg dal.
+    # op alle vijf foto's van de Lectorwijding een leeg dal. Bij een ander
+    # boek: kijk met --histogram of het dal er is en waar.
     kleurmaat = somR / somG + 0.5 * (somB / somG - 1)
-    drempel = 0.65
+    if histogram:
+        groot = grootte > (0.15 * xhoogte) ** 2
+        h, _ = np.histogram(kleurmaat[groot], bins=24, range=(0.2, 1.4),
+                            weights=grootte[groot])
+        cellen = [f'{int(x / 1000):3d}' for x in h]
+        cellen.insert(int(round((drempel - 0.2) / 0.05)), '  |')
+        log('  kleurmaat 0.20..1.40 per 0.05 (inkt in 1000 px, | = drempel):')
+        log('  ' + ' '.join(cellen))
     rood_lab = np.zeros(n + 1, bool)
     rood_lab[1:] = kleurmaat < drempel
     weg = np.zeros(n + 1, bool)
@@ -247,32 +256,69 @@ def bijsnijden(dek, marge):
             max(kol[0] - marge, 0), min(kol[-1] + marge, dek.shape[1]))
 
 
+def fotolijst(paden):
+    fotos = []
+    for p in map(Path, paden):
+        if p.is_dir():
+            fotos += sorted(f for f in p.iterdir() if f.suffix.lower() in BEELDEN)
+        else:
+            fotos.append(p)
+    return fotos
+
+
 def main():
-    UIT.mkdir(exist_ok=True)
-    fotos = sorted(FOTOS.glob('*.jpg'))
+    ap = argparse.ArgumentParser(
+        description="Foto's van gedrukte bladzijden voorbewerken voor OCR en een kleine PDF.")
+    ap.add_argument('fotos', nargs='+', help="foto's, of mappen met foto's (op naam gesorteerd)")
+    ap.add_argument('--regellengte', type=float, required=True, metavar='MM',
+                    help='lengte van een volle regel in het boek, in mm: geeft de ware grootte')
+    ap.add_argument('--eerste', type=int, default=1, metavar='N',
+                    help='bladzijdenummer van de eerste foto (standaard 1)')
+    ap.add_argument('--uit', type=Path, metavar='MAP',
+                    help="map voor de beelden (standaard: map van de foto's/voorbewerkt)")
+    ap.add_argument('--pdf', type=Path, metavar='BESTAND',
+                    help='de PDF (standaard: scan.pdf in --uit)')
+    ap.add_argument('--kleurdrempel', type=float, default=0.65, metavar='K',
+                    help='kleurmaat onder K is rood (standaard 0.65)')
+    ap.add_argument('--histogram', action='store_true',
+                    help='per bladzijde de verdeling van de kleurmaat tonen')
+    ap.add_argument('--ocr', metavar='TAAL',
+                    help='daarna Tesseract met dit taalmodel, bijv. nld, eng, deu')
+    ap.add_argument('--tessdata', metavar='MAP', help='map met de taalmodellen voor --ocr')
+    arg = ap.parse_args()
+
+    fotos = fotolijst(arg.fotos)
     if not fotos:
-        sys.exit(f'geen foto\'s in {FOTOS}')
+        sys.exit("geen foto's gevonden")
+    uit = arg.uit or fotos[0].parent / 'voorbewerkt'
+    uit.mkdir(parents=True, exist_ok=True)
+    pdf = arg.pdf or uit / 'scan.pdf'
+    pdf.parent.mkdir(parents=True, exist_ok=True)
+    ocr_dpi = ZETBREEDTE / (arg.regellengte / 25.4)      # ware grootte
+
     bladen = []
-    for i, f in enumerate(fotos):
-        nr = EERSTE_BLADZIJDE + i
-        log(f'p{nr}: {f.name}')
-        foto = ImageOps.exif_transpose(Image.open(f)).convert('RGB')
-        norm, xh = rechtzetten(foto, f'p{nr}')
-        zwart, rood = inkten(norm, xh)
-        y0, y1, x0, x1 = bijsnijden(np.maximum(zwart, rood), MARGE)
-        # Zijkanten vast: het zetwerk plus MARGE.
-        x0, x1 = 0, norm.shape[1]
-        zwart, rood = zwart[y0:y1, x0:x1], rood[y0:y1, x0:x1]
-        bladen.append((nr, zwart, rood))
+    with tempfile.TemporaryDirectory() as werkmap:
+        for i, f in enumerate(fotos):
+            nr = arg.eerste + i
+            log(f'p{nr}: {f.name}')
+            foto = ImageOps.exif_transpose(Image.open(f)).convert('RGB')
+            norm, xh = rechtzetten(foto, werkmap)
+            zwart, rood = inkten(norm, xh, arg.kleurdrempel, arg.histogram)
+            y0, y1, x0, x1 = bijsnijden(np.maximum(zwart, rood), MARGE)
+            # Zijkanten vast: het zetwerk plus MARGE.
+            x0, x1 = 0, norm.shape[1]
+            zwart, rood = zwart[y0:y1, x0:x1], rood[y0:y1, x0:x1]
+            bladen.append((nr, zwart, rood))
     # Alle bladzijden even hoog, bovenaan uitgelijnd.
     hoogte = max(z.shape[0] for _, z, _ in bladen)
-    pdf_schaal = PDF_DPI / OCR_DPI
-    kleuren = []
+    pdf_schaal = PDF_DPI / ocr_dpi
+    kleuren, grijzen = [], []
     for nr, zwart, rood in bladen:
         pad = lambda a: np.pad(a, ((0, hoogte - a.shape[0]), (0, 0)))
         zwart, rood = pad(zwart), pad(rood)
         grijs = np.clip(255 * (1 - np.maximum(zwart, rood)), 0, 255).astype(np.uint8)
-        Image.fromarray(grijs).save(UIT / f'p{nr}-ocr.png', dpi=(OCR_DPI, OCR_DPI))
+        Image.fromarray(grijs).save(uit / f'p{nr}-ocr.png', dpi=(ocr_dpi, ocr_dpi))
+        grijzen.append((nr, uit / f'p{nr}-ocr.png'))
         # Kleurenbeeld: 16 kleuren, index 0 wit, 1-8 zwart in acht stappen
         # dekking, 9-15 rood in zeven; de tussentinten geven gladde randen.
         maat = (round(zwart.shape[1] * pdf_schaal), round(zwart.shape[0] * pdf_schaal))
@@ -286,12 +332,25 @@ def main():
             for t in np.arange(1, stappen + 1) / stappen]
         beeld = Image.fromarray(index.astype(np.uint8), 'P')
         beeld.putpalette([v for c in palet for v in c])
-        uit = UIT / f'p{nr}-kleur.png'
-        beeld.save(uit, dpi=(PDF_DPI, PDF_DPI), optimize=True, bits=4)
-        kleuren.append(uit)
-        log(f'p{nr}: {uit.name} {beeld.width}x{beeld.height}, {uit.stat().st_size // 1024} KB')
-    subprocess.run(['img2pdf', '--output', str(PDF), *map(str, kleuren)], check=True)
-    log(f'{PDF.name}: {PDF.stat().st_size // 1024} KB')
+        kleur = uit / f'p{nr}-kleur.png'
+        beeld.save(kleur, dpi=(PDF_DPI, PDF_DPI), optimize=True, bits=4)
+        kleuren.append(kleur)
+        log(f'p{nr}: {kleur.name} {beeld.width}x{beeld.height}, {kleur.stat().st_size // 1024} KB')
+    # Zonder datum en met de eigen PDF-schrijver (pikepdf kiest een
+    # willekeurige /ID): dezelfde foto's geven dezelfde PDF.
+    subprocess.run(['img2pdf', '--nodate', '--engine', 'internal', '--output', str(pdf), *map(str, kleuren)], check=True)
+    log(f'{pdf}: {pdf.stat().st_size // 1024} KB')
+
+    if arg.ocr:
+        extra = ['--tessdata-dir', arg.tessdata] if arg.tessdata else []
+        alles = []
+        for nr, beeld in grijzen:
+            subprocess.run(['tesseract', *extra, str(beeld), str(beeld.with_suffix('')),
+                            '-l', arg.ocr, '--psm', '4'], check=True, capture_output=True)
+            alles.append(f'=== {nr} ===\n' + beeld.with_suffix('.txt').read_text())
+            log(f'p{nr}: OCR {beeld.with_suffix(".txt").name}')
+        (uit / 'ocr.txt').write_text('\n'.join(alles))
+        log(f'{uit / "ocr.txt"}: de ruwe OCR van alle bladzijden')
 
 
 if __name__ == '__main__':

@@ -12,6 +12,15 @@ Digitised and retypeset texts on Orthodox liturgy, typeset with Typst.
 | `sacramentarion/` | Lectorwijding (ordination of a reader), pp. 81–85 of a Dutch service book, from photos: the prepared scan, the hand-corrected OCR text, and a page-for-page, line-for-line retypeset in red and black | [lectorwijding](sacramentarion/lectorwijding.pdf), [scan](sacramentarion/lectorwijding-scan.pdf) |
 | `oktoich/` | Scans of the Oktoich (Church Slavonic) and the Parakletike (Greek); local only | |
 
+## Retypesetting from photos
+
+The Lectorwijding in `sacramentarion/` was made with Claude Code from five phone photos. The method is written down as a Claude Code skill, [`.claude/skills/retypeset-from-photos/SKILL.md`](.claude/skills/retypeset-from-photos/SKILL.md). To use it, clone this repository, start Claude Code in it, and ask it to retypeset your own photos (or type `/retypeset-from-photos`). The skill also works as a plain how-to.
+
+It uses three tools in `sacramentarion/`:
+- `voorbewerking.py`: straightens and cleans the photos, separates red from black, runs the OCR, and makes a small scan PDF;
+- `regels.py`: measures the layout;
+- `stijl.typ`: the Typst layout, which takes the book's measurements as parameters.
+
 ## Building
 
 `./bouw.sh` rebuilds all PDFs. A single one, in its directory (`zachala/` needs no `--font-path`):
