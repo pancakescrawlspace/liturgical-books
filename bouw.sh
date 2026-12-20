@@ -22,3 +22,4 @@ bouw rozanov rozanov --font-path fonts
 bouw nikolsky nikolsky --font-path fonts
 bouw tipikon tipikon --font-path fonts
 bouw tipikon-civiel tipikon-civiel --font-path fonts
+bouw sacramentarion lectorwijding --font-path fonts
