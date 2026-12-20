@@ -123,7 +123,7 @@
   #troparion[
     #wie[t.3]#streep(falltwo) Hei#rise[li]#rise[ge] #fall[A]#rise[-]#risetwice[pos]te#hold[len], \* bidt tot de barm- \
     #fall[#hold[har]]#fall[ti]#fall[ge] #fall[#hold[God]], \* #rise[dat] #rise[Hij] de verge#fall[ving] #rise[der] #risetwice[zon]#hold[den] \* \
-    moge schenken aan #fall[on]#fall[ze] #spaced-left((up-stroke, up-stroke, up-stroke), [zie]) #spaced-left((down-stroke, down-stroke, down-stroke), [-])#rise[#hold[~~]]#fall[#hold[len]]. –
+    moge schenken aan #fall[on]#fall[ze] #spaced-left((up-stroke, up-stroke, up-stroke), [zie]) #spaced-left((down-stroke, down-stroke, down-stroke), [-])#rise[#hold[~~~~]]#fall[#hold[len]]. –
   ]
   #wit(2)
   #kopje[TROPARION JOANNES CHRYSOSTOMOS]
