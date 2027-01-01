@@ -18,6 +18,7 @@ bouw zachala zachala
 bouw zachala apostol
 bouw zachala skazanie
 bouw zachala sobornik
+bouw zachala/kalender 2027
 bouw rozanov rozanov --font-path fonts
 bouw nikolsky nikolsky --font-path fonts
 bouw tipikon tipikon --font-path fonts

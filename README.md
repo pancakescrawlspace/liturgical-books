@@ -4,7 +4,7 @@ Digitised and retypeset texts on Orthodox liturgy, typeset with Typst.
 
 | Directory | Contents | PDF |
 |---|---|---|
-| `zachala/` | Gospel and Apostol pericopes (зачала), Russian titles with Dutch translation; the lectionary of the moving cycle (skazanie) and of the fixed calendar (sobornik); a [calendar](zachala/kalender/README.md) with the Apostle and Gospel for each day, for the OCA (new calendar) and St Job of Pochaev, Munich (old calendar) | [zachala](zachala/zachala.pdf), [apostol](zachala/apostol.pdf), [skazanie](zachala/skazanie.pdf), [sobornik](zachala/sobornik.pdf) |
+| `zachala/` | Gospel and Apostol pericopes (зачала), Russian titles with Dutch translation; the lectionary of the moving cycle (skazanie) and of the fixed calendar (sobornik); a [calendar](zachala/kalender/README.md) with the Apostle and Gospel for each day, for the OCA (new calendar) and St Job of Pochaev, Munich (old calendar) | [zachala](zachala/zachala.pdf), [apostol](zachala/apostol.pdf), [skazanie](zachala/skazanie.pdf), [sobornik](zachala/sobornik.pdf), [calendar 2027](zachala/kalender/2027.pdf) |
 | `rozanov/` | Rozanov, «Богослужебный устав Православной Церкви» (1902), from the azbyka.ru text | [rozanov](rozanov/rozanov.pdf) |
 | `nikolsky/` | Nikolsky, «Пособие к изучению устава богослужения» (7th ed., 1907), with Hieromonk Valentin's «Дополнения и поправки» (1909) | [nikolsky](nikolsky/nikolsky.pdf) |
 | `tipikon/` | The Typikon in Church Slavonic, red and black, after the Moscow Patriarchate print of 2002 | [tipikon](tipikon/tipikon.pdf) |

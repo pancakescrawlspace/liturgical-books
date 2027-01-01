@@ -6,6 +6,7 @@ Potsjajev** in München volgt (Russische Kerk in het Buitenland, oude kalender).
 
 | Bestand | Inhoud |
 |---|---|
+| [2027.pdf](2027.pdf) | de compacte kalender voor 2027, vier bladzijden A4 (§ 10) |
 | [2027.md](2027.md) | de tabel voor 2027, één rij per burgerlijke dag |
 | `2027.csv` | dezelfde gegevens, één rij per lezing per traditie, voor verdere verwerking |
 | `bouw.py` | berekent de lezingen en schrijft de tabellen: `python3 kalender/bouw.py 2027` |
@@ -171,6 +172,22 @@ python3 kalender/bouw.py 2028
 ```
 
 Zonder `haal.sh` werkt `bouw.py` ook, maar zonder vergelijking.
+
+## 10. De PDF
+
+`bouw.py` schrijft ook `JAAR.typ`; `typst compile kalender/2028.typ` maakt daar de PDF van. `bouw.sh` in de hoofdmap bouwt
+die van 2027 mee; een ander jaar moet daar worden toegevoegd. De opmaak staat in `kalender.typ`, dat `JAAR.csv` leest.
+
+De PDF bevat alle lezingen van de tabel en is zo compact gemaakt:
+
+- Wat OCA en Hiob gemeen hebben, staat één keer, zonder merk. Achter OCA en HIOB staat alleen wat daar eigen is:
+  een andere doorlopende lezing en de feesten.
+- De namen van dagen en feesten zijn ingekort in `kort.csv`. De volledige staan in `2027.md`. Een naam die in `kort.csv`
+  ontbreekt, verschijnt voluit; een lege korte naam laat de naam weg.
+- Opeenvolgende dagen zonder lezingen (Vasten) staan samen op één regel, per week.
+- De maanden lopen door over drie kolommen; boven iedere kolom staat welke dagen erin staan.
+- Het korps is 7,4 pt, het grootste waarmee ook een vol jaar (2032) op vier bladzijden past. Het is te wijzigen met
+  `kalender(2027, korps: 8pt)`; er komen dan bladzijden bij.
 
 ## Bronnen
 

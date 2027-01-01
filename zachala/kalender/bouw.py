@@ -5,7 +5,8 @@ voor twee tradities naast elkaar:
   OCA   -- vaste feesten volgens de nieuwe kalender (Orthodox Church in America);
   Hiob  -- vaste feesten volgens de oude kalender (klooster van de H. Hiob van Potsjajev, München).
 
-Gebruik:  python3 kalender/bouw.py 2027        -> 2027.csv, 2027.md en controle-2027.txt
+Gebruik:  python3 kalender/bouw.py 2027        -> 2027.csv, 2027.md, 2027.typ en controle-2027.txt
+          typst compile kalender/2027.typ      -> 2027.pdf, de compacte kalender (kalender.typ)
 
 Invoer: ../skazanie/lezingen.csv (beweeglijke cyclus), ../sobornik/*.csv (vaste kalender) en, alleen voor
 de controle, de pagina's die haal.sh in cache/ heeft gezet. De regels en hun herkomst staan in README.md;
@@ -293,6 +294,11 @@ def schrijf_md(jaar, dagen):
         uit.append(f'| {n}<br>{o} | {dagnaam(x)} | {cel[0]} | {cel[1]} | {feest(per["OCA"])} | {feest(per["Hiob"])} |')
     open(os.path.join(HIER, f'{jaar}.md'), 'w', encoding='utf-8').write('\n'.join(uit) + '\n')
 
+def schrijf_typ(jaar):
+    """Het document voor de PDF; opmaak in kalender.typ, korte namen in kort.csv (§ 10)."""
+    with open(os.path.join(HIER, f'{jaar}.typ'), 'w', encoding='utf-8') as f:
+        f.write(f'// Gemaakt door bouw.py.\n#import "kalender.typ": kalender\n#kalender({jaar})\n')
+
 # ---------------------------------------------------------------- controle tegen gepubliceerde kalenders, § 7
 
 def sleutel(v):
@@ -357,7 +363,7 @@ def main():
         return controle('steekproef', sorted(map(dt.date.fromisoformat, ds)))
     jaar = int(sys.argv[1]); x = dt.date(jaar, 1, 1); dagen = []
     while x.year == jaar: dagen.append(x); x += DAG
-    schrijf_csv(jaar, dagen); schrijf_md(jaar, dagen); controle_hiob()
+    schrijf_csv(jaar, dagen); schrijf_md(jaar, dagen); schrijf_typ(jaar); controle_hiob()
     if os.path.isdir(os.path.join(HIER, 'cache')): controle(str(jaar), dagen)
 
 if __name__ == '__main__':
