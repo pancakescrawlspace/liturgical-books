@@ -1,0 +1,3 @@
+[submodule "sacramentarion/shared"]
+	path = sacramentarion/shared
+	url = ../typst-macros.git

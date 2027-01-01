@@ -1,17 +1,15 @@
 // toontekens.typ: de toontekens van pitch-marks.typ en hold.typ voor de
-// regels zonder hoogte van stijl.typ. Die twee bestanden komen uit het
-// project pitchmarks (shared/, stand van commit 0320a63); daar staat ook hoe
-// de tekens werken. pitch-marks.typ is ongewijzigd; in hold.typ zijn kleur,
-// dikte en afstand van de streep instelbaar gemaakt (states, met de oude
-// waarden als standaard, en `clearance:` per lettergreep, als bij de tekens),
-// en lengte en plaats per lettergreep (`length:`, `dx:`).
+// regels zonder hoogte van stijl.typ. Die twee bestanden staan in shared/,
+// een submodule (typst-macros, ook gebruikt in pitchmarks en liturgie); daar
+// staat ook hoe de tekens werken. Ontbreken ze na het klonen:
+// git submodule update --init.
 //
 // In stijl.typ heeft tekst geen hoogte: elke afstand gaat van basislijn tot
 // basislijn. De doosjes van de toontekens hebben wel hoogte (het teken
 // erboven, de streep eronder) en zouden elke regel met tekens omlaag duwen.
 // Daarom, met dezelfde namen als in pitch-marks.typ en hold.typ:
 // - staat hun eigen reservering van regelhoogte uit (die is voor gewone
-//   regels, zie layout.typ in pitchmarks);
+//   regels, zie shared/layout.typ);
 // - haalt een negatieve inset elk doosje uit de regelhoogte. In een regel
 //   zonder hoogte is het doosje van een teken precies zo hoog als het teken,
 //   dat van een aangehouden lettergreep precies zo diep als de streep; het
@@ -38,8 +36,8 @@
 //
 // Gebruik: #import "toontekens.typ": *  en dan  #show: toontekens
 
-#import "pitch-marks.typ" as pm
-#import "hold.typ" as ho
+#import "shared/pitch-marks.typ" as pm
+#import "shared/hold.typ" as ho
 
 #let toontekens(body) = {
   state("pitchmarks-reserve-line-height").update(false)
