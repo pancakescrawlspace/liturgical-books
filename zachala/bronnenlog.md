@@ -66,3 +66,17 @@ Voor `sobornik.typ`, het leesrooster van de vaste kalender.
 
 4. **Апостол (Kerkslavisch, Moskou 2001)**, scan `Апостол богослужебный (церковнославянский шрифт).pdf` — sleutel `azbyka-apb-cu`.
    2026-12-19, blz. 494–497 (Соборник, mei): bevestigt 8 mei «Ап҃лъ, зача́ло ѯи» zonder boek, 3 mei Hebr 334, 23 mei Hebr 318 от полу. 2 mei staat er niet in (die uitgave heeft daar Athanasius).
+
+## Kalender (OCA en St. Hiob), 2027-01-01
+
+Voor `kalender/`. Uitleg, conclusies en URL's staan in `kalender/README.md`.
+
+1. **oca.org**, _Scripture Readings_: alle dagen van september 2026 tot en met december 2027, en een steekproef uit
+   2018 en 2022–2030 (`kalender/haal.sh`). Controle, en herkomst van de winterregels voor de OCA.
+2. **holytrinityorthodox.com**, _Orthodox Calendar_: alle dagen van 2027 en dezelfde steekproef. Oude kalender, met de
+   Lucaanse sprong. Controle, en herkomst van de winterregels voor de oude kalender.
+3. **Orthodoxer Kirchenkalender 2013**, klooster van de H. Hiob van Potsjajev, München: fragment van de uitgever, met
+   de lezingen van 14–17 januari 2013. Overgenomen in `kalender/hiob.csv`.
+4. **Gedrukte kalender van het klooster**, 12 oktober 2026: Lc 4:37–44, «19e week» (opgave van de eigenaar van de kalender).
+5. **Aartsbisschop Peter (L'Huillier), «The Lukan Jump»** (1992): herkomst van de sprong; zegt dat de kalenders van de
+   Russische Kerk in het Buitenland haar niet volgen, wat voor St. Hiob niet klopt (zie 4).

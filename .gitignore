@@ -14,6 +14,8 @@ __pycache__/
 !sacramentarion/lectorwijding.pdf
 # Local plain-text copy of the Typikon from Azboeka very.
 zachala/tipikon/
+# Pages fetched for checking the calendar, by kalender/haal.sh.
+zachala/kalender/cache/
 # Cache, rebuilt by aanvullingen.py.
 tipikon-civiel/woordenboek.json
 photos/
